@@ -1,0 +1,7 @@
+city,source,url,file,access_date,characters,method,status
+"Beijing, China",Wikipedia,https://en.wikipedia.org/wiki/Beijing,Beijing descriptions/websites/beijing_wikipedia.txt,2026-10-26,88203,script,ok
+"Beijing, China",Wikivoyage,https://en.wikivoyage.org/wiki/Beijing,Beijing descriptions/websites/beijing_wikivoyage.txt,2026-10-26,92629,script,ok
+"Beijing, China",Beijing government (invest.beijing.gov.cn),https://invest.beijing.gov.cn/english/Choose/Under/Overview/202509/t20250912_4200545.html,Beijing descriptions/websites/beijing_gov_overview.txt,2026-10-26,2651,script,ok
+"Beijing, China",Britannica,https://www.britannica.com/place/Beijing,Beijing descriptions/websites/beijing_britannica.txt,2026-10-26,76347,"manual copy, cleaned (navigation, captions, infoboxes, tables removed)",ok
+"Beijing, China",visitBeijing (official tourism site),https://english.visitbeijing.com.cn/article/47ONCt6Evfq,Beijing descriptions/websites/beijing_visitbeijing_overview.txt,2026-10-26,1456,"manual copy, cleaned (navigation, captions, infoboxes, tables removed)",ok
+"Beijing, China",Wikitravel,https://wikitravel.org/en/Beijing,Beijing descriptions/websites/beijing_wikitravel.txt,2026-10-26,105578,"manual copy, cleaned (navigation, captions, infoboxes, tables removed)",ok
