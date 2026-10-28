@@ -13,7 +13,8 @@ Course: LP Capstone Project, WS 2026, University of Vienna (Mina Karimi, Mariana
 | `city_llm_generated_descriptions.xlsx` | Empty template from Moodle (unchanged). |
 | `beijing_llm_descriptions_gemini_500tokens_ARCHIVE.csv` | First Gemini run at 500 tokens (320 calls). **Not used for the analysis** – kept to document why the token limit was raised. |
 | `beijing_human_data_collection.ipynb` | Human data: Wikipedia, Wikivoyage, Wikitravel, Britannica, official city websites (+ notes on Zhihu). |
-| `Beijing descriptions/websites/` | Human narrative texts (6 sources). |
+| `Beijing descriptions/websites/` | Human narrative texts (6 English sources + Chinese Wikipedia + Baidu Baike). |
+| `Beijing descriptions/blogs/` | Beijing Kids family profiles + study-abroad blogs (CSV + combined TXT). |
 | `Beijing descriptions/forums/` | Zhihu forum answers (12, Chinese), CSV + combined TXT. |
 | `Beijing descriptions/sources_log.csv` | Every human source with URL, access date, size and collection method. |
 
@@ -94,10 +95,31 @@ Slide set 5 (Project Settings), slide 15 – confirmed with slide set 6 (Data Co
   The `_comp` notebook was based on an older version (no auto-stop), so the newest code was used as the base.
 * Fixed the human-data notebook: re-running it overwrote `sources_log.csv` and would have deleted the Zhihu entries.
 
+* **More human sources (evening):**
+  * **Chinese-language versions:** only where a *different writer community* is behind them. Chinese Wikipedia is not a
+    translation (own structure: 文化大革命, city planning by dynasty, 北京中轴线, 胡同) and is mostly edited from Taiwan,
+    Hong Kong, Macao and overseas (blocked in mainland China). **Baidu Baike** is the mainland counterpart (moderated,
+    close to the official view). → Added both as a Chinese block next to the English core (zh Wikipedia via notebook
+    cell 5c, Baidu Baike copied via browser, 31,299 characters). Chinese Wikivoyage/Wikitravel skipped (small, mostly
+    translated). English stays the core because the LLMs are prompted in English.
+  * **Airbnb reviews (idea from a classmate, Mexico City): not possible for Beijing.** Airbnb removed all mainland
+    China listings in July 2022; Inside Airbnb has no Beijing dataset any more (only Hong Kong, Taipei). Older
+    Beijing reviews were ~90% Chinese anyway.
+  * Trip.com reviews: bot protection, manual only. Reuters: search page did not load in the automated browser; content
+    is mostly politics/economy → low priority.
+  * **Reddit:** will be collected by hand (copy & paste) instead of via the API.
+  * **Perspective-specific blogs** (notebook section 5d): 34 *Beijing Kids* "Family/Teen Favorites" profiles
+    (2017–2022, family/child/expat, incl. Chinese families) via the site's WordPress API, and 18 university
+    study-abroad posts / exchange reports (2016–2025, international student, incl. WU Vienna and a Christian student).
+    The browser route was not usable for saving long texts, so both are downloaded by the notebook (reproducible).
+    Bias: well-off families (international schools), student blogs written for the home university.
+
 ## Open tasks
 - [ ] Run the remaining 640 calls (Gemini 1500 → GPT reasoning), re-export the Excel file, check GPT *xhigh* for
       cut-off answers.
 - [ ] Preprocessing (EH05, 3/5 Nov): remove HTML leftovers, ids, Sonar `[n]` markers; decide how to handle the
       Chinese Zhihu texts (translation or multilingual embeddings).
 - [ ] 5-minute presentation (slide set 6): name + city / human data / AI data / preprocessing / what remains.
+- [ ] Run cells 5c + 5d in the human-data notebook (Chinese Wikipedia, Beijing Kids, student blogs); copy short/failed blog posts by hand.
+- [ ] Reddit: copy threads by hand (see chat 28 Oct for the list) → `Beijing descriptions/forums/reddit_*.txt`.
 - [ ] Ask in class: Reddit (approval needed), cut-off Claude *xhigh* answers.
