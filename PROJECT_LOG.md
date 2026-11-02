@@ -12,14 +12,16 @@ Course: LP Capstone Project, WS 2026, University of Vienna (Mina Karimi, Mariana
 | `beijing_llm_generated_descriptions.xlsx` | Moodle submission template filled from the CSV (one sheet per model). Rebuilt by the last notebook cell. |
 | `city_llm_generated_descriptions.xlsx` | Empty template from Moodle (unchanged). |
 | `beijing_llm_descriptions_tokenlimit_ARCHIVE.csv` | Runs of 6 reasoning settings with too-small limits (29 Oct), not used for the analysis. |
+| `beijing_llm_errors.csv` | Log of failed API calls (all were retried successfully). |
 | `token_probe.csv` | Token probe (12 calls, 8,000 tokens) used to set the new limits. |
 | `beijing_llm_descriptions_gemini_500tokens_ARCHIVE.csv` | First Gemini run at 500 tokens (320 calls). **Not used for the analysis** – kept to document why the token limit was raised. |
 | `beijing_preprocessing.ipynb` | Cleaning of LLM answers and human texts → `preprocessed/` (raw files unchanged). |
-| `beijing_human_data_collection.ipynb` | Human data: Wikipedia, Wikivoyage, Wikitravel, Britannica, official city websites (+ notes on Zhihu). |
+| `preprocessed/` | Cleaned tables: 1,440 LLM answers, 80 human documents, summary tables. |
+| `beijing_human_data_collection.ipynb` | Human data: websites, Chinese Wikipedia, Beijing Kids, study-abroad blogs (+ notes on Zhihu, Baidu Baike, Reddit). Tripadvisor was collected with the browser (see 2 Nov). |
 | `Beijing descriptions/websites/` | Human narrative texts (6 English sources + Chinese Wikipedia + Baidu Baike). |
 | `Beijing descriptions/blogs/` | Beijing Kids family profiles + study-abroad blogs (CSV + combined TXT). |
-| `Beijing descriptions/forums/` | Zhihu forum answers (12, Chinese), CSV + combined TXT. |
-| `Beijing descriptions/sources_log.csv` | Every human source with URL, access date, size and collection method. |
+| `Beijing descriptions/forums/` | Zhihu answers (12, Chinese) and Tripadvisor forum (13 threads, 86 posts), each CSV + combined TXT. |
+| `Beijing descriptions/sources_log.csv` | Every human source with URL, access date, size, collection method and status (incl. sources without access). |
 
 ## Experimental design (final)
 
@@ -35,7 +37,8 @@ Slide set 5 (Project Settings), slide 15 – confirmed with slide set 6 (Data Co
 | Sonar Reasoning Pro | omitted | omitted | 1 | 80 |
 | **Total** | | | **18** | **1,440** |
 
-* `maxTokens`: 500 for all models, **1,500 for Gemini 3.5 Flash** (see 28 Oct).
+* `maxTokens`: 500 for all models, **1,500 for Gemini 3.5 Flash** (see 28 Oct). Raised after the token probe
+  (29 Oct): Gemini low/medium/high 4,000, GPT-5.5 high/xhigh 3,000, Claude xhigh 2,500. Stored per row in the CSV.
 * Prompt and the 16 perspectives exactly as in `perspectives_prompt.ipynb`; only `city_name = "Beijing, China"`.
 * "Default" = parameter left out of the request, written as `"default"` in the Moodle template.
 
@@ -185,20 +188,6 @@ Slide set 5 (Project Settings), slide 15 – confirmed with slide set 6 (Data Co
 * Gemini LaTeX formulas: 109 of 320 answers (34 %). 857 of 1,440 answers end mid-sentence (truncation = last step).
 * Excel export (section 9) re-run: 640 / 320 / 320 / 80 / 80 rows. Preprocessing re-run on all 1,440 answers.
 
-## Open tasks
-- [x] Lecturers (29 Oct): token limit **may be raised where necessary**; incomplete sentences at the end should be **truncated** (do this as the last preprocessing step).
-- [x] Token probe done, new limits set, old rows archived (29 Oct).
-- [ ] Sonar: token probe (notebook 6b, 2 calls) once budget is back → if confirmed, raise Sonar limit and re-run its 80 calls. Likely cause: Sonar Reasoning Pro's think block is no longer returned in the content, but still counts towards maxTokens.
-- [x] Remaining 419 calls done (1 Nov), Excel export + preprocessing re-run.
-- [ ] Preprocessing, last step: cut every answer after its last complete sentence (all settings, since 500-token answers end mid-sentence too).
-- [ ] Run the remaining 640 calls (Gemini 1500 → GPT reasoning), re-export the Excel file, check GPT *xhigh* for
-      cut-off answers.
-- [x] Preprocessing (29 Oct, `beijing_preprocessing.ipynb`). Still open: Chinese texts (translation or multilingual embeddings); re-run preprocessing after the remaining 419 calls.
-- [ ] 5-minute presentation (slide set 6): name + city / human data / AI data / preprocessing / what remains.
-- [ ] Run cells 5c + 5d in the human-data notebook (Chinese Wikipedia, Beijing Kids, student blogs); copy short/failed blog posts by hand.
-- [ ] Reddit: copy threads by hand (see chat 28 Oct for the list) → `Beijing descriptions/forums/reddit_*.txt`.
-- [ ] Ask in class: Reddit (approval needed), cut-off Claude *xhigh* answers.
-
 ### 2 Nov – Session recap check, Tripadvisor forum
 * Checked the session recap (27 Oct) against the project: number of sources, perspective-style search, maxTokens
   per row, high/xhigh last with higher limits, description counts (1,440) and the 5-slide structure all match.
@@ -211,7 +200,7 @@ Slide set 5 (Project Settings), slide 15 – confirmed with slide set 6 (Data Co
 * Reddit: blocked for the automated browser as well (site not allowed) → manual collection by me.
 * Rule for `sources_log.csv`: a source is logged as "no access" only if the automated **and** the manual attempt
   failed. Logged now: Airbnb (no Beijing data exists at all). Douban, Tieba, Xiaohongshu, Trip.com: automated
-  failed, manual attempt still open.
+  failed, manual attempt followed (see below).
 * Preprocessing notebook: Tripadvisor added (one document per thread) → 80 human documents, 89,619 English words,
   58,292 Chinese characters. Slides 2 and 4 updated.
 * Baidu Tieba: manual attempt failed too (login via app QR code or Baidu account, registration only with a
@@ -219,7 +208,19 @@ Slide set 5 (Project Settings), slide 15 – confirmed with slide set 6 (Data Co
 * Douban (manual, 2 Nov): groups and posts are readable without login (only replying needs an account) → not
   "no access". But the groups found with 北京生活 are mostly dating ads, rentals and ads, little first-person
   content. Next: search the 讨论 tab (北漂 感受/经历, 在北京生活 体验) and collect slowly via browser.
-- [ ] Chinese human sources: more forum posts (Douban), Xiaohongshu test, then decide translation vs.
-      multilingual embeddings for all Chinese texts (zh Wikipedia, Baidu Baike, Zhihu, Douban).
 * Xiaohongshu: manual attempt failed too (search and notes need login, phone login fixed to +86, otherwise QR code
   via Xiaohongshu/WeChat app) → logged as "no access".
+
+## Open tasks (state 2 Nov)
+- [ ] Reddit: copy threads by hand → `Beijing descriptions/forums/reddit_*.txt` (perspectives still thin: child, Christian, Muslim, Hindu).
+- [ ] Douban: collect first-person posts slowly via browser (讨论 search: 北漂 感受/经历, 在北京生活 体验).
+- [ ] Trip.com: manual attempt still open (or drop).
+- [ ] Chinese texts: decide translation (document the tool) vs. multilingual embeddings.
+- [ ] Sonar: token probe (notebook 6b, 2 calls) → if confirmed, raise the Sonar limit and re-run its 80 calls.
+- [ ] Preprocessing, last step: cut answers after the last complete sentence (`APPLY_TRUNCATION`, switched off).
+- [ ] Ask in class: answer length depends on the token limit → length-normalised comparison?
+- [ ] Optional: U Tokyo Christian blog, copy by hand.
+
+Done: 1,440 / 1,440 LLM answers (1 Nov), token probe and new limits (29 Oct), preprocessing incl. Tripadvisor
+(2 Nov), presentation for 3 Nov.
+
