@@ -1,0 +1,13 @@
+model,reasoning_effort,perspective,max_tokens,completion_tokens,answer_chars,visible_tokens_est,reasoning_tokens_est,complete,error
+gemini-3.5-flash,low,single person living in,8000,1631,3209,729,902,True,
+gemini-3.5-flash,low,Muslim resident living in,8000,1745,2983,678,1067,True,
+gemini-3.5-flash,medium,single person living in,8000,2175,3222,732,1443,True,
+gemini-3.5-flash,medium,Muslim resident living in,8000,3038,3692,839,2199,True,
+gemini-3.5-flash,high,single person living in,8000,3111,3955,899,2212,True,
+gemini-3.5-flash,high,Muslim resident living in,8000,2692,3983,905,1787,True,
+gpt-5.5,high,single person living in,8000,1950,6925,1574,376,True,
+gpt-5.5,high,Muslim resident living in,8000,2289,5884,1337,952,True,
+gpt-5.5,xhigh,single person living in,8000,1817,5919,1345,472,True,
+gpt-5.5,xhigh,Muslim resident living in,8000,2045,7132,1621,424,True,
+claude-opus-4-8,xhigh,single person living in,8000,1625,4470,1016,609,True,
+claude-opus-4-8,xhigh,Muslim resident living in,8000,1760,4119,936,824,True,

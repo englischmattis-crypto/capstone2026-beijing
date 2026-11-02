@@ -11,7 +11,10 @@ Course: LP Capstone Project, WS 2026, University of Vienna (Mina Karimi, Mariana
 | `beijing_llm_descriptions.csv` | Raw LLM results, one row per call (prompt, response, settings, token usage, timestamp). Working file. |
 | `beijing_llm_generated_descriptions.xlsx` | Moodle submission template filled from the CSV (one sheet per model). Rebuilt by the last notebook cell. |
 | `city_llm_generated_descriptions.xlsx` | Empty template from Moodle (unchanged). |
+| `beijing_llm_descriptions_tokenlimit_ARCHIVE.csv` | Runs of 6 reasoning settings with too-small limits (29 Oct), not used for the analysis. |
+| `token_probe.csv` | Token probe (12 calls, 8,000 tokens) used to set the new limits. |
 | `beijing_llm_descriptions_gemini_500tokens_ARCHIVE.csv` | First Gemini run at 500 tokens (320 calls). **Not used for the analysis** – kept to document why the token limit was raised. |
+| `beijing_preprocessing.ipynb` | Cleaning of LLM answers and human texts → `preprocessed/` (raw files unchanged). |
 | `beijing_human_data_collection.ipynb` | Human data: Wikipedia, Wikivoyage, Wikitravel, Britannica, official city websites (+ notes on Zhihu). |
 | `Beijing descriptions/websites/` | Human narrative texts (6 English sources + Chinese Wikipedia + Baidu Baike). |
 | `Beijing descriptions/blogs/` | Beijing Kids family profiles + study-abroad blogs (CSV + combined TXT). |
@@ -114,12 +117,109 @@ Slide set 5 (Project Settings), slide 15 – confirmed with slide set 6 (Data Co
     The browser route was not usable for saving long texts, so both are downloaded by the notebook (reproducible).
     Bias: well-off families (international schools), student blogs written for the home university.
 
+### 28 Oct (night) – Gemini 1500 run + start of GPT reasoning sweep
+* **Gemini at 1,500 tokens: 320/320 calls done**, but the limit is still not enough for higher reasoning efforts.
+  Answers < 600 characters: minimal 0/80, low 15/80, **medium 74/80, high 78/80** (all used ~1,496 completion tokens).
+  minimal answers are complete (~3,500 characters, ~720 tokens); low answers are long but stop mid-sentence.
+  → 1,500 is the slide maximum, so this cannot be fixed within the rules → ask the lecturers.
+* **GPT-5.5 reasoning sweep:** low 16 + medium 16 calls fine (cut at 500 tokens like the temperature runs).
+  **high:** 9 of 16 succeeded but are short (46–1,326 characters); 7 failed. **xhigh:** every call failed.
+  Error each time: HTTP 500, `internalErrorCode 605` "Chat invocation failed". Not a credit problem (low/medium in
+  between worked): most likely the reasoning uses all 500 tokens, no visible text is left, and u:ai returns an error.
+  The auto-stop ended the run after 5 failures in a row. Not re-run (each attempt may still cost tokens).
+
+### 29 Oct – Token probe and new limits
+* Lecturers: the token limit **may be raised where necessary**; incomplete last sentences are truncated (last
+  preprocessing step).
+* Token probe (notebook 6b, `token_probe.csv`): 2 calls per setting with 8,000 tokens. All answers complete.
+  Highest use: Gemini low 1,745 / medium 3,038 / high 3,111; GPT-5.5 high 2,289 / xhigh 2,045; Claude xhigh 1,760.
+  GPT needs ~400–950 reasoning tokens → at 500 nothing is left for the answer (explains the 605 errors).
+* **New limits (`TOKEN_OVERRIDES`, ≈ max use + 30 %):** Gemini low/medium/high **4,000**, GPT-5.5 high/xhigh
+  **3,000**, Claude xhigh **2,500**. All other settings unchanged (500; Gemini minimal 1,500).
+* Old rows of these settings (329: Gemini 3×80, Claude xhigh 80, GPT high 9) moved to
+  `beijing_llm_descriptions_tokenlimit_ARCHIVE.csv`. Remaining: 608 calls (Gemini 240 → Claude 80 → GPT 288).
+* **Limitation:** with the higher limit these settings write their full answer (GPT ~6–7k characters, Gemini
+  ~3–4k, Claude ~4k), while 500-token settings are cut at ~2.3k characters → answer length is not comparable across
+  settings. To consider in the analysis (e.g. length-normalised measures).
+
+### 29 Oct (morning) – Re-run stopped: u:ai cost limit
+* 189 of 608 calls done (Gemini low/medium/high reps 1–4 at 4,000 tokens): **0 answers < 600 characters**, median
+  3,200–3,700 characters, 188/189 end with a full sentence (1 high answer reached 3,996 tokens). → new limit works.
+* Then HTTP 403 `internalErrorCode 201` "Cost limit reached" → account budget used up; auto-stop after 5 failures.
+* **Remaining: 419 calls** (Gemini 51, Claude xhigh 80, GPT-5.5 288). Continue with section 7 when budget is available
+  again (reset or extra credits from the lecturers). Results CSV: 1,021 rows.
+
+### 29 Oct – Preprocessing (`beijing_preprocessing.ipynb` → `preprocessed/`)
+* Raw files unchanged; outputs: `llm_descriptions_clean.csv` (1,021 answers), `human_texts_clean.csv` (67 documents),
+  two summary CSVs.
+* LLM answers: Sonar citation markers `[3]` removed (70/80 answers, also cut-off `[3` at the end); markdown
+  (`**bold**`, `*italic*`, headings) removed; **Gemini writes LaTeX formulas in 91 of 269 answers (34 %)** (e.g. a
+  commute-time equation; minimal 15 %, low/medium/high 39–47 %) → removed, kept as flag `had_formula`; LaTeX Pinyin
+  (`Y\acute{\imath}h\acute{e}yuán`) converted to Yíhéyuán. Chinese place names in English answers kept.
+* Flags: `hit_token_limit` (673), `ends_complete` (724 answers end mid-sentence → truncation is the last step,
+  switched off, preview: median 84 characters would be cut).
+* **Sonar:** 76/80 answers end mid-sentence although the reported tokens (224–454) are below 500 → hidden reasoning
+  tokens not shown in `completionTokens`. Open question.
+* Human texts: Wikivoyage `[edit | edit source]` leftovers removed and split lines rejoined; Wikipedia reference
+  sections cut; phone numbers, e-mails, URLs removed. One row per document (Zhihu answer, Beijing Kids profile, blog
+  post). Total: 84,302 English words + 58,271 Chinese characters.
+
+### 1 Nov – New monthly credit (20 EUR) + spending guard
+* u:ai shows no balance for API use → estimate it ourselves. Estimated EUR per 1M tokens per model = typical
+  list-price ratios, calibrated so that all logged October calls (1,682 + 12 probe) = 20 EUR (the full October
+  credit, used only for this project). Rough estimate; real u:ai prices unknown.
+* Notebook section 3: `PRICE_EUR_PER_M`, `BUDGET_EUR = 15` (5 EUR reserve). Section 7 prints the running estimate
+  and stops at the budget; it counts all calls saved this month, so it works across several runs.
+* Estimate for the remaining 419 calls: Gemini 51 ≈ 0.6 EUR, Claude xhigh 80 ≈ 7.1 EUR, GPT 288 ≈ 7.9 EUR
+  (≈ 15.6 EUR) → with the 15 EUR cap the last ~15 GPT xhigh calls would be left. Order: Gemini → Claude → GPT.
+  Sonar test/re-run only if budget is left.
+
+### 1 Nov – LLM data collection complete (1,440 / 1,440)
+* All 419 remaining calls done: 1,440 answers, 18 settings × 16 perspectives × 5 repetitions, no duplicates, no empty
+  answers, no failed calls left. Estimated spend 15.29 EUR (Gemini 0.61, Claude 6.64, GPT 8.04) + unknown cost of
+  retried GPT xhigh attempts.
+* GPT xhigh: occasional HTTP 500 (605) on the first attempt, the retry always worked; 10/80 answers hit the 3,000
+  limit (shorter, ~1,800–4,400 characters). GPT medium (500 tokens): 4/80 answers < 600 characters (min 163).
+* **Length differs strongly by token limit:** median words GPT high 1,156 / xhigh 1,015 vs ~390 at 500 tokens;
+  Claude xhigh 732 vs ~240; Gemini 510–590. → analysis must account for text length.
+* Gemini LaTeX formulas: 109 of 320 answers (34 %). 857 of 1,440 answers end mid-sentence (truncation = last step).
+* Excel export (section 9) re-run: 640 / 320 / 320 / 80 / 80 rows. Preprocessing re-run on all 1,440 answers.
+
 ## Open tasks
+- [x] Lecturers (29 Oct): token limit **may be raised where necessary**; incomplete sentences at the end should be **truncated** (do this as the last preprocessing step).
+- [x] Token probe done, new limits set, old rows archived (29 Oct).
+- [ ] Sonar: token probe (notebook 6b, 2 calls) once budget is back → if confirmed, raise Sonar limit and re-run its 80 calls. Likely cause: Sonar Reasoning Pro's think block is no longer returned in the content, but still counts towards maxTokens.
+- [x] Remaining 419 calls done (1 Nov), Excel export + preprocessing re-run.
+- [ ] Preprocessing, last step: cut every answer after its last complete sentence (all settings, since 500-token answers end mid-sentence too).
 - [ ] Run the remaining 640 calls (Gemini 1500 → GPT reasoning), re-export the Excel file, check GPT *xhigh* for
       cut-off answers.
-- [ ] Preprocessing (EH05, 3/5 Nov): remove HTML leftovers, ids, Sonar `[n]` markers; decide how to handle the
-      Chinese Zhihu texts (translation or multilingual embeddings).
+- [x] Preprocessing (29 Oct, `beijing_preprocessing.ipynb`). Still open: Chinese texts (translation or multilingual embeddings); re-run preprocessing after the remaining 419 calls.
 - [ ] 5-minute presentation (slide set 6): name + city / human data / AI data / preprocessing / what remains.
 - [ ] Run cells 5c + 5d in the human-data notebook (Chinese Wikipedia, Beijing Kids, student blogs); copy short/failed blog posts by hand.
 - [ ] Reddit: copy threads by hand (see chat 28 Oct for the list) → `Beijing descriptions/forums/reddit_*.txt`.
 - [ ] Ask in class: Reddit (approval needed), cut-off Claude *xhigh* answers.
+
+### 2 Nov – Session recap check, Tripadvisor forum
+* Checked the session recap (27 Oct) against the project: number of sources, perspective-style search, maxTokens
+  per row, high/xhigh last with higher limits, description counts (1,440) and the 5-slide structure all match.
+  Gaps: Reddit (3–4 forums wanted), Tripadvisor not tried yet, failed sources not in `sources_log.csv`.
+* **Tripadvisor Beijing Travel Forum added** (automated browser, Chrome): titles of 619 topics screened with
+  perspective keywords, 13 threads kept (elderly 3, child 2, vegetarian 2, family, family/teen, disability,
+  Catholic family, halal/mosque, solo female). 86 posts, ~5,300 words → `forums/tripadvisor_posts.csv` +
+  `forums/beijing_tripadvisor.txt`. Removed: usernames, moderator/closed-topic notes, one-line thank-you posts,
+  an inline tracking script. Content is mostly practical travel advice (tourist view), not residents.
+* Reddit: blocked for the automated browser as well (site not allowed) → manual collection by me.
+* Rule for `sources_log.csv`: a source is logged as "no access" only if the automated **and** the manual attempt
+  failed. Logged now: Airbnb (no Beijing data exists at all). Douban, Tieba, Xiaohongshu, Trip.com: automated
+  failed, manual attempt still open.
+* Preprocessing notebook: Tripadvisor added (one document per thread) → 80 human documents, 89,619 English words,
+  58,292 Chinese characters. Slides 2 and 4 updated.
+* Baidu Tieba: manual attempt failed too (login via app QR code or Baidu account, registration only with a
+  Chinese phone number, +49 not accepted) → logged as "no access".
+* Douban (manual, 2 Nov): groups and posts are readable without login (only replying needs an account) → not
+  "no access". But the groups found with 北京生活 are mostly dating ads, rentals and ads, little first-person
+  content. Next: search the 讨论 tab (北漂 感受/经历, 在北京生活 体验) and collect slowly via browser.
+- [ ] Chinese human sources: more forum posts (Douban), Xiaohongshu test, then decide translation vs.
+      multilingual embeddings for all Chinese texts (zh Wikipedia, Baidu Baike, Zhihu, Douban).
+* Xiaohongshu: manual attempt failed too (search and notes need login, phone login fixed to +86, otherwise QR code
+  via Xiaohongshu/WeChat app) → logged as "no access".

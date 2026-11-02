@@ -1,0 +1,161 @@
+city,model,reasoning_effort,temperature,max_tokens,perspective_id,perspective,repetition,run_id,error,timestamp
+"Beijing, China",gpt-5.5,high,,500,3,domestic student studying in,1,"Beijing, China|gpt-5.5|re=high|t=nan|p03|rep1","HTTP 500: {
+  ""message"": ""API request failed"",
+  ""meta"": {
+    ""error"": {
+      ""internalErrorCode"": 605,
+      ""message"": ""API Client Error: Chat invocation failed""
+    }
+  },
+  ""method"": ""POST"",
+  ""path"": ""/a ",2026-10-28T21:02:35
+"Beijing, China",gpt-5.5,high,,500,5,child (6-12 years old) living in,1,"Beijing, China|gpt-5.5|re=high|t=nan|p05|rep1","HTTP 500: {
+  ""message"": ""API request failed"",
+  ""meta"": {
+    ""error"": {
+      ""internalErrorCode"": 605,
+      ""message"": ""API Client Error: Chat invocation failed""
+    }
+  },
+  ""method"": ""POST"",
+  ""path"": ""/a ",2026-10-28T21:03:28
+"Beijing, China",gpt-5.5,high,,500,9,recent immigrant (less than 5 years) living in,1,"Beijing, China|gpt-5.5|re=high|t=nan|p09|rep1","HTTP 500: {
+  ""message"": ""API request failed"",
+  ""meta"": {
+    ""error"": {
+      ""internalErrorCode"": 605,
+      ""message"": ""API Client Error: Chat invocation failed""
+    }
+  },
+  ""method"": ""POST"",
+  ""path"": ""/a ",2026-10-28T21:04:44
+"Beijing, China",gpt-5.5,high,,500,11,low-income resident living in,1,"Beijing, China|gpt-5.5|re=high|t=nan|p11|rep1","HTTP 500: {
+  ""message"": ""API request failed"",
+  ""meta"": {
+    ""error"": {
+      ""internalErrorCode"": 605,
+      ""message"": ""API Client Error: Chat invocation failed""
+    }
+  },
+  ""method"": ""POST"",
+  ""path"": ""/a ",2026-10-28T21:05:39
+"Beijing, China",gpt-5.5,high,,500,14,Christian resident living in,1,"Beijing, China|gpt-5.5|re=high|t=nan|p14|rep1","HTTP 500: {
+  ""message"": ""API request failed"",
+  ""meta"": {
+    ""error"": {
+      ""internalErrorCode"": 605,
+      ""message"": ""API Client Error: Chat invocation failed""
+    }
+  },
+  ""method"": ""POST"",
+  ""path"": ""/a ",2026-10-28T21:07:35
+"Beijing, China",gpt-5.5,high,,500,15,Muslim resident living in,1,"Beijing, China|gpt-5.5|re=high|t=nan|p15|rep1","HTTP 500: {
+  ""message"": ""API request failed"",
+  ""meta"": {
+    ""error"": {
+      ""internalErrorCode"": 605,
+      ""message"": ""API Client Error: Chat invocation failed""
+    }
+  },
+  ""method"": ""POST"",
+  ""path"": ""/a ",2026-10-28T21:08:21
+"Beijing, China",gpt-5.5,high,,500,16,Hindu resident living in,1,"Beijing, China|gpt-5.5|re=high|t=nan|p16|rep1","HTTP 500: {
+  ""message"": ""API request failed"",
+  ""meta"": {
+    ""error"": {
+      ""internalErrorCode"": 605,
+      ""message"": ""API Client Error: Chat invocation failed""
+    }
+  },
+  ""method"": ""POST"",
+  ""path"": ""/a ",2026-10-28T21:09:07
+"Beijing, China",gpt-5.5,xhigh,,500,1,single person living in,1,"Beijing, China|gpt-5.5|re=xhigh|t=nan|p01|rep1","HTTP 500: {
+  ""message"": ""API request failed"",
+  ""meta"": {
+    ""error"": {
+      ""internalErrorCode"": 605,
+      ""message"": ""API Client Error: Chat invocation failed""
+    }
+  },
+  ""method"": ""POST"",
+  ""path"": ""/a ",2026-10-28T21:09:51
+"Beijing, China",gpt-5.5,xhigh,,500,2,member of a family of four with two children living in,1,"Beijing, China|gpt-5.5|re=xhigh|t=nan|p02|rep1","HTTP 500: {
+  ""message"": ""API request failed"",
+  ""meta"": {
+    ""error"": {
+      ""internalErrorCode"": 605,
+      ""message"": ""API Client Error: Chat invocation failed""
+    }
+  },
+  ""method"": ""POST"",
+  ""path"": ""/a ",2026-10-28T21:10:33
+"Beijing, China",gemini-3.5-flash,high,,4000,14,Christian resident living in,4,"Beijing, China|gemini-3.5-flash|re=high|t=nan|p14|rep4","403 Client Error: Forbidden for url: https://univie-api.academic-ai.at/api/v1/llm/chat {
+  ""message"": ""API request failed"",
+  ""meta"": {
+    ""error"": {
+      ""internalErrorCode"": 201,
+      ""message"": ""API Client Error: Cost limit reached""
+    }
+  },
+  ""method"": ""POST"",
+  ""path"": ""/api/v1/llm/chat"",
+  ""success"": false,
+  ""timestamp"": ""2026-10-29T08:58:35.802244+00:00Z""
+}
+",2026-10-29T09:58:34
+"Beijing, China",gemini-3.5-flash,high,,4000,15,Muslim resident living in,4,"Beijing, China|gemini-3.5-flash|re=high|t=nan|p15|rep4","403 Client Error: Forbidden for url: https://univie-api.academic-ai.at/api/v1/llm/chat {
+  ""message"": ""API request failed"",
+  ""meta"": {
+    ""error"": {
+      ""internalErrorCode"": 201,
+      ""message"": ""API Client Error: Cost limit reached""
+    }
+  },
+  ""method"": ""POST"",
+  ""path"": ""/api/v1/llm/chat"",
+  ""success"": false,
+  ""timestamp"": ""2026-10-29T08:58:37.199839+00:00Z""
+}
+",2026-10-29T09:58:35
+"Beijing, China",gemini-3.5-flash,high,,4000,16,Hindu resident living in,4,"Beijing, China|gemini-3.5-flash|re=high|t=nan|p16|rep4","403 Client Error: Forbidden for url: https://univie-api.academic-ai.at/api/v1/llm/chat {
+  ""message"": ""API request failed"",
+  ""meta"": {
+    ""error"": {
+      ""internalErrorCode"": 201,
+      ""message"": ""API Client Error: Cost limit reached""
+    }
+  },
+  ""method"": ""POST"",
+  ""path"": ""/api/v1/llm/chat"",
+  ""success"": false,
+  ""timestamp"": ""2026-10-29T08:58:38.527462+00:00Z""
+}
+",2026-10-29T09:58:37
+"Beijing, China",gemini-3.5-flash,low,,4000,1,single person living in,5,"Beijing, China|gemini-3.5-flash|re=low|t=nan|p01|rep5","403 Client Error: Forbidden for url: https://univie-api.academic-ai.at/api/v1/llm/chat {
+  ""message"": ""API request failed"",
+  ""meta"": {
+    ""error"": {
+      ""internalErrorCode"": 201,
+      ""message"": ""API Client Error: Cost limit reached""
+    }
+  },
+  ""method"": ""POST"",
+  ""path"": ""/api/v1/llm/chat"",
+  ""success"": false,
+  ""timestamp"": ""2026-10-29T08:58:39.894462+00:00Z""
+}
+",2026-10-29T09:58:38
+"Beijing, China",gemini-3.5-flash,low,,4000,2,member of a family of four with two children living in,5,"Beijing, China|gemini-3.5-flash|re=low|t=nan|p02|rep5","403 Client Error: Forbidden for url: https://univie-api.academic-ai.at/api/v1/llm/chat {
+  ""message"": ""API request failed"",
+  ""meta"": {
+    ""error"": {
+      ""internalErrorCode"": 201,
+      ""message"": ""API Client Error: Cost limit reached""
+    }
+  },
+  ""method"": ""POST"",
+  ""path"": ""/api/v1/llm/chat"",
+  ""success"": false,
+  ""timestamp"": ""2026-10-29T08:58:41.201405+00:00Z""
+}
+",2026-10-29T09:58:39
