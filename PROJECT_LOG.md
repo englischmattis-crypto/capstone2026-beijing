@@ -211,15 +211,32 @@ Slide set 5 (Project Settings), slide 15 – confirmed with slide set 6 (Data Co
 * Xiaohongshu: manual attempt failed too (search and notes need login, phone login fixed to +86, otherwise QR code
   via Xiaohongshu/WeChat app) → logged as "no access".
 
+### 3 Nov – Slide set 7 (reproducibility) applied
+* README rewritten with the essentials from slide 10: overview (author, contact, status), files and main columns,
+  short methods, run order, requirements, licence and usage note, related sources. Added `requirements.txt`.
+* Repository stays private: human texts are third-party content, used for research only (§42h UrhG). No open
+  licence, DOI or public repository for now (only needed if the data is published).
+
+### 3 Nov – Lecturers' decision: no translation
+* In class: texts in other languages are **not translated** into English, because place names can get changed in
+  the translation. Instead, an **LLM extracts the place names from the text in its original language** (Chinese
+  Wikipedia, Baidu Baike, Zhihu, later Douban). This closes the open question "translation vs. multilingual
+  embeddings" for the place name extraction.
+* Idea for the normalisation step: let the extraction return the original name (e.g. 故宫) and match it to the
+  English name via geocoding (same OSM object / coordinates), not via a text translation.
+
 ## Open tasks (state 2 Nov)
 - [ ] Reddit: copy threads by hand → `Beijing descriptions/forums/reddit_*.txt` (perspectives still thin: child, Christian, Muslim, Hindu).
 - [ ] Douban: collect first-person posts slowly via browser (讨论 search: 北漂 感受/经历, 在北京生活 体验).
 - [ ] Trip.com: manual attempt still open (or drop).
-- [ ] Chinese texts: decide translation (document the tool) vs. multilingual embeddings.
+- [x] Chinese texts: no translation (lecturers, 3 Nov). Place names are extracted by an LLM in the original language.
 - [ ] Sonar: token probe (notebook 6b, 2 calls) → if confirmed, raise the Sonar limit and re-run its 80 calls.
 - [ ] Preprocessing, last step: cut answers after the last complete sentence (`APPLY_TRUNCATION`, switched off).
 - [ ] Ask in class: answer length depends on the token limit → length-normalised comparison?
 - [ ] Optional: U Tokyo Christian blog, copy by hand.
+- [ ] Slide set 8 (next session): place name extraction (multilingual GLiNER for Chinese texts?), normalisation,
+      geocoding (Nominatim), spatial filter, KDE maps (A: GPT temperatures 64 maps, B: GPT/Claude/Gemini medium
+      48 maps, plus human texts), named entity extraction with GPT-5.5 for Jaccard.
 
 Done: 1,440 / 1,440 LLM answers (1 Nov), token probe and new limits (29 Oct), preprocessing incl. Tripadvisor
 (2 Nov), presentation for 3 Nov.
