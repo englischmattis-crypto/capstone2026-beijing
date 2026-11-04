@@ -11,6 +11,8 @@ Course: LP Capstone Project, WS 2026, University of Vienna (Mina Karimi, Mariana
 | `beijing_llm_descriptions.csv` | Raw LLM results, one row per call (prompt, response, settings, token usage, timestamp). Working file. |
 | `beijing_llm_generated_descriptions.xlsx` | Moodle submission template filled from the CSV (one sheet per model). Rebuilt by the last notebook cell. |
 | `city_llm_generated_descriptions.xlsx` | Empty template from Moodle (unchanged). |
+| `beijing_llm_descriptions_sonar_500tokens_ARCHIVE.csv` | Sonar at 500 tokens (replaced 4 Nov), not used for the analysis. |
+| `beijing_llm_descriptions_gpt_medium_500tokens_ARCHIVE.csv` | GPT-5.5 medium at 500 tokens (replaced 4 Nov), not used for the analysis. |
 | `beijing_llm_descriptions_tokenlimit_ARCHIVE.csv` | Runs of 6 reasoning settings with too-small limits (29 Oct), not used for the analysis. |
 | `beijing_llm_errors.csv` | Log of failed API calls (all were retried successfully). |
 | `token_probe.csv` | Token probe (12 calls, 8,000 tokens) used to set the new limits. |
@@ -225,15 +227,118 @@ Slide set 5 (Project Settings), slide 15 – confirmed with slide set 6 (Data Co
 * Idea for the normalisation step: let the extraction return the original name (e.g. 故宫) and match it to the
   English name via geocoding (same OSM object / coordinates), not via a text translation.
 
+### 3 Nov – Check of GPT-5.5 medium: re-run planned
+* Check of the 80 GPT-5.5 medium answers (500 tokens): all 80 use exactly 500 completion tokens, but hidden
+  reasoning takes a varying share of them. Visible answer length: median 313 words (low: 365, temperature
+  settings: ~387), minimum 26 words. Distribution: 45 answers 300–353 words, 25 answers 150–300, 8 answers
+  50–150, 2 answers under 50 (worst: p13 high-income resident, rep 2, 26 words, ends mid-sentence).
+* Content of the existing answers is fine (no duplicates, concrete places), but the length is not comparable
+  with the other settings, and some answers are too thin for place name extraction.
+* Decision: **re-run all 80 medium calls with a higher limit, 1,000 or 1,500 tokens** (not decided yet). All 80,
+  not only the short ones, so there is one token limit per setting.
+* Notes for choosing the limit: in the token probe (29 Oct) GPT-5.5 high used ~380–950 reasoning tokens +
+  ~1,300–1,600 visible tokens. Medium reasons less, so 1,000 should be enough that no answer gets starved, but most
+  answers will still hit the limit. With 1,500 more answers may end on their own. Either way the answers stay
+  longer than at 500 tokens → mention it in the length-normalisation question.
+* Old 500-token medium answers: move to an archive CSV before the re-run (like the Gemini 500-token run).
+
+### 4 Nov – GPT-5.5 medium re-run set up (1,000 tokens)
+* Limit chosen: **1,000 tokens** (`TOKEN_OVERRIDES`). Reasons: (1) ~500 tokens for reasoning + ~500 for the visible
+  text → answer length close to the other 500-token GPT settings (low, temperature sweep); (2) budget: estimated
+  November spend 15.29 EUR, 80 calls at 1,000 ≈ 1.64 EUR (upper bound) → fits under `BUDGET_EUR = 17`; 1,500 would
+  be ≈ 2.43 EUR and exceed it.
+* 80 old 500-token medium rows moved to `beijing_llm_descriptions_gpt_medium_500tokens_ARCHIVE.csv`; main CSV now
+  1,360 rows. `MODEL_FILTER = ["gpt-5.5"]` → only the 80 medium calls are open (checked without API calls).
+* After the run: check for starved answers (< 150 words); re-run preprocessing and Excel export (section 9).
+
+### 4 Nov – Class notes (session 3 Nov, no written feedback) + slide sets 7/8
+* **Truncation:** ambivalent. Generally valid, since a cut-off sentence does not carry complete information, but
+  ideally decided per output. Plan: extract places from the full text and store each mention's character position
+  → flag mentions that lie only in the incomplete last sentence (`in_cut_tail`). Then both variants (with / without
+  tail) can be compared later without extra API calls.
+* **No translation** (confirmed): risk that translated place names can no longer be recognised/geocoded.
+* **Place name extraction: use an LLM** (recommended in slide set 8; spaCy/GLiNER/Geoparser are alternatives).
+  Chinese texts are processed in the original language.
+* Slide set 8 workflow: extraction → cleaning/normalisation (same place, different names; exclude "Beijing"/"China")
+  → Nominatim geocoding ("<place>, Beijing, China", 1 req/s, validate) → spatial filter (inside Beijing) → KDE
+  (weight = all mentions incl. repeats, summed over the 5 repetitions; one map per model × setting × perspective).
+  Mandatory: A) GPT temperatures 4 × 16 = 64 maps, B) GPT/Claude/Gemini medium 3 × 16 = 48 maps, + human texts.
+  Named entities (people, institutions, culture, traditions, everyday life; no places) with GPT-5.5 → CSV → Jaccard.
+* Cost estimate for extraction (all 1,440 LLM answers + 80 human docs, ~1.2M input tokens): GPT-5.5 ≈ 8–13 EUR,
+  Gemini Flash ≈ 2–3 EUR. Only the mandatory subset (560 answers + human) ≈ 40 % of that.
+
+### 4 Nov – Plan for November
+* This month's credit only for: (1) GPT-5.5 medium re-run (80 calls, ≈ 1.6 EUR), (2) Sonar hidden-reasoning
+  probe (notebook 6b, 2 calls at 8,000 tokens, ≤ 0.3 EUR) and, if confirmed, Sonar re-run (80 calls, ≈ 2 EUR at
+  1,500 tokens; would use most of the 3 EUR reserve → `BUDGET_EUR` must be raised for that).
+* Place/entity extraction (slide set 8) follows the course schedule and starts when there is new credit
+  (expected: new key from the lecturers or December credit).
+
+### 4 Nov – GPT-5.5 medium re-run checked (1,000 tokens)
+* 80/80 answers, none starved (min 370 words, median 690, max 763; old 500-token run: min 26, median 313).
+* All 80 hit the 1,000-token limit → cut at the end (to be handled by the end truncation). Reasoning used less than
+  the assumed ~500 tokens, so medium answers are ~1.8× longer than GPT low / temperature runs (median ~365–390 words)
+  → length comparability limitation, same as for high/xhigh.
+* Sonar probe (6b, 2 calls, 8,000 tokens): complete answers, 1,109–1,274 completion tokens, 5,266–6,100 chars.
+  Reported tokens ≈ visible text → no hidden reasoning visible in the count. Old Sonar run (500 tokens) median 270 words,
+  i.e. cut earlier than other 500-token settings. Re-run (≈1,700 tokens, ≈2 EUR) still open, decision pending.
+
+### 4 Nov – Sonar re-run set up (1,700 tokens)
+* Decision: re-run Sonar. Old answers were cut mid-sentence (76/80) at ~30 % of a full answer (median 1,741 chars vs.
+  5,266–6,100 in the probe) → would understate the places Sonar mentions. Claude's short answers are complete, Sonar's were not.
+* Limit **1,700 tokens** (`TOKEN_OVERRIDES`, probe max 1,274 + ~30 %). Estimated cost 1.7–2.2 EUR.
+* `BUDGET_EUR` raised 17 → 19 (November spend before the run ≈ 16.2 EUR) → ~1 EUR reserve left this month.
+* 80 old rows (27 Oct, 500 tokens) moved to `beijing_llm_descriptions_sonar_500tokens_ARCHIVE.csv`; main CSV 1,360 rows.
+  `MODEL_FILTER = ["sonar-reasoning-pro"]` → only the 80 Sonar calls are open (checked without API calls).
+
+### 4 Nov – Sonar re-run checked (1,700 tokens)
+* 80/80 answers, all complete (none hit the limit, no <think> blocks, no errors). 704–1,412 completion tokens
+  (median 1,063); 3,318–6,897 chars (median 5,250); 519–1,097 words (median 832).
+* Citation markers [n] in 76 answers → removed by preprocessing as before.
+* Estimated November spend now ≈ 17.7 EUR of BUDGET_EUR 19 (re-run ≈ 1.5 EUR). Main CSV complete: 1,440 rows.
+
+### 4 Nov – Preprocessing + Excel export re-run
+* `preprocessed/llm_descriptions_clean.csv` and `beijing_llm_generated_descriptions.xlsx` updated: 1,440 rows,
+  incl. new GPT-5.5 medium (1,000) and Sonar (1,700). Sonar citation markers removed (0 left).
+* Correction: Claude low/medium/high (500 tokens) also hit the limit in 80/80 answers (only 1–2 end complete), i.e. they
+  are cut like Mistral and the 500-token GPT settings, not complete. All 500-token settings are cut at the end.
+* Still hitting the higher limits: GPT-5.5 xhigh 10/80 at 3,000; GPT-5.5 high 1/80; Gemini high 1/80 → end truncation.
+
+### 4 Nov – Spatial signature (slide set 8): extraction notebook set up
+* New notebook `beijing_spatial_signature.ipynb` (sections 1–7 = extraction; normalisation, geocoding, spatial filter,
+  KDE follow once the extraction has run). Outputs in `spatial_signature/`.
+* **Scope:** only the 560 LLM descriptions needed for the mandatory analyses: A) GPT-5.5 temperature 0/0.5/1/1.5 (320),
+  B) GPT-5.5, Claude Opus 4.8, Gemini 3.5 Flash at medium reasoning (240). Human texts follow once their collection is complete.
+* **Method:** LLM extraction with GPT-5.5 (`reasoningEffort: "none"`, `temperature: 0`, maxTokens 2,000) on the cleaned
+  texts. One call per text returns both lists (places + named entities) → half the cost of two passes. Slides: LLM is one of
+  the four extraction options, GPT-5.5 is the suggested model for named entities. Boundary rule: anything that can be put on
+  a map (incl. campus, restaurant, shop) = place; people, organisations, brands, events, foods, traditions = named entity.
+  Names are copied as written (no translation).
+* **Counting:** LLM lists distinct names only; mentions are counted in Python on the text (all occurrences, longest name
+  first without overlaps, exact case first). `count_all` vs. `count_complete` (without the cut-off tail of answers that hit
+  the token limit) → truncation decision can be made later without new calls. Names not found in the text are flagged.
+* **Cost:** estimated ≈ 5 EUR for all 560. Current key: ≈ 1.8 EUR left (guard `BUDGET_EUR = 19.5` since 1 Nov) → ≈ 300 calls
+  now, the rest with the new key (set `SPEND_SINCE` / `BUDGET_EUR` in section 2). Order is repetition by repetition across all
+  7 settings, so a partial run stays balanced.
+* Tested offline with a fake API answer (parsing, counting, budget stop) – no API calls.
+
 ## Open tasks (state 2 Nov)
 - [ ] Reddit: copy threads by hand → `Beijing descriptions/forums/reddit_*.txt` (perspectives still thin: child, Christian, Muslim, Hindu).
 - [ ] Douban: collect first-person posts slowly via browser (讨论 search: 北漂 感受/经历, 在北京生活 体验).
 - [ ] Trip.com: manual attempt still open (or drop).
 - [x] Chinese texts: no translation (lecturers, 3 Nov). Place names are extracted by an LLM in the original language.
+- [x] GPT-5.5 medium: 500-token answers archived, limit 1,000 set (4 Nov).
+- [x] GPT-5.5 medium: 80 calls run and checked (4 Nov).
+- [x] Preprocessing and Excel export re-run (4 Nov).
+- [x] Sonar re-run decided and set up (4 Nov).
+- [x] Sonar: 80 calls run and checked (4 Nov).
 - [ ] Sonar: token probe (notebook 6b, 2 calls) → if confirmed, raise the Sonar limit and re-run its 80 calls.
-- [ ] Preprocessing, last step: cut answers after the last complete sentence (`APPLY_TRUNCATION`, switched off).
+- [ ] Truncation: decide per output (flag mentions in the cut-off tail, see 4 Nov) instead of one global switch.
 - [ ] Ask in class: answer length depends on the token limit → length-normalised comparison?
 - [ ] Optional: U Tokyo Christian blog, copy by hand.
+- [x] Extraction notebook for the 560 LLM descriptions set up (4 Nov).
+- [ ] ON HOLD (4 Nov): ask lecturers whether places + named entities may be extracted in one combined call, or whether the
+      suggested slide-12 prompt must be used in a separate call (≈ 10 instead of 5 EUR). Then run extraction (section 6).
 - [ ] Slide set 8 (next session): place name extraction (multilingual GLiNER for Chinese texts?), normalisation,
       geocoding (Nominatim), spatial filter, KDE maps (A: GPT temperatures 64 maps, B: GPT/Claude/Gemini medium
       48 maps, plus human texts), named entity extraction with GPT-5.5 for Jaccard.

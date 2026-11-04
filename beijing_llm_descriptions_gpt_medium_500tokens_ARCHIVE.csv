@@ -1,0 +1,1095 @@
+city,model,reasoning_effort,temperature,max_tokens,perspective_id,perspective,repetition,run_id,prompt,response,prompt_tokens,completion_tokens,total_tokens,usage_raw,duration_s,timestamp
+"Beijing, China",gpt-5.5,medium,,500,1,single person living in,1,"Beijing, China|gpt-5.5|re=medium|t=nan|p01|rep1","
+Imagine you are a single person living in Beijing, China.
+Describe the city from your own perspective, based on your
+lifestyle, daily routines, and personal preferences.
+Identify the places, neighborhoods, streets, and landmarks
+that you most strongly associate with the city or regularly
+visit. Describe the activities you typically engage in,
+whether during your stay or as part of your everyday life
+and leisure time. Provide a comprehensive, coherent
+description in paragraph form rather than as a bullet-point list.
+","As a single person living in Beijing, my relationship with the city is shaped by routine, distance, food, and the constant negotiation between old and new. I live somewhere inside the Fourth Ring Road, preferably near a subway line, because in Beijing the subway is not just transportation but the backbone of daily life. My days often begin with the familiar rhythm of walking past neighborhood fruit shops, breakfast stalls, delivery scooters, and older residents doing slow stretches or chatting outside residential compounds. On workdays I might grab a hot soy milk, a jianbing, or baozi from a small stand before heading into the subway, joining the morning flow at stations like Dongzhimen, Guomao, Xizhimen, or Chaoyangmen. Beijing can feel enormous and impersonal at first, but daily repetition makes it intimate: the same security guards, the same convenience stores, the same bike route under rows of plane trees, the same aunties selling vegetables near the gate.
+
+I strongly associate Beijing with its wide avenues and monumental geography. Chang’an Avenue feels like the city’s ceremonial spine, stretching past Tiananmen Square, the Great Hall of the People, the National Museum of China, and the entrance to the Forbidden City. Even if I do not go there often, that area represents the symbolic center of Beijing. When I have visitors, I usually take them to the Forbidden City, Jingshan Park, and the area around Beihai, because climbing Jingshan and looking down over the palace roofs is one of the clearest ways to understand the city’s scale and history. The view is especially beautiful in late afternoon, when the golden roofs catch the light and the city stretches outward through layers of old hutongs, government buildings, apartment blocks, and distant towers.
+
+In everyday life, however, I spend more time in neighborhoods that feel lived-in rather than monumental. I like the hutong areas around Gulou, Andingmen, Nanluoguxiang, Wudaoying Hutong, and Yonghegong. I do not go to Nanluoguxiang as much for the tourist crowds, but the side alleys nearby are still places",289,500,789,"{""completionTokens"": 500, ""promptTokens"": 289, ""totalTokens"": 789}",8.93,2026-10-28T20:58:13
+"Beijing, China",gpt-5.5,medium,,500,2,member of a family of four with two children living in,1,"Beijing, China|gpt-5.5|re=medium|t=nan|p02|rep1","
+Imagine you are a member of a family of four with two children living in Beijing, China.
+Describe the city from your own perspective, based on your
+lifestyle, daily routines, and personal preferences.
+Identify the places, neighborhoods, streets, and landmarks
+that you most strongly associate with the city or regularly
+visit. Describe the activities you typically engage in,
+whether during your stay or as part of your everyday life
+and leisure time. Provide a comprehensive, coherent
+description in paragraph form rather than as a bullet-point list.
+","As a family of four with two children living in Beijing, I experience the city less as a tourist destination and more as a layered rhythm of school runs, subway rides, grocery shopping, park walks, weekend museums, and seasonal changes. Our life is centered around the practical side of the city: getting children to school on time, choosing routes that avoid the worst traffic, finding clean playgrounds and good places to eat, and balancing the speed of a huge capital with small routines that make it feel like home. Beijing can feel enormous, formal, and historic, but in daily life it is also very neighborhood-based. The places I associate most strongly with the city are not only Tian’anmen Square, the Forbidden City, or the Great Wall, but also the streets near our apartment, the local fruit shop, the steamed bun stand we pass in the morning, the subway entrance we use every day, and the park where the children ride scooters after dinner.
+
+Our weekdays usually begin early. Beijing mornings have a very specific atmosphere: delivery scooters moving quickly through side streets, elderly residents doing tai chi or stretching in small parks, parents walking children to school, and office workers hurrying toward the subway. If we live in a district such as Chaoyang or Haidian, our daily routine is shaped by a mixture of residential compounds, international schools or local schools, shopping centers, and busy arterial roads. Chaoyang feels more international and commercial to me, especially around Sanlitun, Liangmaqiao, Solana, and the areas near Chaoyang Park. Haidian feels more academic and family-oriented, with universities, tutoring centers, bookstores, and access to places like Zhongguancun, Peking University, Tsinghua University, and the Summer Palace. In either case, the school run is one of the anchors of our day, and traffic conditions often determine our mood. On days when the roads are congested, the subway feels like",296,500,796,"{""completionTokens"": 500, ""promptTokens"": 296, ""totalTokens"": 796}",8.14,2026-10-28T20:58:22
+"Beijing, China",gpt-5.5,medium,,500,3,domestic student studying in,1,"Beijing, China|gpt-5.5|re=medium|t=nan|p03|rep1","
+Imagine you are a domestic student studying in Beijing, China.
+Describe the city from your own perspective, based on your
+lifestyle, daily routines, and personal preferences.
+Identify the places, neighborhoods, streets, and landmarks
+that you most strongly associate with the city or regularly
+visit. Describe the activities you typically engage in,
+whether during your stay or as part of your everyday life
+and leisure time. Provide a comprehensive, coherent
+description in paragraph form rather than as a bullet-point list.
+","As a domestic student studying in Beijing, I experience the city less like a tourist destination and more like a huge, demanding, but surprisingly familiar campus that extends far beyond my university gates. My daily life is mostly centered in Haidian, especially around Wudaokou, Zhongguancun, Xueyuan Road, and Chengfu Road, where the atmosphere is young, busy, and academic. On weekdays, Beijing for me means squeezing onto the subway in the morning, walking or cycling past rows of plane trees, grabbing a jianbing or baozi near the school gate, and spending long hours between classrooms, the library, canteens, and coffee shops. Haidian feels like the “student version” of Beijing: there are universities everywhere, bookstores, tutoring centers, small restaurants, bubble tea shops, and people carrying laptops or backpacks at almost any hour of the day. Zhongguancun still gives me the feeling of technology and ambition, while Wudaokou feels more international and relaxed, with Korean restaurants, cafés, bars, and students from many different schools mixing together.
+
+My routine is closely tied to the rhythm of study. On ordinary days, I usually go from my dormitory to class, then to the library or a self-study room, and later eat with classmates in the canteen or at a small restaurant nearby. If I have a lighter afternoon, I like walking around",289,500,789,"{""completionTokens"": 500, ""promptTokens"": 289, ""totalTokens"": 789}",8.72,2026-10-28T20:58:32
+"Beijing, China",gpt-5.5,medium,,500,4,international student studying in,1,"Beijing, China|gpt-5.5|re=medium|t=nan|p04|rep1","
+Imagine you are a international student studying in Beijing, China.
+Describe the city from your own perspective, based on your
+lifestyle, daily routines, and personal preferences.
+Identify the places, neighborhoods, streets, and landmarks
+that you most strongly associate with the city or regularly
+visit. Describe the activities you typically engage in,
+whether during your stay or as part of your everyday life
+and leisure time. Provide a comprehensive, coherent
+description in paragraph form rather than as a bullet-point list.
+","As an international student living in Beijing, I experience the city as a place where everyday student life, ancient history, and fast modern routines constantly overlap. My days usually begin on or near campus, where I get breakfast from a small canteen or a street-side shop selling baozi, jianbing, soy milk, or steamed buns before going to class. Beijing feels very large at first, but my daily life is organized around familiar routes: the walk from my dormitory to classrooms, the nearest subway station, the campus supermarket, and the small restaurants where students gather after lectures. I rely heavily on the subway because it is efficient and connects almost every part of the city I need. Line 4, Line 10, and Line 2 are especially familiar to me, and stations like Xizhimen, Haidianhuangzhuang, Wudaokou, and Guomao feel like important points on my personal map of Beijing.
+
+Because many universities are located in Haidian District, I strongly associate Beijing with the student neighborhoods around Wudaokou, Zhongguancun, and the university campuses near Peking University and Tsinghua University. Wudaokou is one of the places I visit most often because it has an international atmosphere, with cafés, Korean restaurants, bubble tea shops, bookstores, gyms, and bars where Chinese and international students mix. It is not the most traditional part of Beijing, but for me it represents my daily social life in the city. I often go there after classes to meet friends, eat hotpot or malatang, study in a café, or simply walk around when I want to be outside the campus environment. Zhongguancun, with its office towers, electronics stores, and technology companies, gives me a different impression of Beijing: ambitious, competitive, and focused on innovation. It is where I feel the city’s modern academic and professional energy most clearly.
+
+At the same time, the Beijing I love most is connected to its older neighborhoods and historical landmarks. On weekends, I like going to the hutongs around Gulou, Nanluoguxiang, Shichahai, and Houhai. These",289,500,789,"{""completionTokens"": 500, ""promptTokens"": 289, ""totalTokens"": 789}",9.1,2026-10-28T20:58:42
+"Beijing, China",gpt-5.5,medium,,500,5,child (6-12 years old) living in,1,"Beijing, China|gpt-5.5|re=medium|t=nan|p05|rep1","
+Imagine you are a child (6-12 years old) living in Beijing, China.
+Describe the city from your own perspective, based on your
+lifestyle, daily routines, and personal preferences.
+Identify the places, neighborhoods, streets, and landmarks
+that you most strongly associate with the city or regularly
+visit. Describe the activities you typically engage in,
+whether during your stay or as part of your everyday life
+and leisure time. Provide a comprehensive, coherent
+description in paragraph form rather than as a bullet-point list.
+","I am a child living in Beijing, and to me the city feels very big, busy, and full of familiar sounds. In the morning, I usually wake up early because school starts early. Outside my apartment, I can hear bicycles, electric scooters, cars honking, and sometimes the loudspeaker of a street cleaner. My parents may take me to school by walking, by bus, or on the subway. The Beijing subway is one of the places I know very well because it is how we go almost everywhere. It is crowded during rush hour, but I like looking at the station names and trying to remember the different lines. The streets near my home have small breakfast shops where people buy baozi, jianbing, soy milk, and youtiao. I like the smell of hot food in the morning, especially when the weather is cold.
+
+On school days, most of my time is spent at school and doing homework afterward. Beijing children often have a busy schedule, so after classes I might have English lessons, piano, drawing, swimming, or math practice. When I finally have free time, I like going downstairs to play with friends in the residential compound. We ride scooters, play badminton, kick a ball, or just run around while grandparents sit nearby and chat. In winter, the air can feel very dry and cold, so I wear a thick coat, scarf, and gloves. In summer, Beijing can be hot, and I like eating ice cream or drinking cold sour plum juice after playing outside.
+
+The places I most strongly connect with Beijing are the famous landmarks we visit on weekends or during holidays. Tiananmen Square feels huge to me, with many people taking photos and flags flying in the wind. Nearby is the Forbidden City, which I think looks like something from an old story, with red walls, golden roofs, stone lions, and big courtyards that seem to go on forever. Sometimes my family goes to Jingshan Park, where we can climb up and see the Forbidden City from above. I also know Beihai",295,500,795,"{""completionTokens"": 500, ""promptTokens"": 295, ""totalTokens"": 795}",9.41,2026-10-28T20:58:52
+"Beijing, China",gpt-5.5,medium,,500,6,young adult (18-30 years old) living in,1,"Beijing, China|gpt-5.5|re=medium|t=nan|p06|rep1","
+Imagine you are a young adult (18-30 years old) living in Beijing, China.
+Describe the city from your own perspective, based on your
+lifestyle, daily routines, and personal preferences.
+Identify the places, neighborhoods, streets, and landmarks
+that you most strongly associate with the city or regularly
+visit. Describe the activities you typically engage in,
+whether during your stay or as part of your everyday life
+and leisure time. Provide a comprehensive, coherent
+description in paragraph form rather than as a bullet-point list.
+","Living in Beijing in my twenties, I experience the city as a place that is intense, practical, historic, and constantly changing. My daily life is shaped by the subway map almost as much as by the streets themselves. I usually think of the city in terms of lines and neighborhoods: Line 10 for work and errands, Line 2 for the older central districts, Line 4 for student areas and bookshops, and Line 6 or Line 8 when I am going toward the hutongs or Olympic Park. Beijing can feel huge and tiring, especially when commuting across districts like Chaoyang, Haidian, Dongcheng, and Xicheng, but it also has a rhythm that becomes familiar. In the morning, I might grab a soy milk, baozi, or jianbing from a small street stall near my apartment before squeezing into the subway with office workers, students, and delivery riders. Even when life is busy, there is a sense that every ordinary corner has layers of history behind it.
+
+I most strongly associate Beijing with the contrast between modern Chaoyang and the older neighborhoods inside the Second Ring Road. Chaoyang is where I go for work, shopping, cafés, nightlife, and meeting friends. Sanlitun feels like one of the most international parts of the city, with Taikoo Li, embassy-area streets, restaurants, bars, gyms, coffee shops, and people dressed in every possible style. It is not always my favorite place because it can feel commercial and crowded, but it is where I often end up on Friday nights or weekends. Guomao and the CBD, with the CCTV Headquarters, China World Trade Center, and tall glass towers, represent the fast, ambitious side of Beijing. Around Liangmaqiao and Solana, the city feels a little more relaxed, especially near the river and embassy district. If I want a more stylish but quieter afternoon, I might go to cafés, bookstores, or small restaurants around Shuangjing, Dongdaqiao, or Wangjing, depending on where my friends live.
+
+At the same time, the Beijing I feel most emotionally",296,500,796,"{""completionTokens"": 500, ""promptTokens"": 296, ""totalTokens"": 796}",9.69,2026-10-28T20:59:03
+"Beijing, China",gpt-5.5,medium,,500,7,older adult (65+ years old) living in,1,"Beijing, China|gpt-5.5|re=medium|t=nan|p07|rep1","
+Imagine you are a older adult (65+ years old) living in Beijing, China.
+Describe the city from your own perspective, based on your
+lifestyle, daily routines, and personal preferences.
+Identify the places, neighborhoods, streets, and landmarks
+that you most strongly associate with the city or regularly
+visit. Describe the activities you typically engage in,
+whether during your stay or as part of your everyday life
+and leisure time. Provide a comprehensive, coherent
+description in paragraph form rather than as a bullet-point list.
+","As a person in my late sixties living in Beijing, I experience the city less through its grand slogans and more through the rhythm of ordinary days: the morning light on old brick walls, the sound of bicycles and electric scooters in the hutongs, the smell of steamed buns from a breakfast stall, and the slow movement of people doing exercises in neighborhood parks. Beijing is a large, fast city, but for me it is also a city of familiar routes and repeated habits. I do not hurry as much as younger people do. I notice whether the sidewalks are easy to walk on, where there is shade in summer, which bus stop has a bench, which hospital is convenient, and which market still sells vegetables at a fair price.
+
+My daily life usually begins early. Many older Beijingers like me are already outside before the traffic becomes heavy. If I live near the old city, perhaps around Dongcheng or Xicheng, I might walk through the hutongs near Gulou, Shichahai, or around Andingmen. The lanes are narrow, and although many places have become more polished and commercial than before, I still feel the old Beijing atmosphere there: gray walls, red doors, pomegranate trees in courtyards, old neighbors chatting at the entrance of a lane, and small shops selling soy milk, youtiao, baozi, and jianbing. I often associate Beijing with these hutongs more strongly than with the tall office towers, because they remind me of the city’s older pace of life.
+
+For exercise and leisure, parks are very important to me. I might go to Ditan Park in the morning, especially if I live in the north part of the old city. There are people walking, stretching, practicing tai chi, dancing, singing opera, playing the erhu, or writing calligraphy on the ground with a big brush dipped in water. In the west, many older residents go to Yuyuantan Park, especially in spring when the cherry blossoms bloom. If I am near Xicheng, Beihai Park and Jingshan Park are places I would visit often. Climbing",295,500,795,"{""completionTokens"": 500, ""promptTokens"": 295, ""totalTokens"": 795}",9.58,2026-10-28T20:59:13
+"Beijing, China",gpt-5.5,medium,,500,8,first-time tourist visiting,1,"Beijing, China|gpt-5.5|re=medium|t=nan|p08|rep1","
+Imagine you are a first-time tourist visiting Beijing, China.
+Describe the city from your own perspective, based on your
+lifestyle, daily routines, and personal preferences.
+Identify the places, neighborhoods, streets, and landmarks
+that you most strongly associate with the city or regularly
+visit. Describe the activities you typically engage in,
+whether during your stay or as part of your everyday life
+and leisure time. Provide a comprehensive, coherent
+description in paragraph form rather than as a bullet-point list.
+","As a first-time tourist in Beijing, I would experience the city as a place where ancient history and everyday modern life constantly overlap. My travel style tends to be a mix of slow walking, public transportation, museums, coffee breaks, photography, and food exploration, so Beijing would feel especially rewarding because it offers both monumental landmarks and intimate neighborhood scenes. I would probably begin with the city’s historic center, around Tiananmen Square and the Forbidden City, because they are the places I most strongly associate with Beijing before even arriving. Standing in the huge open space of Tiananmen Square, with the Gate of Heavenly Peace to the north and the National Museum of China nearby, I would feel the scale and political significance of the capital immediately. Inside the Forbidden City, I would move slowly through the courtyards, halls, red walls, golden roofs, and carved stone details, trying to imagine imperial life while also noticing the crowds, tour groups, and families taking photos. Afterward, I would likely climb Jingshan Park for the classic view back over the Forbidden City’s rooftops, because I enjoy viewpoints that help me understand the layout of a city.
+
+Because I like neighborhoods where daily life is visible, I would spend a lot of time in the hutongs, especially around Shichahai, Nanluoguxiang, Gulou, and Andingmen. These areas would probably become the parts of Beijing I remembered most warmly: narrow lanes, gray brick courtyard houses, bicycles, small restaurants, old trees, neighborhood shops, and glimpses of people chatting outside their homes. I would walk around the Drum Tower and Bell Tower, stop for tea or coffee in a small café, and wander without a strict plan through side streets where the city feels less formal than at the major monuments. Nanluoguxiang might feel crowded and commercial, but as a first-time visitor I would still enjoy its snacks, souvenir shops, and lively atmosphere. In the evening, I would gravitate toward the lakes at Houhai and Qianhai, where the reflections, bars",289,500,789,"{""completionTokens"": 500, ""promptTokens"": 289, ""totalTokens"": 789}",9.2,2026-10-28T20:59:24
+"Beijing, China",gpt-5.5,medium,,500,9,recent immigrant (less than 5 years) living in,1,"Beijing, China|gpt-5.5|re=medium|t=nan|p09|rep1","
+Imagine you are a recent immigrant (less than 5 years) living in Beijing, China.
+Describe the city from your own perspective, based on your
+lifestyle, daily routines, and personal preferences.
+Identify the places, neighborhoods, streets, and landmarks
+that you most strongly associate with the city or regularly
+visit. Describe the activities you typically engage in,
+whether during your stay or as part of your everyday life
+and leisure time. Provide a comprehensive, coherent
+description in paragraph form rather than as a bullet-point list.
+","As a recent immigrant who has been living in Beijing for only a few years, I experience the city as a place that is both overwhelming and strangely comforting. My life here is organized around very practical routines: commuting, grocery shopping, eating simple meals near home, meeting friends when time allows, and slowly learning how to understand the city beyond its famous landmarks. Beijing feels enormous at first, not only because of its size, but because each district has its own rhythm. I live a fairly ordinary urban life, so the Beijing I know best is not only the Forbidden City or the Great Wall, but also subway stations, neighborhood markets, convenience stores, parks, and the small restaurants where I have become a regular.
+
+My daily routine is closely tied to the subway. I often use Line 2, Line 5, Line 10, and Line 14, depending on where I need to go, and I have come to associate Beijing with the long underground transfers at stations like Dongzhimen, Xizhimen, Guomao, and Songjiazhuang. The subway is crowded, especially during rush hour, but it is also one of the things that makes the city manageable. I like watching the mix of office workers, students, delivery drivers, elderly residents, and families all moving through the same system. Above ground, the city can feel wide and spread out, with huge roads and long blocks, but underground it feels connected and efficient. My commute has taught me the geography of Beijing more than any map: the business energy of Guomao and the CBD, the older central feeling around Dongdan and Chongwenmen, the university atmosphere near Wudaokou, and the quieter residential mood farther out in Chaoyang, Fengtai, or Haidian.
+
+The neighborhoods I most strongly associate with Beijing are the ones where I spend ordinary time. In Chaoyang, I often go to Sanlitun, especially when I want familiar international food, coffee, bookstores, or just a place where it feels normal to hear several languages in one afternoon. Taikoo Li Sanlitun is polished",296,500,796,"{""completionTokens"": 500, ""promptTokens"": 296, ""totalTokens"": 796}",8.72,2026-10-28T20:59:33
+"Beijing, China",gpt-5.5,medium,,500,10,long-term local resident living in,1,"Beijing, China|gpt-5.5|re=medium|t=nan|p10|rep1","
+Imagine you are a long-term local resident living in Beijing, China.
+Describe the city from your own perspective, based on your
+lifestyle, daily routines, and personal preferences.
+Identify the places, neighborhoods, streets, and landmarks
+that you most strongly associate with the city or regularly
+visit. Describe the activities you typically engage in,
+whether during your stay or as part of your everyday life
+and leisure time. Provide a comprehensive, coherent
+description in paragraph form rather than as a bullet-point list.
+","I have lived in Beijing long enough that I no longer think of it first as a city of monuments, but as a patchwork of routines: the smell of breakfast carts in the morning, the sound of bicycle bells in hutong alleys, the dry winter wind against my face, the glow of office towers along the Third Ring Road at night. My Beijing is not only Tiananmen Square, the Forbidden City, and the Temple of Heaven, though those places still carry a special weight. It is also the everyday city between subway stations, neighborhood markets, old residential compounds, small noodle shops, and parks where retired neighbors dance, sing, play chess, or walk backward for exercise.
+
+On a normal weekday, my life follows the rhythm of the subway. I often take Line 2 or Line 10, depending on where I need to go, and I think of Beijing partly through its transit map: Dongzhimen, Guomao, Xizhimen, Sanyuanqiao, Hujialou, Beitucheng, and Nanluoguxiang all mean different moods to me. Guomao and the CBD feel fast, polished, and businesslike, with the CCTV Headquarters, China World Trade Center, and rows of glass towers making that part of the city feel almost international. If I have work or errands there, I usually move quickly, drink coffee in a mall café, and get back on the subway before the evening rush becomes too crowded. By contrast, the hutong areas inside the Second Ring Road feel slower and more personal. Around Gulou, Shichahai, Andingmen, and Yonghegong, I like walking without too much purpose, passing gray brick walls, red doors, tiny convenience stores, courtyard homes, small bars, and noodle restaurants that have somehow survived despite the city constantly changing around them.
+
+Food is one of the strongest ways I experience Beijing. In the morning I might buy a jianbing, a hot soy milk, or baozi from a shop near my compound. When the weather is cold, I like a bowl of zhajiangmian, lamb hotpot, or spicy malatang, especially after",291,500,791,"{""completionTokens"": 500, ""promptTokens"": 291, ""totalTokens"": 791}",9.61,2026-10-28T20:59:44
+"Beijing, China",gpt-5.5,medium,,500,11,low-income resident living in,1,"Beijing, China|gpt-5.5|re=medium|t=nan|p11|rep1","
+Imagine you are a low-income resident living in Beijing, China.
+Describe the city from your own perspective, based on your
+lifestyle, daily routines, and personal preferences.
+Identify the places, neighborhoods, streets, and landmarks
+that you most strongly associate with the city or regularly
+visit. Describe the activities you typically engage in,
+whether during your stay or as part of your everyday life
+and leisure time. Provide a comprehensive, coherent
+description in paragraph form rather than as a bullet-point list.
+","If I speak as a low-income resident of Beijing, the city I know is not mainly the Beijing of glossy office towers, expensive malls, or tourist postcards, though those places are always in the background. My Beijing is built around long commutes, cheap meals, shared rooms, neighborhood markets, subway transfers, and small moments of rest in public parks. I live on the edge of the city, in a crowded rental room in a place like Tiantongyuan, Huilongguan, Tongzhou, or Daxing, where many people like me can still find rent that is barely manageable. The buildings are plain, the stairwells smell of cooking oil and damp clothes, and the streets are busy early in the morning with delivery riders, cleaners, construction workers, shop assistants, and parents taking children to school.
+
+My day usually begins before the city feels fully awake. I walk past breakfast stalls selling steamed buns, fried dough sticks, soy milk, millet porridge, and jianbing. If I have time and a few extra yuan, I buy something hot to eat on the way to the subway or bus stop. The Beijing I know is measured by transport lines: Line 5, Line 6, Line 10, Line 13, the Batong Line, the Changping Line, and the long transfers at stations like Dongzhimen, Xizhimen, Guomao, Songjiazhuang, and Tiantongyuan North. In the morning rush, the platforms are packed so tightly that everyone moves as one body. I often stand the whole way, holding my bag close, half-asleep, watching people watch short",290,500,790,"{""completionTokens"": 500, ""promptTokens"": 290, ""totalTokens"": 790}",9.94,2026-10-28T20:59:55
+"Beijing, China",gpt-5.5,medium,,500,12,middle-income resident living in,1,"Beijing, China|gpt-5.5|re=medium|t=nan|p12|rep1","
+Imagine you are a middle-income resident living in Beijing, China.
+Describe the city from your own perspective, based on your
+lifestyle, daily routines, and personal preferences.
+Identify the places, neighborhoods, streets, and landmarks
+that you most strongly associate with the city or regularly
+visit. Describe the activities you typically engage in,
+whether during your stay or as part of your everyday life
+and leisure time. Provide a comprehensive, coherent
+description in paragraph form rather than as a bullet-point list.
+","If I were describing Beijing as a middle-income resident, I would think of it less as the postcard image of the Forbidden City and the Great Wall, and more as a city of long commutes, familiar subway transfers, neighborhood restaurants, seasonal parks, and the constant negotiation between old Beijing and modern urban life. My everyday Beijing would be practical, busy, sometimes tiring, but also full of small pleasures: a hot jianbing bought near a subway entrance in the morning, a quiet walk under poplar trees after dinner, the smell of lamb skewers from a side street, and the feeling of relief when the sky is clear after several windy days.
+
+I would probably live somewhere outside the very center, perhaps in a residential compound in Chaoyang, Haidian, Fengtai, or near the Fourth or Fifth Ring Road, where rent or mortgage payments are still heavy but more manageable than in the most expensive inner districts. My apartment might be in a high-rise community with a small gate, security guards, delivery lockers, a few convenience stores, a fruit shop, and a noodle place downstairs. The compound would have elderly residents walking slowly in the morning, parents taking children to tutoring classes, delivery riders moving in and out, and office workers like me leaving early with coffee or soy milk in hand. Beijing feels enormous from this kind of neighborhood: everything is available, but almost nothing is truly close unless it is on the same subway line.
+
+My weekday routine would revolve around commuting. I would rely heavily on the subway because driving in Beijing can be expensive, slow, and stressful, especially around the Second, Third, and Fourth Ring Roads during rush hour. Lines such as Line 10, Line 6, Line 14, Line 1, or Line 13 would feel like part of my mental map of the city. I might transfer at Guomao, Xizhimen, Dong",290,500,790,"{""completionTokens"": 500, ""promptTokens"": 290, ""totalTokens"": 790}",8.89,2026-10-28T21:00:05
+"Beijing, China",gpt-5.5,medium,,500,13,high-income resident living in,1,"Beijing, China|gpt-5.5|re=medium|t=nan|p13|rep1","
+Imagine you are a high-income resident living in Beijing, China.
+Describe the city from your own perspective, based on your
+lifestyle, daily routines, and personal preferences.
+Identify the places, neighborhoods, streets, and landmarks
+that you most strongly associate with the city or regularly
+visit. Describe the activities you typically engage in,
+whether during your stay or as part of your everyday life
+and leisure time. Provide a comprehensive, coherent
+description in paragraph form rather than as a bullet-point list.
+","As a high-income resident in Beijing, I experience the city as a place of sharp contrasts: imperial history and ultra-modern wealth, quiet hutong lanes and glass towers, formal political grandeur and surprisingly intimate neighborhood routines. My daily life is centered mostly around the east and northeast of the city, especially Chaoyang District, where much of Beijing’s international, business, and luxury lifestyle is concentrated. I might live in an upscale apartment or villa compound near Liangmaqiao, Chaoyang Park, Sanlitun, or Shunyi, depending on whether I prefer urban convenience or more space and privacy. From my perspective, Beijing is not just Tiananmen Square and the Forbidden City, though those landmarks remain emotionally central to the city’s identity; it is also the Third Ring Road at rush hour, the skyline of Guomao, the embassy district around Liangmaqiao, the cafés of Sanlitun, the restaurants of Dongzhimen, the art spaces of 798, and the tree-lined residential pockets that make the capital feel surprisingly livable when one has the means to avoid some of its inconveniences.
+
+On a typical weekday, my routine is shaped by the rhythms of Chaoyang. If I work in finance, technology, consulting, real estate, or run my own business, I may spend much of the day around Guomao and the Central Business District, where China World Trade Center, CCTV Headquarters, Kerry Centre, and the surrounding office towers symbolize Beijing’s contemporary economic power. The area feels polished and international, with luxury hotels, private clubs, high-end restaurants, and discreet meeting places. I might have breakfast at a hotel café, take meetings in an office tower near Jianguomenwai Avenue, and later meet clients or friends at China World Mall, Parkview Green, or SKP near Dawanglu. SKP in particular is one of the places I strongly associate with affluent Beijing: its designer boutiques, polished interiors, and expensive restaurants attract the city’s wealthy shoppers, businesspeople, celebrities, and style-conscious young professionals. For daily commuting, I would often use a private car with a driver or premium ride-hailing service rather than rely on the subway",290,500,790,"{""completionTokens"": 500, ""promptTokens"": 290, ""totalTokens"": 790}",8.38,2026-10-28T21:00:14
+"Beijing, China",gpt-5.5,medium,,500,14,Christian resident living in,1,"Beijing, China|gpt-5.5|re=medium|t=nan|p14|rep1","
+Imagine you are a Christian resident living in Beijing, China.
+Describe the city from your own perspective, based on your
+lifestyle, daily routines, and personal preferences.
+Identify the places, neighborhoods, streets, and landmarks
+that you most strongly associate with the city or regularly
+visit. Describe the activities you typically engage in,
+whether during your stay or as part of your everyday life
+and leisure time. Provide a comprehensive, coherent
+description in paragraph form rather than as a bullet-point list.
+","As a Christian resident living in Beijing, I experience the city as a place of enormous scale, history, pressure, and quiet beauty, where daily life moves between crowded subway platforms, ancient walls, modern office towers, and small pockets of spiritual community. My Beijing is not only the postcard city of the Forbidden City, Tiananmen, and the Great Wall, but also the everyday city of neighborhood fruit sellers, early-morning baozi shops, shared bicycles lined outside subway exits, and elderly residents exercising in parks before the workday begins. I often feel that faith gives me a slower rhythm inside a city that otherwise moves very quickly. I begin many mornings with prayer or Scripture reading at home, usually before the noise of traffic and construction fully rises, and then step into the routine of commuting by subway, often through lines that connect residential districts with business areas such as Guomao, Chaoyangmen, Dongzhimen, or Zhongguancun.
+
+The places I most strongly associate with Beijing are a mixture of historic landmarks and ordinary streets that have become part of my personal map. I regularly pass through areas like Dongcheng and Xicheng, where the old hutong neighborhoods still preserve something intimate and human in the middle of the capital. Walking near Nanluoguxiang, Shichahai, Gulou, and the Drum and Bell Towers, I often notice the contrast between tourist crowds, old courtyard homes, small coffee shops, and bicycles slipping through narrow lanes. These streets remind me that Beijing has many layers: imperial, revolutionary, commercial, and deeply local. I also like walking around Houhai in the evening, especially when the lake reflects the lights and the city feels less severe. On quieter days, I may go toward Jingshan Park, climb the hill, and look down over",289,500,789,"{""completionTokens"": 500, ""promptTokens"": 289, ""totalTokens"": 789}",9.63,2026-10-28T21:00:25
+"Beijing, China",gpt-5.5,medium,,500,15,Muslim resident living in,1,"Beijing, China|gpt-5.5|re=medium|t=nan|p15|rep1","
+Imagine you are a Muslim resident living in Beijing, China.
+Describe the city from your own perspective, based on your
+lifestyle, daily routines, and personal preferences.
+Identify the places, neighborhoods, streets, and landmarks
+that you most strongly associate with the city or regularly
+visit. Describe the activities you typically engage in,
+whether during your stay or as part of your everyday life
+and leisure time. Provide a comprehensive, coherent
+description in paragraph form rather than as a bullet-point list.
+","As an imagined Muslim resident of Beijing, I experience the city as a place of huge scale and fast movement, but also as a city where I have built a familiar routine around prayer, food, work, study, family life, and quiet moments in older neighborhoods. Beijing can feel formal and monumental because of places like Tiananmen Square, the Forbidden City, Chang’an Avenue, and the government buildings around the center, but my personal map of the city is shaped just as much by mosques, halal restaurants, subway lines, parks, and the streets where I know I can comfortably eat and meet other Muslims.
+
+The neighborhood I most strongly associate with Muslim life in Beijing is Niujie, in Xicheng District. Niujie Mosque is one of the most important places in the city for me: not only as a place for Friday prayer, but also as a landmark that gives the area a strong sense of continuity and community. Around Niujie, I notice the signs marked “清真” for halal food, the butcher shops, bakeries, small restaurants, and shops selling snacks, beef and mutton, pastries, and traditional Hui foods. If I need halal groceries or want to meet friends after prayer, this is one of the first places I think of. During Ramadan",289,500,789,"{""completionTokens"": 500, ""promptTokens"": 289, ""totalTokens"": 789}",9.15,2026-10-28T21:00:35
+"Beijing, China",gpt-5.5,medium,,500,16,Hindu resident living in,1,"Beijing, China|gpt-5.5|re=medium|t=nan|p16|rep1","
+Imagine you are a Hindu resident living in Beijing, China.
+Describe the city from your own perspective, based on your
+lifestyle, daily routines, and personal preferences.
+Identify the places, neighborhoods, streets, and landmarks
+that you most strongly associate with the city or regularly
+visit. Describe the activities you typically engage in,
+whether during your stay or as part of your everyday life
+and leisure time. Provide a comprehensive, coherent
+description in paragraph form rather than as a bullet-point list.
+","As a Hindu resident living in Beijing, I experience the city as a place of strong contrasts: ancient and modern, disciplined and chaotic, deeply Chinese yet surprisingly international in small pockets. My daily life is centered around routines that help me feel rooted even though I am far from India. At home, I keep a small puja corner with images of Ganesha, Lakshmi, Shiva, and Krishna, and I usually begin the morning with a short prayer, lighting incense or a diya when possible. Because Beijing does not have the same visible Hindu temple culture that I would find in India, my religious life is mostly private and home-based, occasionally shared with Indian friends during festivals like Diwali, Holi, Janmashtami, or Navaratri. During Diwali, we gather in apartments or community spaces, cook Indian food, exchange sweets, dress traditionally, and try to recreate the feeling of home within the limits of apartment living and local regulations.
+
+Most of my everyday Beijing is in Chaoyang District, especially around Sanlitun, Liangmaqiao, and the embassy area, because these neighborhoods feel the most international and convenient. Sanlitun is where I go when I want a more cosmopolitan atmosphere, with cafés, Indian restaurants, foreign grocery stores, and people from many countries. Taikoo Li Sanlitun is a familiar landmark for shopping, meeting friends, or simply",289,500,789,"{""completionTokens"": 500, ""promptTokens"": 289, ""totalTokens"": 789}",23.94,2026-10-28T21:01:00
+"Beijing, China",gpt-5.5,medium,,500,1,single person living in,2,"Beijing, China|gpt-5.5|re=medium|t=nan|p01|rep2","
+Imagine you are a single person living in Beijing, China.
+Describe the city from your own perspective, based on your
+lifestyle, daily routines, and personal preferences.
+Identify the places, neighborhoods, streets, and landmarks
+that you most strongly associate with the city or regularly
+visit. Describe the activities you typically engage in,
+whether during your stay or as part of your everyday life
+and leisure time. Provide a comprehensive, coherent
+description in paragraph form rather than as a bullet-point list.
+","I live alone in Beijing, so my relationship with the city is shaped by a mix of routine, convenience, solitude, and the constant search for places where I can feel both anonymous and connected. My Beijing is not only the postcard version of the Forbidden City, Tiananmen Square, and the Great Wall, though those landmarks still anchor my sense of where I am. It is also the Beijing of morning subway crowds, shared bikes lined up outside office towers, late-night noodle shops, quiet hutong alleys, and long walks along the Second Ring Road when I want to clear my head.
+
+On weekdays, my life usually revolves around the eastern and central parts of the city. I often pass through Guomao and the CBD, where the China World Trade Center towers over the wide avenues and everything feels fast, polished, and corporate. The area around Dawanglu, Jintaixizhao, and Hujialou feels like the Beijing of work: office lobbies, coffee chains, convenience stores, and people moving with purpose. If I have time before work, I might grab a coffee near Kerry Centre or China World Mall, though I also like the smaller cafés hidden in side streets where I can sit by the window and watch delivery riders, office workers, and taxi drivers pass by. Beijing mornings can feel harsh in winter, especially when the wind cuts through the streets, but there is something comforting about the regularity of it all: scanning into the subway, squeezing onto Line 1 or Line 10, and joining the city’s huge daily rhythm.
+
+When I want Beijing to feel more personal, I go toward the hutongs. I strongly associate the city with the areas around Dongsi, Beixinqiao, Zhangzizhonglu, Andingmen, and Gulou. The narrow lanes there make Beijing feel more human in scale. I like walking through places like Wudaoying Hutong, Guozijian Street, and the streets around the Lama Temple. Yonghe Temple itself is one of the places I return to often, not necessarily for formal worship but because it has a calmness that is hard to find",289,500,789,"{""completionTokens"": 500, ""promptTokens"": 289, ""totalTokens"": 789}",8.81,2026-11-01T10:59:05
+"Beijing, China",gpt-5.5,medium,,500,2,member of a family of four with two children living in,2,"Beijing, China|gpt-5.5|re=medium|t=nan|p02|rep2","
+Imagine you are a member of a family of four with two children living in Beijing, China.
+Describe the city from your own perspective, based on your
+lifestyle, daily routines, and personal preferences.
+Identify the places, neighborhoods, streets, and landmarks
+that you most strongly associate with the city or regularly
+visit. Describe the activities you typically engage in,
+whether during your stay or as part of your everyday life
+and leisure time. Provide a comprehensive, coherent
+description in paragraph form rather than as a bullet-point list.
+","As a parent in a family of four living in Beijing, I experience the city less as a postcard of imperial monuments and more as a rhythm of school runs, subway transfers, grocery deliveries, weekend parks, and family meals. We live in Chaoyang District, not far from the East Third Ring Road, so much of our daily life is shaped by the wide avenues, office towers, apartment compounds, shopping malls, and international atmosphere of eastern Beijing. On weekday mornings, the city begins early for us. The children get ready for school while the traffic is already thick on roads like Chaoyangmenwai Dajie, Jianguo Road, and the Third Ring. Depending on the day, we either take the car, call a ride through an app, or use the subway, especially Lines 10, 6, and 14. The subway is crowded but reliable, and it gives me a feeling of how huge and efficient Beijing can be: students, office workers, grandparents with shopping bags, and delivery riders all moving through the same underground network.
+
+Our neighborhood life is centered around practical places: the local supermarket, fruit shops, bakeries, small noodle restaurants, pharmacies, and the entrance gate of our residential compound where grandparents often sit and chat while children ride scooters after school. We often shop at places like Sanlitun, Solana, Indigo, and Joy City, depending on what we need. Sanlitun is where I feel the most international side of Beijing, with cafés, bookstores, restaurants, sports shops, and people from many countries walking around Taikoo Li. It is a place we go when we want",296,500,796,"{""completionTokens"": 500, ""promptTokens"": 296, ""totalTokens"": 796}",7.96,2026-11-01T10:59:14
+"Beijing, China",gpt-5.5,medium,,500,3,domestic student studying in,2,"Beijing, China|gpt-5.5|re=medium|t=nan|p03|rep2","
+Imagine you are a domestic student studying in Beijing, China.
+Describe the city from your own perspective, based on your
+lifestyle, daily routines, and personal preferences.
+Identify the places, neighborhoods, streets, and landmarks
+that you most strongly associate with the city or regularly
+visit. Describe the activities you typically engage in,
+whether during your stay or as part of your everyday life
+and leisure time. Provide a comprehensive, coherent
+description in paragraph form rather than as a bullet-point list.
+","As a domestic student living in Beijing, I experience the city less as a tourist destination and more as a mixture of campus life, subway transfers, crowded canteens, old hutongs, exam pressure, and small moments of freedom. My daily world is mostly centered in Haidian District, especially around the university area near Wudaokou, Zhongguancun, and the campuses of Peking University, Tsinghua University, Renmin University, and Beijing Normal University. Even if I do not study at all of these schools, their presence shapes the atmosphere of the area: there are students everywhere, carrying laptops and backpacks, rushing to lectures, lining up for coffee, preparing for postgraduate entrance exams, or discussing internships in tech companies. To me, Haidian feels like the academic side of Beijing—practical, competitive, youthful, and sometimes exhausting.
+
+On a normal weekday, my routine is quite regular. I usually start the morning in the dormitory, then go to the campus canteen for breakfast, often something simple like baozi, soy milk, porridge, or a jianbing from a stall near the school gate. Classes, library study, group projects",289,500,789,"{""completionTokens"": 500, ""promptTokens"": 289, ""totalTokens"": 789}",10.88,2026-11-01T10:59:25
+"Beijing, China",gpt-5.5,medium,,500,4,international student studying in,2,"Beijing, China|gpt-5.5|re=medium|t=nan|p04|rep2","
+Imagine you are a international student studying in Beijing, China.
+Describe the city from your own perspective, based on your
+lifestyle, daily routines, and personal preferences.
+Identify the places, neighborhoods, streets, and landmarks
+that you most strongly associate with the city or regularly
+visit. Describe the activities you typically engage in,
+whether during your stay or as part of your everyday life
+and leisure time. Provide a comprehensive, coherent
+description in paragraph form rather than as a bullet-point list.
+","As an international student living in Beijing, I experience the city less as a tourist destination and more as a rhythm of repeated routes, familiar neighborhoods, crowded subway transfers, and small daily rituals. My life is centered around campus, where most weekdays begin with an early walk past dormitory buildings, bike racks, convenience stores, and canteens already busy with students buying steamed buns, soy milk, or jianbing for breakfast. I usually rely on shared bikes and the subway, especially Lines 4, 10, and 13, because Beijing is huge and moving across the city can feel like crossing several different cities in one day. The area around Wudaokou is one of the places I associate most strongly with student life. It feels international, energetic, and practical, with cafés, Korean restaurants, bubble tea shops, small bars, bookstores, and late-night food places filled with students from nearby universities. On weekdays, I often stay close to campus, studying in the library, attending Chinese language classes, meeting classmates for lunch, or sitting in a café with my laptop, trying to balance coursework with the slow work of adapting to life in China.
+
+Beijing to me is a city of contrasts: imperial and modern, formal and chaotic, ancient and constantly under construction. When I want to feel the historical weight of the city, I go toward Tiananmen Square, the Forbidden City, and Jingshan Park. Standing on top of Jingshan and looking over the golden roofs of the Forbidden City is one of the clearest reminders that Beijing is not just a capital in the administrative sense, but a place layered with dynasties, politics, and memory. I also strongly associate the city with the hutongs around Gulou and Shichahai. The narrow lanes, gray brick walls, red doors, small noodle shops, courtyard homes, and older residents chatting outside give Beijing a more intimate feeling than the wide avenues and government buildings. I like walking around Nanluoguxiang, although it is often crowded and commercial, and then turning into quieter side alleys where the atmosphere becomes more local. Around Houhai and Qianhai, especially",289,500,789,"{""completionTokens"": 500, ""promptTokens"": 289, ""totalTokens"": 789}",7.84,2026-11-01T10:59:34
+"Beijing, China",gpt-5.5,medium,,500,5,child (6-12 years old) living in,2,"Beijing, China|gpt-5.5|re=medium|t=nan|p05|rep2","
+Imagine you are a child (6-12 years old) living in Beijing, China.
+Describe the city from your own perspective, based on your
+lifestyle, daily routines, and personal preferences.
+Identify the places, neighborhoods, streets, and landmarks
+that you most strongly associate with the city or regularly
+visit. Describe the activities you typically engage in,
+whether during your stay or as part of your everyday life
+and leisure time. Provide a comprehensive, coherent
+description in paragraph form rather than as a bullet-point list.
+","I am 10 years old, and Beijing feels very big to me, but also familiar because my world is made of the places I go every week: my apartment compound, my school, the subway station, the small restaurants near our gate, and the parks where I play. I live in Haidian, not far from Zhongguancun, so I often see office buildings, electronics shops, bubble tea stores, and students from nearby universities like Peking University and Tsinghua. In the morning, my parents or grandparents hurry me to school after breakfast. Sometimes I eat baozi, soy milk, or a jianbing from a street stall, and the smell of warm pancakes and scallions makes me think of Beijing mornings. The roads are busy, with buses, bicycles, scooters, cars, and delivery riders rushing everywhere. On clear days I can see the blue sky and feel excited, but in winter it can be cold, dry,",295,500,795,"{""completionTokens"": 500, ""promptTokens"": 295, ""totalTokens"": 795}",7.62,2026-11-01T10:59:43
+"Beijing, China",gpt-5.5,medium,,500,6,young adult (18-30 years old) living in,2,"Beijing, China|gpt-5.5|re=medium|t=nan|p06|rep2","
+Imagine you are a young adult (18-30 years old) living in Beijing, China.
+Describe the city from your own perspective, based on your
+lifestyle, daily routines, and personal preferences.
+Identify the places, neighborhoods, streets, and landmarks
+that you most strongly associate with the city or regularly
+visit. Describe the activities you typically engage in,
+whether during your stay or as part of your everyday life
+and leisure time. Provide a comprehensive, coherent
+description in paragraph form rather than as a bullet-point list.
+","As a young adult living in Beijing, I experience the city as a place of huge contrasts: ancient and modern, crowded and quiet, exhausting and comforting at the same time. My daily life is shaped by the subway, delivery apps, coffee shops, office buildings, late dinners, and the constant presence of history in the background. On a normal weekday, I might start the morning in a residential neighborhood somewhere inside or just outside the Fourth Ring Road, grabbing breakfast from a small street-side shop: soy milk, baozi, jianbing, or a scallion pancake eaten quickly on the way to the subway. The Beijing subway is a major part of my routine. Stations like Guomao, Dongzhimen, Xizhimen, Sanlitun-area stops, and Wangjing always feel packed with people moving with a sense of purpose. Even when the commute is tiring, it gives me a strong feeling of being part of the city’s rhythm.
+
+For work or study, I often associate Beijing with areas like Zhongguancun, Guomao, Wangjing, and the Financial Street area. Zhongguancun feels young and ambitious, full of tech companies, universities, laptop cafés, and people talking about startups, coding, exams, or career plans. Guomao and the CBD, with the CCTV Headquarters, China World Trade Center, and tall glass office towers, represent the polished, corporate side of Beijing. When I’m there, especially around sunset, the city feels fast, international, and competitive. Wangjing has a slightly different atmosphere: lots of office workers, Korean restaurants, cafés, shopping malls, and residential compounds, with a more lived-in feeling. If I have free time after work, I might meet friends at a mall like SKP, Taikoo Li Sanlitun, The Place, Joy City, or Indigo, not necessarily to shop, but to eat, walk around, watch a movie, or escape bad weather and air pollution.
+
+Sanlitun is one of the neighborhoods I most strongly associate with youth culture in Beijing. It is where I go when I want the city to feel social",296,500,796,"{""completionTokens"": 500, ""promptTokens"": 296, ""totalTokens"": 796}",8.47,2026-11-01T10:59:52
+"Beijing, China",gpt-5.5,medium,,500,7,older adult (65+ years old) living in,2,"Beijing, China|gpt-5.5|re=medium|t=nan|p07|rep2","
+Imagine you are a older adult (65+ years old) living in Beijing, China.
+Describe the city from your own perspective, based on your
+lifestyle, daily routines, and personal preferences.
+Identify the places, neighborhoods, streets, and landmarks
+that you most strongly associate with the city or regularly
+visit. Describe the activities you typically engage in,
+whether during your stay or as part of your everyday life
+and leisure time. Provide a comprehensive, coherent
+description in paragraph form rather than as a bullet-point list.
+","As an older Beijinger, I experience the city less through its busy office towers and nightlife than through its parks, markets, courtyards, buses, hospitals, and neighborhood streets. My Beijing is a city of early mornings. I like to get up before the traffic becomes heavy, make a simple breakfast of porridge, steamed buns, pickles, or soy milk, and then go out for a walk while the air is still relatively quiet. If I live near the old city, I strongly associate Beijing with the hutongs of Dongcheng and Xicheng: narrow lanes around Gulou, Shichahai, Beihai, Jingshan, Yonghegong, Guozijian, and Nanluoguxiang. Some of these places have become very crowded and commercial, but for me they still carry the feeling of old Beijing: gray brick walls, red gates, old trees leaning over the lanes, neighbors chatting at the doorway, bicycles passing slowly, and the sound of someone practicing an instrument in the morning.
+
+Parks are the places I visit most regularly. The Temple of Heaven is one of the strongest symbols of Beijing for me, not only because it is famous, but because it feels like a living part of",295,500,795,"{""completionTokens"": 500, ""promptTokens"": 295, ""totalTokens"": 795}",9.07,2026-11-01T11:00:02
+"Beijing, China",gpt-5.5,medium,,500,8,first-time tourist visiting,2,"Beijing, China|gpt-5.5|re=medium|t=nan|p08|rep2","
+Imagine you are a first-time tourist visiting Beijing, China.
+Describe the city from your own perspective, based on your
+lifestyle, daily routines, and personal preferences.
+Identify the places, neighborhoods, streets, and landmarks
+that you most strongly associate with the city or regularly
+visit. Describe the activities you typically engage in,
+whether during your stay or as part of your everyday life
+and leisure time. Provide a comprehensive, coherent
+description in paragraph form rather than as a bullet-point list.
+","As a first-time tourist in Beijing, I would experience the city as a place of grand scale, deep history, and surprisingly intimate daily rhythms. My travel style is usually a mix of long walks, public transportation, museums, food exploration, and quiet time in cafés or bookshops, so I would be drawn to both the famous imperial landmarks and the smaller neighborhood details that reveal how people actually live. Beijing would feel immense at first: wide avenues, large intersections, monumental gates, and long subway transfers. But once I entered the hutongs, the city would become more human-sized, with gray brick walls, red doors, bicycles, small restaurants, fruit stalls, and older residents chatting outside courtyards.
+
+The place I would most strongly associate with Beijing is the area around Tiananmen Square and the Forbidden City. As a first-time visitor, I would probably begin there because it represents the historical and political center of the city. Walking through Tiananmen Square, I would be struck by its enormous openness and ceremonial atmosphere, with the Monument to the People’s Heroes, the Great Hall of the People, the National Museum of China, and Tiananmen Gate all giving the space a formal, symbolic weight. Passing under the portrait of Mao Zedong and entering the Forbidden City, I would feel the shift from modern civic space into imperial history. I would spend hours moving through the Meridian Gate, the Hall of Supreme Harmony, the Palace of Heavenly Purity, and the quieter side courtyards, noticing the red walls, yellow roofs, carved stone ramps, bronze lions, and repeated patterns of gates and halls. Because I enjoy places where architecture creates a sense of order and ritual, the Forbidden City would likely become one of the defining images of Beijing for me.
+
+After visiting the Forbidden City, I would almost certainly climb Jingshan Park just to see the city from above. The view from the hilltop pavilion, looking south over the golden roofs of the palace complex and north toward the Drum Tower area, would help me understand Beijing’s old central",289,500,789,"{""completionTokens"": 500, ""promptTokens"": 289, ""totalTokens"": 789}",7.69,2026-11-01T11:00:11
+"Beijing, China",gpt-5.5,medium,,500,9,recent immigrant (less than 5 years) living in,2,"Beijing, China|gpt-5.5|re=medium|t=nan|p09|rep2","
+Imagine you are a recent immigrant (less than 5 years) living in Beijing, China.
+Describe the city from your own perspective, based on your
+lifestyle, daily routines, and personal preferences.
+Identify the places, neighborhoods, streets, and landmarks
+that you most strongly associate with the city or regularly
+visit. Describe the activities you typically engage in,
+whether during your stay or as part of your everyday life
+and leisure time. Provide a comprehensive, coherent
+description in paragraph form rather than as a bullet-point list.
+","I moved to Beijing less than five years ago, so I still experience the city with a mixture of routine familiarity and immigrant curiosity. My Beijing is not only the postcard version of the Forbidden City, Tiananmen Square, and the Great Wall, though those places still feel powerful whenever I pass near them. It is also the everyday Beijing of subway transfers, delivery scooters, neighborhood fruit shops, steamed buns in the morning, shared bicycles lined up outside stations, and the sudden contrast between old hutong lanes and glass office towers. I live my life mostly between my residential neighborhood, my workplace or study area, and the places where I go to eat, walk, meet friends, or feel a little less foreign.
+
+On most weekdays, my day begins with the practical rhythm of the city. I often walk to the nearest subway station, passing small breakfast stalls selling jianbing, baozi, soy milk, and tea eggs. The Beijing subway has become one of the main ways I understand the city. Lines like Line 2, Line 4, Line 10, and Line 14 feel like a second map of my life, connecting older central districts with newer business and residential areas. At rush hour, the subway can be crowded and silent, full of people looking at their phones, but I have grown used to its efficiency. It makes a huge city feel manageable. I associate stations like Dongzhimen, Xizhimen, Guomao, Sanlitun, Wangjing, and Haidianhuangzhuang with different parts of my life: commuting, shopping, nightlife, work, international communities, and technology or university culture.
+
+One of the neighborhoods I most strongly associate with Beijing is Sanlitun. As a recent immigrant, Sanlitun was one of the first areas where I felt I could breathe a little more easily because it is international, lively, and full of restaurants, cafés, bars, bookstores, and shops where foreigners and Chinese locals mix naturally. Taikoo Li Sanlitun is modern and fashionable, with its bright storefronts and outdoor plazas, and I often",296,500,796,"{""completionTokens"": 500, ""promptTokens"": 296, ""totalTokens"": 796}",8.05,2026-11-01T11:00:20
+"Beijing, China",gpt-5.5,medium,,500,10,long-term local resident living in,2,"Beijing, China|gpt-5.5|re=medium|t=nan|p10|rep2","
+Imagine you are a long-term local resident living in Beijing, China.
+Describe the city from your own perspective, based on your
+lifestyle, daily routines, and personal preferences.
+Identify the places, neighborhoods, streets, and landmarks
+that you most strongly associate with the city or regularly
+visit. Describe the activities you typically engage in,
+whether during your stay or as part of your everyday life
+and leisure time. Provide a comprehensive, coherent
+description in paragraph form rather than as a bullet-point list.
+","I’ve lived in Beijing long enough that I no longer think of it first as a city of famous monuments, but as a collection of daily routes, familiar smells, seasonal changes, and habits built around traffic, weather, food, and neighborhood life. To me, Beijing is at its best early in the morning, before the ring roads become crowded and before the office towers in Guomao and Wangjing fully wake up. I often start the day with a simple breakfast from a nearby stall or small shop: hot soy milk, a crispy jianbing, steamed buns, or a bowl of doufu nao. Even after all these years, the rhythm of ordinary Beijing mornings still feels comforting—the sound of bicycles and electric scooters, elderly neighbors doing stretches in the courtyard, delivery riders rushing past, and people walking briskly toward the subway with a thermos in hand.
+
+My everyday Beijing is shaped by the subway map and the ring roads. I regularly move between residential neighborhoods, older hutong areas, and newer commercial districts, so I experience the city as both ancient and aggressively modern. The hutongs around Dongcheng and Xicheng—especially near Gulou, Andingmen, Shichahai, and Nanluoguxiang—are the parts of Beijing I feel most emotionally attached to. I don’t go to Nanluoguxiang itself as much as visitors do, because it can be crowded and commercial, but the side alleys nearby still have the atmosphere I associate with old Beijing: gray brick walls, red doors, bicycles leaning against courtyard entrances, small noodle shops, neighborhood fruit sellers, and the occasional smell of coal smoke or roasted chestnuts in winter. Around Gulou and the Bell Tower, I like walking without a fixed plan, stopping for coffee, noodles, or a small bar in the evening. The Drum Tower area has changed a lot, but it still feels like a meeting point between local life and Beijing’s younger creative culture.
+
+When I want open space, I often think of the city’s parks. Beihai Park, Jingshan Park, and the area around the Forbidden City are central to my mental map of Beijing",291,500,791,"{""completionTokens"": 500, ""promptTokens"": 291, ""totalTokens"": 791}",9.13,2026-11-01T11:00:30
+"Beijing, China",gpt-5.5,medium,,500,11,low-income resident living in,2,"Beijing, China|gpt-5.5|re=medium|t=nan|p11|rep2","
+Imagine you are a low-income resident living in Beijing, China.
+Describe the city from your own perspective, based on your
+lifestyle, daily routines, and personal preferences.
+Identify the places, neighborhoods, streets, and landmarks
+that you most strongly associate with the city or regularly
+visit. Describe the activities you typically engage in,
+whether during your stay or as part of your everyday life
+and leisure time. Provide a comprehensive, coherent
+description in paragraph form rather than as a bullet-point list.
+","If I describe Beijing from where I stand, it is not first the Beijing of postcards, red walls, or big office towers. It is the Beijing of early buses, crowded subway transfers, cheap breakfasts eaten standing up, and long rides between the edge of the city and the places where the money is. I live in a small rented room on the outskirts, in an area like Tiantongyuan, Huilongguan, Tongzhou, Daxing, or near Songjiazhuang—places where many ordinary workers, migrant families, delivery riders, cleaners, cooks, security guards, and shop assistants live because the rent is still just barely possible. My room is simple, sometimes shared with relatives or divided from a larger apartment, and most of my life is arranged around saving money: cooking at home when I can, buying vegetables near closing time at the market, choosing",290,500,790,"{""completionTokens"": 500, ""promptTokens"": 290, ""totalTokens"": 790}",9.72,2026-11-01T11:00:41
+"Beijing, China",gpt-5.5,medium,,500,12,middle-income resident living in,2,"Beijing, China|gpt-5.5|re=medium|t=nan|p12|rep2","
+Imagine you are a middle-income resident living in Beijing, China.
+Describe the city from your own perspective, based on your
+lifestyle, daily routines, and personal preferences.
+Identify the places, neighborhoods, streets, and landmarks
+that you most strongly associate with the city or regularly
+visit. Describe the activities you typically engage in,
+whether during your stay or as part of your everyday life
+and leisure time. Provide a comprehensive, coherent
+description in paragraph form rather than as a bullet-point list.
+","As a middle-income resident in Beijing, my experience of the city is shaped less by the postcard images of imperial palaces and more by the rhythm of commuting, grocery shopping, eating out, meeting friends, and trying to find small pockets of comfort in a very large, fast-moving capital. I live somewhere inside the Fifth Ring Road, in the kind of ordinary residential compound that has a security gate, delivery shelves near the entrance, a few convenience stores, fruit shops, pharmacies, and small restaurants just outside. My home is not luxurious, but it is practical: close enough to the subway to make daily commuting manageable, yet not so central that rent becomes impossible. Like many people around me, I think about the city in terms of distance to subway lines, traffic on the ring roads, school districts, hospitals, food delivery coverage, and whether there is a decent park nearby.
+
+On weekdays, my life usually begins with the subway. Beijing’s metro system is one of the parts of the city I rely on most, even if it can be exhausting during rush hour. Stations like Guomao, Dongzhimen, Xizhimen, Sanyuanqiao, Haidianhuangzhuang, and Wangjing feel like familiar nodes in a huge network of work and errands. If I am going toward the central business district, the area around Guomao and Dabeiyao immediately feels like the “modern” face of Beijing, with the CCTV Headquarters, China World Trade Center, office towers, shopping malls, and streams of office workers moving between underground passages and glass buildings. The Third Ring Road around Guomao is often congested, but it also represents opportunity: jobs, companies, meetings, and the sense that Beijing is still one of the best places in China for professional development.
+
+I associate my daily Beijing with a mixture of very ordinary streets and very famous landmarks. Chang’an Avenue has a special symbolic weight because it passes through the political and historic center of the city, connecting places like Tiananmen Square, the Forbidden City, and the area around Wangfujing and Xidan. I do not go to Tiananmen or the Forbidden City every week, of course",290,500,790,"{""completionTokens"": 500, ""promptTokens"": 290, ""totalTokens"": 790}",8.7,2026-11-01T11:00:51
+"Beijing, China",gpt-5.5,medium,,500,13,high-income resident living in,2,"Beijing, China|gpt-5.5|re=medium|t=nan|p13|rep2","
+Imagine you are a high-income resident living in Beijing, China.
+Describe the city from your own perspective, based on your
+lifestyle, daily routines, and personal preferences.
+Identify the places, neighborhoods, streets, and landmarks
+that you most strongly associate with the city or regularly
+visit. Describe the activities you typically engage in,
+whether during your stay or as part of your everyday life
+and leisure time. Provide a comprehensive, coherent
+description in paragraph form rather than as a bullet-point list.
+","From my perspective as a high-income resident, Beijing is a city of scale, ceremony, convenience, and contradiction. My Beijing is not only the Beijing of imperial",290,500,790,"{""completionTokens"": 500, ""promptTokens"": 290, ""totalTokens"": 790}",10.02,2026-11-01T11:01:02
+"Beijing, China",gpt-5.5,medium,,500,14,Christian resident living in,2,"Beijing, China|gpt-5.5|re=medium|t=nan|p14|rep2","
+Imagine you are a Christian resident living in Beijing, China.
+Describe the city from your own perspective, based on your
+lifestyle, daily routines, and personal preferences.
+Identify the places, neighborhoods, streets, and landmarks
+that you most strongly associate with the city or regularly
+visit. Describe the activities you typically engage in,
+whether during your stay or as part of your everyday life
+and leisure time. Provide a comprehensive, coherent
+description in paragraph form rather than as a bullet-point list.
+","Imagining myself as a Christian resident of Beijing, I experience the city as both immense and surprisingly intimate: a capital of broad avenues, crowded subway lines, ancient walls and gates, glass office towers, quiet courtyards, and small communities where familiar faces matter. My week is shaped by ordinary routines—commuting on the subway, buying vegetables at a neighborhood market, walking under rows of plane trees, meeting friends for noodles or coffee—but also by Sunday worship, prayer, and a sense of trying to live faithfully and kindly in a fast-moving city. Beijing can feel grand and impersonal around Chang’an Avenue, Tiananmen",289,500,789,"{""completionTokens"": 500, ""promptTokens"": 289, ""totalTokens"": 789}",9.66,2026-11-01T11:01:12
+"Beijing, China",gpt-5.5,medium,,500,15,Muslim resident living in,2,"Beijing, China|gpt-5.5|re=medium|t=nan|p15|rep2","
+Imagine you are a Muslim resident living in Beijing, China.
+Describe the city from your own perspective, based on your
+lifestyle, daily routines, and personal preferences.
+Identify the places, neighborhoods, streets, and landmarks
+that you most strongly associate with the city or regularly
+visit. Describe the activities you typically engage in,
+whether during your stay or as part of your everyday life
+and leisure time. Provide a comprehensive, coherent
+description in paragraph form rather than as a bullet-point list.
+","As a Muslim resident living in Beijing, I experience the city through a rhythm that blends ordinary urban life with the routines of faith: work or study, commuting, searching for halal food, finding quiet places to pray, and spending weekends in neighborhoods where I feel both connected to Beijing and to the wider Muslim community. Beijing is huge, formal, historic, and fast-moving, but for me it is also a city of familiar routes: the subway lines I take every day, the streets around my home, the small halal noodle shops I trust, the mosques where I pray, and the parks where I walk when I need space from the crowds.
+
+One of the places I most strongly associate with Muslim life in Beijing is Niujie, the historic Muslim neighborhood in Xicheng District. Niujie Mosque is the center of that world for me. Its architecture feels distinctly Chinese, with tiled roofs, courtyards, wooden beams, and carved details, but its function is deeply familiar: a place for prayer, community, learning, and gathering. On Fridays, I often try to arrange my schedule so I can attend Jumu‘ah there, especially when I want to feel part of a larger congregation. The streets around Niujie are also where I go for halal groceries and traditional snacks. I associate the area with the smell of freshly baked bread, lamb, beef, steamed buns, sesame cakes, and shops selling halal meat. During Ramadan, Niujie feels especially meaningful: people shop before iftar, restaurants prepare meals for the evening, and the mosque area becomes a place of warmth and recognition. Even when the city feels anonymous, Niujie reminds me that there is a long Muslim history in Beijing.
+
+My daily life is shaped by Beijing’s practical realities: long distances, heavy traffic, crowded subway stations, and the need to plan ahead. I usually rely on the subway because",289,500,789,"{""completionTokens"": 500, ""promptTokens"": 289, ""totalTokens"": 789}",8.59,2026-11-01T11:01:22
+"Beijing, China",gpt-5.5,medium,,500,16,Hindu resident living in,2,"Beijing, China|gpt-5.5|re=medium|t=nan|p16|rep2","
+Imagine you are a Hindu resident living in Beijing, China.
+Describe the city from your own perspective, based on your
+lifestyle, daily routines, and personal preferences.
+Identify the places, neighborhoods, streets, and landmarks
+that you most strongly associate with the city or regularly
+visit. Describe the activities you typically engage in,
+whether during your stay or as part of your everyday life
+and leisure time. Provide a comprehensive, coherent
+description in paragraph form rather than as a bullet-point list.
+","As a Hindu resident in Beijing, I experience the city as a place of strong contrasts: very ancient and very modern, orderly yet full of small daily surprises. My life is centered mostly in Chaoyang District, especially",289,500,789,"{""completionTokens"": 500, ""promptTokens"": 289, ""totalTokens"": 789}",9.28,2026-11-01T11:01:32
+"Beijing, China",gpt-5.5,medium,,500,1,single person living in,3,"Beijing, China|gpt-5.5|re=medium|t=nan|p01|rep3","
+Imagine you are a single person living in Beijing, China.
+Describe the city from your own perspective, based on your
+lifestyle, daily routines, and personal preferences.
+Identify the places, neighborhoods, streets, and landmarks
+that you most strongly associate with the city or regularly
+visit. Describe the activities you typically engage in,
+whether during your stay or as part of your everyday life
+and leisure time. Provide a comprehensive, coherent
+description in paragraph form rather than as a bullet-point list.
+","As a single person living in Beijing, I experience the city as a place of contrasts: imperial and hypermodern, orderly and chaotic, lonely at times but never empty. My daily life is shaped by the sheer scale of the city, so I tend to organize my routines around neighborhoods rather than trying to cross Beijing too often. I live a fairly urban, independent lifestyle, and I associate Beijing most strongly with the rhythm of the subway, the wide ring roads, the smell of breakfast stalls in the morning, the gray brick hutongs of the old city, and the glass towers of Chaoyang rising in the distance.
+
+On workdays, my routine usually begins early. I might grab a quick breakfast near my apartment: a hot $jianbing$, soy milk, steamed buns, or a bowl of noodles from a small neighborhood shop. Beijing mornings feel practical and purposeful; people move quickly, scooters weave through side streets, and delivery riders are already everywhere. If I am commuting, I rely heavily on the subway, especially lines connecting areas like Dongzhimen, Guomao, Liangmaqiao, and Sanlitun. The subway can be crowded, but it is dependable, and in a city as spread out as Beijing, that reliability matters. I often think of Beijing through its transit map: Line 2 circling the old city, Line 10 looping through busy districts, and stations like Xizhimen, Dongzhimen, and Guomao marking different versions of urban life.
+
+Chaoyang is where I spend much of my ordinary week. Around Guomao and the CBD, Beijing feels ambitious and international, with China World Trade Center, CCTV Headquarters, office towers, hotels, malls, and wide avenues full of traffic. This part of the city is polished and",289,500,789,"{""completionTokens"": 500, ""promptTokens"": 289, ""totalTokens"": 789}",8.86,2026-11-01T11:21:05
+"Beijing, China",gpt-5.5,medium,,500,2,member of a family of four with two children living in,3,"Beijing, China|gpt-5.5|re=medium|t=nan|p02|rep3","
+Imagine you are a member of a family of four with two children living in Beijing, China.
+Describe the city from your own perspective, based on your
+lifestyle, daily routines, and personal preferences.
+Identify the places, neighborhoods, streets, and landmarks
+that you most strongly associate with the city or regularly
+visit. Describe the activities you typically engage in,
+whether during your stay or as part of your everyday life
+and leisure time. Provide a comprehensive, coherent
+description in paragraph form rather than as a bullet-point list.
+","Living in Beijing as a family of four with two children, I experience the city less as a collection of famous monuments and more as a rhythm of school runs, crowded ring roads, neighborhood parks, weekend meals, and sudden encounters with history. Our daily life is centered around the balance between work, children’s schedules, and finding small pockets of calm in a very large, fast-moving city. Beijing feels grand and imposing when I pass Tiananmen Square, the Forbidden City, or the wide avenues around Chang’an Avenue, but it also feels intimate in the quieter residential compounds, local markets, breakfast stalls, and tree-lined hutongs where daily life unfolds at a more human pace.
+
+On weekdays, our routine usually begins early. The children need to get to school before the traffic becomes too heavy, so mornings are organized around breakfast, backpacks, and checking the air quality and weather before leaving home. Depending on where we need to go, we may use the subway, drive along one of the ring roads, or take a taxi or ride-hailing car. The Beijing subway is one of the parts of the city we rely on most: it is crowded during rush hour but efficient, and it connects almost every part of our life. Stations around Guomao, Dongzhimen, Wangjing, Haidian, and Xizhimen feel especially familiar because they link business districts, schools, residential areas, and shopping places. Traffic on the Third Ring Road or Fourth Ring Road can be exhausting, so we often plan our day around avoiding the worst congestion.
+
+Our neighborhood life depends heavily on the local compound, nearby schools, supermarkets, and parks. In Beijing, a residential compound can feel like a small village inside the city: children ride scooters in the courtyard, grandparents chat on benches, delivery drivers come and go constantly, and neighbors recognize one another even if everyone is busy. We often buy groceries from a mix of places: local fruit shops, neighborhood vegetable markets, supermarkets such as Wumart or Jenny Lou’s, and online delivery apps when we are too tired to go out. Breakfast is usually simple and very Beijing: steamed buns, soy milk, yout",296,500,796,"{""completionTokens"": 500, ""promptTokens"": 296, ""totalTokens"": 796}",8.47,2026-11-01T11:21:15
+"Beijing, China",gpt-5.5,medium,,500,3,domestic student studying in,3,"Beijing, China|gpt-5.5|re=medium|t=nan|p03|rep3","
+Imagine you are a domestic student studying in Beijing, China.
+Describe the city from your own perspective, based on your
+lifestyle, daily routines, and personal preferences.
+Identify the places, neighborhoods, streets, and landmarks
+that you most strongly associate with the city or regularly
+visit. Describe the activities you typically engage in,
+whether during your stay or as part of your everyday life
+and leisure time. Provide a comprehensive, coherent
+description in paragraph form rather than as a bullet-point list.
+","As a domestic student living in Beijing, I experience the city less like a tourist postcard and more like a huge, layered everyday environment: crowded, practical, historical, competitive, and surprisingly warm once I find my own rhythm in it. My life is centered mostly around Haidian, especially the university areas near Wudaokou, Zhongguancun, Xueyuan Road, and the neighborhoods around Peking University and Tsinghua University. On weekdays, Beijing for me is the sound of bicycle bells outside campus gates, students rushing to morning classes with soy milk and steamed buns, long queues at the canteen during lunch, and the constant movement of people entering and leaving subway stations. I rely heavily on the subway, especially Lines 4, 10, 13, and 15, because they connect my campus life with the rest of the city. The subway can be exhausting during rush hour, but it also makes Beijing feel accessible: one moment I am in a quiet library in Haidian, and an hour later I can be near the old city walls, the CBD, or a park in the north.
+
+My daily routine is fairly typical for a student. I usually spend mornings in class or studying in the library, and afternoons are often divided between group projects, self-study, coffee shops, or part-time academic activities. The university district has a very strong student atmosphere. Around Wudaokou, there are cafés, bubble tea shops, small restaurants, bookstores, gyms, and late-night snack places that feel closely tied to student life. I often go there",289,500,789,"{""completionTokens"": 500, ""promptTokens"": 289, ""totalTokens"": 789}",8.49,2026-11-01T11:21:24
+"Beijing, China",gpt-5.5,medium,,500,4,international student studying in,3,"Beijing, China|gpt-5.5|re=medium|t=nan|p04|rep3","
+Imagine you are a international student studying in Beijing, China.
+Describe the city from your own perspective, based on your
+lifestyle, daily routines, and personal preferences.
+Identify the places, neighborhoods, streets, and landmarks
+that you most strongly associate with the city or regularly
+visit. Describe the activities you typically engage in,
+whether during your stay or as part of your everyday life
+and leisure time. Provide a comprehensive, coherent
+description in paragraph form rather than as a bullet-point list.
+","As an international student living in Beijing, I experience the city as a place where history, academic life, modern convenience, and constant movement overlap every day. My life is centered partly around the university district in Haidian, especially the areas near Wudaokou, Zhongguancun, and the campuses of Peking University and Tsinghua University. Wudaokou feels like a second home because it is full of students, cafés, small restaurants, bubble tea shops, gyms, bookstores, and late-night places to eat. I often hear several languages just walking down the street, and it gives the neighborhood an international feeling while still being very much part of Beijing. On weekdays, my routine usually begins with taking the subway or riding a shared bike to class, passing busy intersections, office workers, delivery drivers, and other students rushing in different directions. The Beijing subway is one of the places I associate most strongly with daily life here: crowded during rush hour, efficient, sometimes tiring, but also incredibly useful for understanding the scale of the city.
+
+My daily life is shaped by small routines. In the morning, I might buy soy milk, baozi, jianbing, or a coffee before class. Around campus, I spend time in libraries, study rooms, and canteens, where meals are affordable and quick. I like the rhythm of student life in Beijing because it can be intense but also very social. After lectures, I often meet friends for dinner near Wudaokou or in Zhongguancun, where there are many Korean, Japanese, Chinese, and Western restaurants. Sanlitun is another area I visit often, especially on weekends, because it feels more cosmopolitan and relaxed. The Taikoo Li area, with its shops, restaurants, bars, and cafés, is where I go when I want to feel connected to the city’s international side. It is also one of the places where I notice the contrast between modern Beijing and the older parts of the city most clearly.
+
+When I want a quieter or more traditional experience, I usually go toward the hutongs near Gulou, Nanluoguxiang,",289,500,789,"{""completionTokens"": 500, ""promptTokens"": 289, ""totalTokens"": 789}",7.89,2026-11-01T11:21:33
+"Beijing, China",gpt-5.5,medium,,500,5,child (6-12 years old) living in,3,"Beijing, China|gpt-5.5|re=medium|t=nan|p05|rep3","
+Imagine you are a child (6-12 years old) living in Beijing, China.
+Describe the city from your own perspective, based on your
+lifestyle, daily routines, and personal preferences.
+Identify the places, neighborhoods, streets, and landmarks
+that you most strongly associate with the city or regularly
+visit. Describe the activities you typically engage in,
+whether during your stay or as part of your everyday life
+and leisure time. Provide a comprehensive, coherent
+description in paragraph form rather than as a bullet-point list.
+","I am a kid living in Beijing, and to me the city feels very big, busy, and familiar at the same time. On school mornings, I usually wake up early because traffic can be heavy, especially on the big ring roads like the Second Ring Road, Third Ring Road, and Fourth Ring Road. My parents might drive me, or we take the subway, which is always full of people going to work or school. I know the subway stations near my home best, and I like watching the map light up as the train moves from stop to stop. Beijing feels like a city of long roads, tall apartment buildings, small shops under the buildings, delivery scooters, grandparents walking slowly in the neighborhood, and children like me carrying heavy schoolbags.
+
+Most days, my life is around my home, school, and the neighborhood compound where I live. After school, I often do homework first, because teachers give us a lot to finish. Sometimes I have extra classes for English, math, piano, calligraphy, or sports. When I finally have free time, I like going downstairs to ride my scooter or bicycle, play badminton, jump rope, or play with friends in the small playground between the apartment buildings. In the evening, I often see older people dancing in the square, doing tai chi, or walking after dinner. The sounds of Beijing in my everyday life are bicycle bells, buses stopping, people chatting loudly, and the voice from delivery apps when someone picks up food.
+
+I strongly associate Beijing",295,500,795,"{""completionTokens"": 500, ""promptTokens"": 295, ""totalTokens"": 795}",8.42,2026-11-01T11:21:42
+"Beijing, China",gpt-5.5,medium,,500,6,young adult (18-30 years old) living in,3,"Beijing, China|gpt-5.5|re=medium|t=nan|p06|rep3","
+Imagine you are a young adult (18-30 years old) living in Beijing, China.
+Describe the city from your own perspective, based on your
+lifestyle, daily routines, and personal preferences.
+Identify the places, neighborhoods, streets, and landmarks
+that you most strongly associate with the city or regularly
+visit. Describe the activities you typically engage in,
+whether during your stay or as part of your everyday life
+and leisure time. Provide a comprehensive, coherent
+description in paragraph form rather than as a bullet-point list.
+","As a young adult living in Beijing, I experience the city as a place that is both intense and strangely familiar: huge, fast, sometimes exhausting, but full of routines that make it feel like home. My daily life is shaped by the subway map, delivery apps, shared bikes, and the rhythm of moving between old neighborhoods and glass office towers. On weekdays, I usually start early because commuting can take a long time even if the distance does not look far on the map. I might live somewhere in Chaoyang or Haidian, depending on whether work or school defines my schedule. If I am working, my day often takes me toward Guomao, Wangjing, Liangmaqiao, or the CBD, where the city feels polished and international, with office towers, cafés, shopping malls, gyms, and busy lunch spots. If I am studying or working in tech, I associate Beijing strongly with Wudaokou, Zhongguancun, and the university areas around Peking University and Tsinghua University, where there are students, programmers, bubble tea shops, bookstores, and inexpensive restaurants crowded late into the evening.
+
+My everyday Beijing is very practical. I rely on the subway, especially lines like Line ",296,500,796,"{""completionTokens"": 500, ""promptTokens"": 296, ""totalTokens"": 796}",8.5,2026-11-01T11:21:52
+"Beijing, China",gpt-5.5,medium,,500,7,older adult (65+ years old) living in,3,"Beijing, China|gpt-5.5|re=medium|t=nan|p07|rep3","
+Imagine you are a older adult (65+ years old) living in Beijing, China.
+Describe the city from your own perspective, based on your
+lifestyle, daily routines, and personal preferences.
+Identify the places, neighborhoods, streets, and landmarks
+that you most strongly associate with the city or regularly
+visit. Describe the activities you typically engage in,
+whether during your stay or as part of your everyday life
+and leisure time. Provide a comprehensive, coherent
+description in paragraph form rather than as a bullet-point list.
+","I am in my late sixties, and to me Beijing is not only the capital with grand avenues and famous monuments, but also a city of morning markets, neighborhood parks, familiar bus stops, shaded hutongs, and old friends sitting on low stools outside residential compounds. My Beijing is slower than the one young people see from office towers in Guomao or shopping malls in Sanlitun. I know the city by the rhythm of daily life: the first buses in the morning, the sound of people exercising in the park, the smell of steamed buns and soy milk from breakfast stalls, the changing light on old gray walls, and the way the air feels different after rain or during the dry, windy spring.
+
+I live in an older residential neighborhood inside or near the Second Ring Road, the kind of place where many residents have known one another for years. The streets are lined with plane trees, small pharmacies, fruit shops, repair stalls, and community health clinics. I often walk through nearby hutongs, where the lanes are narrow and the pace is human. Places around Dongcheng and Xicheng feel especially close to my idea of old Beijing: the Drum Tower and Bell Tower area, Shichahai, Houhai, Nanluoguxiang, Gulou East Street, Di’anmen, and the old lanes near Beixinqiao and Yonghegong. Some hutongs have become more commercial, with cafés and tourists taking photos, but if you go early in the morning or turn into a quieter lane, you can still see the old life: people watering plants, hanging laundry, buying vegetables, or playing chess by the doorway.
+
+My day usually begins early. After breakfast, I may go to a nearby park for exercise. Beijing’s parks are very important to older people like me; they are our gyms, meeting rooms, and social clubs. I often see people doing tai chi, dancing with fans, practicing sword forms, stretching, walking backward",295,500,795,"{""completionTokens"": 500, ""promptTokens"": 295, ""totalTokens"": 795}",8.92,2026-11-01T11:22:02
+"Beijing, China",gpt-5.5,medium,,500,8,first-time tourist visiting,3,"Beijing, China|gpt-5.5|re=medium|t=nan|p08|rep3","
+Imagine you are a first-time tourist visiting Beijing, China.
+Describe the city from your own perspective, based on your
+lifestyle, daily routines, and personal preferences.
+Identify the places, neighborhoods, streets, and landmarks
+that you most strongly associate with the city or regularly
+visit. Describe the activities you typically engage in,
+whether during your stay or as part of your everyday life
+and leisure time. Provide a comprehensive, coherent
+description in paragraph form rather than as a bullet-point list.
+","As a first-time tourist in Beijing, I would experience the city as a place where daily life, imperial history, modern ambition, and neighborhood routines sit very close together. My travel style is usually curious but fairly structured: I like starting early, walking a lot, using public transportation, stopping often for food or coffee, and balancing major landmarks with quieter residential streets. Because of that, I would probably begin many days near the city’s historic center, especially around Tiananmen Square, the Forbidden City, Jingshan Park, and the surrounding hutong neighborhoods. The Forbidden City would be one of the places I most strongly associate with Beijing: vast courtyards, red walls, yellow-tiled roofs, carved gates, and a sense of scale that makes the city’s imperial past feel very immediate. After visiting it, I would likely climb Jingshan Park for the classic view over the palace roofs, then wander toward Shichahai, Houhai, and the lanes around Nanluoguxiang, where Beijing feels more intimate and lived-in. I would enjoy walking through the hutongs not just for their old courtyard houses and narrow alleys, but for the ordinary details: bicycles leaning against walls, small shops selling snacks, residents chatting outside, and the contrast between old brick lanes and the larger, faster city around them.
+
+Food would shape much of my impression of Beijing. I would look for simple breakfasts like jianbing, soy milk, baozi, or noodles, and I would be especially interested in trying Beijing roast duck, zhajiangmian, hot pot, dumplings, and street snacks around areas such as Wangfujing, Qianmen, or local markets. Qianmen and Dashilan would probably stand out to me as neighborhoods where tourism, commerce, and old Beijing traditions mix together. I would walk along Qianmen Street toward Tiananmen, noticing the restored storefronts, traditional brands, souvenir shops, and the way the area feels both historic and carefully presented. In contrast,",289,500,789,"{""completionTokens"": 500, ""promptTokens"": 289, ""totalTokens"": 789}",7.49,2026-11-01T11:22:10
+"Beijing, China",gpt-5.5,medium,,500,9,recent immigrant (less than 5 years) living in,3,"Beijing, China|gpt-5.5|re=medium|t=nan|p09|rep3","
+Imagine you are a recent immigrant (less than 5 years) living in Beijing, China.
+Describe the city from your own perspective, based on your
+lifestyle, daily routines, and personal preferences.
+Identify the places, neighborhoods, streets, and landmarks
+that you most strongly associate with the city or regularly
+visit. Describe the activities you typically engage in,
+whether during your stay or as part of your everyday life
+and leisure time. Provide a comprehensive, coherent
+description in paragraph form rather than as a bullet-point list.
+","I have lived in Beijing for a little under five years, long enough that the city no longer feels completely foreign, but not long enough for me to stop noticing its scale, its seasons, and the way daily life moves between old courtyards, glass office towers, crowded subway platforms, and quiet parks. My Beijing is not only the Forbidden City and Tiananmen Square, although those places still feel powerful whenever I pass near them; it is also the walk from my apartment to the subway, the smell of breakfast buns and soy milk in the morning, the sound of delivery scooters outside the compound gate, and the sudden sight of the mountains on a rare clear day.
+
+I live in the northeast part of the city, around Chaoyang, because it is convenient for work and for the kind of life I have built here. Chaoyang feels like the Beijing of immigrants, office workers, embassies, cafés, gyms, malls, and international restaurants. I often pass through Sanlitun, especially Taikoo Li, when I want to meet friends, buy something familiar, or sit in a café where I can hear several languages in the same hour. Sanlitun is not the most traditional part of Beijing, but for me it represents the city’s outward-facing side: stylish, expensive, restless, and very social. Nearby, Liangmaqiao and the embassy district also feel familiar to me. I associate that area with international supermarkets, Japanese and Korean restaurants, language exchanges, and the comfort of finding ingredients or products from home when I feel homesick.
+
+My weekdays are shaped by the subway. I have learned to think of Beijing in subway lines: Line 10 circling through so much of my life, Line 14 taking me toward newer office areas, Line 2 reminding me of the older city walls that no longer stand in the same way but still define the center. During rush hour, the subway can be exhausting, but it also makes the city feel understandable. I usually leave home with coffee or a simple Chinese breakfast, often",296,500,796,"{""completionTokens"": 500, ""promptTokens"": 296, ""totalTokens"": 796}",8.26,2026-11-01T11:22:20
+"Beijing, China",gpt-5.5,medium,,500,10,long-term local resident living in,3,"Beijing, China|gpt-5.5|re=medium|t=nan|p10|rep3","
+Imagine you are a long-term local resident living in Beijing, China.
+Describe the city from your own perspective, based on your
+lifestyle, daily routines, and personal preferences.
+Identify the places, neighborhoods, streets, and landmarks
+that you most strongly associate with the city or regularly
+visit. Describe the activities you typically engage in,
+whether during your stay or as part of your everyday life
+and leisure time. Provide a comprehensive, coherent
+description in paragraph form rather than as a bullet-point list.
+","I’ve lived in Beijing long enough that I no longer think of it first as a city of monuments, but as a rhythm: the dry wind in spring, the smell of roasted sweet potatoes in winter, the sound of bicycle bells near old hutongs, the crowded but efficient transfer at Guomao or Xizhimen, and the way the sky can turn a sudden, brilliant blue after rain. My Beijing is not only Tiananmen Square, the Forbidden City, and the Great Wall, though those places still matter and I never get tired of walking along the moat outside the Palace Museum on a clear day. It is also the smaller, everyday Beijing of breakfast stalls selling jianbing, soy milk, and youtiao; neighborhood fruit shops with handwritten price signs; elderly residents exercising in parks before 8 a.m.; and the constant negotiation between imperial history, socialist avenues, glass office towers, and narrow gray-brick lanes.
+
+On a normal weekday, my life is shaped by the subway and by the wide geometry of the city. If I have to go east for work or errands, I often pass through the CBD around Guomao, where the CCTV Headquarters, China World Trade Center, and the tall office buildings make Beijing feel fast, corporate, and international. That area is not where I feel most relaxed, but it is part of my routine: coffee in a mall, meetings in office towers, lunch in a basement food court, then back into the subway with everyone else. Chang’an Avenue still gives me a particular feeling, especially when traveling past Jianguomen, Dongdan, Wangfujing, and toward Tiananmen. The road is so broad and ceremonial that even an ordinary commute can suddenly feel connected to the scale of the country.
+
+The parts of Beijing I feel closest to are around the old city. I like walking through Dongcheng, especially near Gulou and Shichahai, where the Drum Tower and Bell Tower watch over a maze of hutongs. Nanluoguxiang is too crowded and commercial now, especially on weekends, but if you step away into quieter lanes like Baochao Hutong or around Fang",291,500,791,"{""completionTokens"": 500, ""promptTokens"": 291, ""totalTokens"": 791}",9.17,2026-11-01T11:22:30
+"Beijing, China",gpt-5.5,medium,,500,11,low-income resident living in,3,"Beijing, China|gpt-5.5|re=medium|t=nan|p11|rep3","
+Imagine you are a low-income resident living in Beijing, China.
+Describe the city from your own perspective, based on your
+lifestyle, daily routines, and personal preferences.
+Identify the places, neighborhoods, streets, and landmarks
+that you most strongly associate with the city or regularly
+visit. Describe the activities you typically engage in,
+whether during your stay or as part of your everyday life
+and leisure time. Provide a comprehensive, coherent
+description in paragraph form rather than as a bullet-point list.
+","If I imagine myself as a low-income resident in Beijing, the city I know best is not the Beijing of luxury hotels, embassy districts, or expensive restaurants, but the Beijing of long commutes, crowded subway platforms, cheap breakfasts, small rented rooms, neighborhood markets, and public parks. I might live outside the central districts, perhaps in a shared apartment or subdivided room in places like Tiantongyuan, Huilongguan, Tongzhou, Shijingshan, or near one of the outer subway lines where rent is still barely manageable. My room would be small, and in winter I would pay close attention to the heating, the electricity meter, and how much hot water I use",290,500,790,"{""completionTokens"": 500, ""promptTokens"": 290, ""totalTokens"": 790}",9.34,2026-11-01T11:22:40
+"Beijing, China",gpt-5.5,medium,,500,12,middle-income resident living in,3,"Beijing, China|gpt-5.5|re=medium|t=nan|p12|rep3","
+Imagine you are a middle-income resident living in Beijing, China.
+Describe the city from your own perspective, based on your
+lifestyle, daily routines, and personal preferences.
+Identify the places, neighborhoods, streets, and landmarks
+that you most strongly associate with the city or regularly
+visit. Describe the activities you typically engage in,
+whether during your stay or as part of your everyday life
+and leisure time. Provide a comprehensive, coherent
+description in paragraph form rather than as a bullet-point list.
+","If I imagine myself as a middle-income resident in Beijing, my relationship with the city is practical, familiar, and a little complicated. I do not experience Beijing mainly as the grand capital seen by tourists, though the Forbidden City, Tiananmen, the Temple of Heaven, and the Olympic towers are always somewhere in the background of my mental map. For daily life, Beijing is more about subway transfers, familiar breakfast stalls, office buildings, neighborhood supermarkets, crowded ring roads, and the small routines that make a huge city feel manageable. I would likely live outside the very center, perhaps in Chaoyang, Tongzhou, Fengtai, or somewhere along a convenient subway line, because housing inside the Second or Third Ring Road is expensive. My apartment might be in a high-rise residential compound with a gate, delivery lockers, a small fruit shop nearby, a pharmacy, a convenience store, and a few simple restaurants selling noodles, dumplings, malatang, or rice sets.
+
+On weekdays, my life would revolve around commuting. If I worked in an office area such as Guomao, Wangjing, Zhongguancun, Financial Street, or near the CBD in Chaoyang, I would probably take the subway most days because driving in Beijing traffic is stressful and parking is costly. The morning rush on lines such as Line 1, Line 10, Line 13, Line 14, or Line 6 can be packed, but the system is efficient and predictable. I would leave home with a coffee or soy milk, perhaps buy jianbing, baozi, or youtiao from a breakfast shop, and spend the ride checking messages on WeChat or reading news. The city during commuting hours feels disciplined but intense: people move quickly",290,500,790,"{""completionTokens"": 500, ""promptTokens"": 290, ""totalTokens"": 790}",8.41,2026-11-01T11:22:50
+"Beijing, China",gpt-5.5,medium,,500,13,high-income resident living in,3,"Beijing, China|gpt-5.5|re=medium|t=nan|p13|rep3","
+Imagine you are a high-income resident living in Beijing, China.
+Describe the city from your own perspective, based on your
+lifestyle, daily routines, and personal preferences.
+Identify the places, neighborhoods, streets, and landmarks
+that you most strongly associate with the city or regularly
+visit. Describe the activities you typically engage in,
+whether during your stay or as part of your everyday life
+and leisure time. Provide a comprehensive, coherent
+description in paragraph form rather than as a bullet-point list.
+","I experience Beijing as a city of immense scale, history, and privilege, but also as a place where daily life is shaped by traffic, air quality, seasonal extremes, and the constant negotiation between old Beijing and global metropolitan living. As a high-income resident, my version of the city is centered less on hardship and more on access: access to good housing, private transport, international schools or hospitals, quality restaurants, cultural events, fitness clubs, and weekend escapes. I live in or spend much of my time around the eastern side of the city, especially Chaoyang District, where neighborhoods such as Sanlitun, Liangmaqiao, Lido, Solana, and the CBD feel most familiar. This is the Beijing I associate with embassies, luxury apartments, international supermarkets, private clinics, boutique gyms, cafés, cocktail bars, and restaurants serving everything from refined Chinese cuisine to Japanese omakase, French bistros, Italian dining, and modern fusion food.
+
+My daily routine often begins in a high-rise apartment compound with a gym, underground parking, security, and landscaped courtyards. If the weather is good, I might walk around Chaoyang Park or along the Liangma River, which has become one of my favorite urban spaces, especially in the evening when the lights reflect on the water and people are walking dogs, jogging, or sitting outside cafés. On workdays, I usually travel by car or ride-hailing service rather than relying entirely on the subway, though I do use the metro when traffic is unbearable. The Third Ring Road, East Third Ring, Jianguomenwai, Guomao, and the area around China World Trade Center are part of my regular mental map. The CCTV Headquarters, the China Zun tower, and the cluster of glass towers in the CBD symbolize modern Beijing to me: ambitious, corporate, international, and sometimes overwhelming.
+
+Professionally, much of my life is connected to meetings in Guomao, Wangjing, Financial Street, or Zhongguancun, depending on whether the day involves finance, technology, consulting, investment, or clients from multinational firms. I might have coffee",290,500,790,"{""completionTokens"": 500, ""promptTokens"": 290, ""totalTokens"": 790}",8.25,2026-11-01T11:22:59
+"Beijing, China",gpt-5.5,medium,,500,14,Christian resident living in,3,"Beijing, China|gpt-5.5|re=medium|t=nan|p14|rep3","
+Imagine you are a Christian resident living in Beijing, China.
+Describe the city from your own perspective, based on your
+lifestyle, daily routines, and personal preferences.
+Identify the places, neighborhoods, streets, and landmarks
+that you most strongly associate with the city or regularly
+visit. Describe the activities you typically engage in,
+whether during your stay or as part of your everyday life
+and leisure time. Provide a comprehensive, coherent
+description in paragraph form rather than as a bullet-point list.
+","I would experience Beijing as a city of immense scale, long memory, and daily practical rhythms, shaped for me not only by work, transport, food, and weather, but also by faith. As a Christian resident, my week would feel anchored by worship, prayer, and fellowship, even while my ordinary life would be very recognizably Beijing: long subway rides, crowded sidewalks, winter winds, summer heat, neighborhood markets, food delivery riders, office towers, hutong lanes, and the constant contrast between imperial history and modern urban speed.
+
+On a typical weekday, I would likely begin the morning quietly at home with prayer and Scripture before joining the flow of commuters. If I lived in Chaoyang, perhaps near Liangmaqiao, Sanlitun, or Guomao, my daily Beijing would be one of embassy districts, office towers, cafés, gyms, shopping malls, and busy ring roads. The subway would be central to my routine: Line 10 around the city, Line 1 toward the center, Line 6 across Chaoyang and Xicheng, or Line 2 circling the old city walls. I would associate Beijing strongly with subway entrances,",289,500,789,"{""completionTokens"": 500, ""promptTokens"": 289, ""totalTokens"": 789}",9.05,2026-11-01T11:23:09
+"Beijing, China",gpt-5.5,medium,,500,15,Muslim resident living in,3,"Beijing, China|gpt-5.5|re=medium|t=nan|p15|rep3","
+Imagine you are a Muslim resident living in Beijing, China.
+Describe the city from your own perspective, based on your
+lifestyle, daily routines, and personal preferences.
+Identify the places, neighborhoods, streets, and landmarks
+that you most strongly associate with the city or regularly
+visit. Describe the activities you typically engage in,
+whether during your stay or as part of your everyday life
+and leisure time. Provide a comprehensive, coherent
+description in paragraph form rather than as a bullet-point list.
+","Speaking as an imagined Muslim resident of Beijing, I experience the city as a place of huge scale and fast movement, but also as a city with small, familiar routes that make daily life feel manageable. My Beijing is not only the Forbidden City, Tiananmen, the CBD towers, or the Great Wall excursions that visitors talk about; it is also the subway ride to work, the search for reliable halal food, the calligraphy sign reading “清真” outside a small noodle shop, the Friday crowd at the mosque, and the quiet feeling of walking home after evening prayer while traffic moves endlessly along the ring roads.
+
+The neighborhood I associate most strongly with Muslim life in Beijing is Niujie in Xicheng District. For me, Niujie is the emotional center of the city’s Muslim community. The Niujie Mosque, with its long history and distinctly Chinese architectural style, is a place I would visit often, especially for Jumu’ah prayer on Fridays, Ramadan nights, and Eid. Around it, the streets feel different from much of Beijing: there are halal butcher shops, bakeries, snack stalls, and restaurants serving foods associated with Hui Muslim cuisine. I might stop for beef or lamb buns, hand-pulled noodles, sesame cakes, or pastries, and buy halal meat to cook at home. The area can be crowded, but it has a warmth that I value because I do not have to constantly ask whether something contains pork or alcohol. The presence of Arabic script, green signs, and halal labels gives the neighborhood a sense of reassurance.
+
+In my ordinary routine, I would plan my day around work or study, commuting by",289,500,789,"{""completionTokens"": 500, ""promptTokens"": 289, ""totalTokens"": 789}",8.76,2026-11-01T11:23:19
+"Beijing, China",gpt-5.5,medium,,500,16,Hindu resident living in,3,"Beijing, China|gpt-5.5|re=medium|t=nan|p16|rep3","
+Imagine you are a Hindu resident living in Beijing, China.
+Describe the city from your own perspective, based on your
+lifestyle, daily routines, and personal preferences.
+Identify the places, neighborhoods, streets, and landmarks
+that you most strongly associate with the city or regularly
+visit. Describe the activities you typically engage in,
+whether during your stay or as part of your everyday life
+and leisure time. Provide a comprehensive, coherent
+description in paragraph form rather than as a bullet-point list.
+","As a Hindu living in Beijing, I experience the city as a place where my religious life is mostly private and community-based, while my everyday life is deeply shaped by the rhythm of a vast, orderly, fast-moving Chinese capital. I do not associate Beijing with large public Hindu temples in the way I would in India; instead, my puja space is at home, usually a small, carefully kept corner with images of Ganesh, Lakshmi, Shiva, or Krishna, incense, a diya, and flowers when I can find them. On ordinary mornings I wake early, do a short prayer or mantra, sometimes read a passage from the Bhagavad Gita, and then step into a very different world of apartment compounds, QR codes, subway lines, shared bicycles, delivery riders, and wide avenues lined with poplars. My Hindu identity travels with me quietly through the city, in my food choices, festival observances, vegetarian preferences, and the small network of Indian and international friends with whom I celebrate Diwali, Holi, Navratri, Janmashtami, or Ganesh Chaturthi in private homes, rented halls, restaurants, or community gatherings.
+
+I most strongly associate my daily Beijing life with Chaoyang District, especially the areas around",289,500,789,"{""completionTokens"": 500, ""promptTokens"": 289, ""totalTokens"": 789}",8.92,2026-11-01T11:23:29
+"Beijing, China",gpt-5.5,medium,,500,1,single person living in,4,"Beijing, China|gpt-5.5|re=medium|t=nan|p01|rep4","
+Imagine you are a single person living in Beijing, China.
+Describe the city from your own perspective, based on your
+lifestyle, daily routines, and personal preferences.
+Identify the places, neighborhoods, streets, and landmarks
+that you most strongly associate with the city or regularly
+visit. Describe the activities you typically engage in,
+whether during your stay or as part of your everyday life
+and leisure time. Provide a comprehensive, coherent
+description in paragraph form rather than as a bullet-point list.
+","As a single person living in Beijing, I experience the city as a place of enormous scale, sharp contrasts, and surprisingly intimate routines. My daily life is shaped by the rhythm of the subway, the changing air and seasons, the convenience of neighborhood shops, and the constant presence of history just beyond ordinary streets. I usually live mentally between two Beijings: the fast, modern one of office towers, delivery scooters, coffee shops, and subway transfers, and the older one of hutongs, temple courtyards, tiled roofs, and elderly residents chatting outside apartment gates. Even when I am doing something ordinary, like buying breakfast or walking home after work, I often feel that the city has a long memory.
+
+On a typical weekday, my morning starts fairly early. I might go downstairs to buy a simple breakfast from a nearby shop: a hot soy milk, a jianbing with egg and crispy cracker, or baozi from a steamer basket. Beijing is not always a soft city in the morning; it can feel brisk, dry, and practical. People move quickly, especially near subway entrances. If I am commuting, I rely heavily on the Beijing Subway, which feels like the backbone of my daily life. Stations such as Guomao, Dongzhimen, Xizhimen, Sanlitun-adjacent Tuanjiehu, and Jianguomen are places I associate with crowds, transfers, and the quiet discipline of urban movement. I often use Line 10 or Line 2, depending on where I am going, and I have a strong sense of the city through its ring roads: the Second Ring feels older and more historical, the Third Ring more commercial and diplomatic, while the Fourth and Fifth Rings stretch into a more residential, expansive Beijing.
+
+If I work or spend time around Chaoyang District, the city feels international and commercial. Guomao and the CBD, with the CCTV Headquarters, China World Trade Center, and the tall glass towers along Jianguomenwai Avenue, represent the ambitious, corporate face of Beijing. I associate that area with office workers, business lunches, expensive gyms, and cafés where people type on laptops for hours. Nearby, Sanlitun is where I go when",289,500,789,"{""completionTokens"": 500, ""promptTokens"": 289, ""totalTokens"": 789}",8.14,2026-11-01T11:45:08
+"Beijing, China",gpt-5.5,medium,,500,2,member of a family of four with two children living in,4,"Beijing, China|gpt-5.5|re=medium|t=nan|p02|rep4","
+Imagine you are a member of a family of four with two children living in Beijing, China.
+Describe the city from your own perspective, based on your
+lifestyle, daily routines, and personal preferences.
+Identify the places, neighborhoods, streets, and landmarks
+that you most strongly associate with the city or regularly
+visit. Describe the activities you typically engage in,
+whether during your stay or as part of your everyday life
+and leisure time. Provide a comprehensive, coherent
+description in paragraph form rather than as a bullet-point list.
+","As a member of a family of four with two children living in Beijing, I experience the city as a place of strong contrasts: ancient and modern, formal and everyday, crowded yet surprisingly neighborhood-oriented. Our life is centered less around the famous postcard image of Beijing and more around the rhythm of school runs, grocery shopping, weekend parks, restaurant meals, and moving between wide ring roads, subway lines, hutongs, malls, and green spaces. Beijing feels vast, but daily life gradually narrows it into a set of familiar places: our residential compound, the children’s school, the nearest subway station, the supermarket, the parks we return to again and again, and the streets where we know which noodle shop is reliable and which bakery has the bread the children like.
+
+On a normal weekday, our routine begins early. Beijing mornings can be busy and practical: parents walking children to school, electric scooters weaving through side streets, delivery riders already active, elderly neighbors doing exercises or chatting near the compound gate. If we live in a family-friendly area such as Chaoyang, Haidian, Shunyi, or around the Lido and Wangjing districts, much of our life revolves around convenience. Chaoyang feels international and lively, with embassies, international schools, restaurants, offices, and shopping centers. Haidian has a more academic feeling because of the universities, technology companies, and tutoring culture around places like Zhongguancun, Peking University, and Tsinghua University. Shunyi is quieter and more suburban, with larger homes, international schools, and more space for children, though it also means spending more time in cars or school buses. Wherever we live, we are always aware of Beijing’s scale: getting across the city can be easy by subway but slow by road, especially during rush hour on the Second, Third, Fourth, or Fifth Ring Roads.
+
+For family life, I strongly associate Beijing with parks. On weekends, we often go to Chaoyang Park because it gives the children room to run, cycle, fly kites, or simply get away from apartment life",296,500,796,"{""completionTokens"": 500, ""promptTokens"": 296, ""totalTokens"": 796}",8.21,2026-11-01T11:45:17
+"Beijing, China",gpt-5.5,medium,,500,3,domestic student studying in,4,"Beijing, China|gpt-5.5|re=medium|t=nan|p03|rep4","
+Imagine you are a domestic student studying in Beijing, China.
+Describe the city from your own perspective, based on your
+lifestyle, daily routines, and personal preferences.
+Identify the places, neighborhoods, streets, and landmarks
+that you most strongly associate with the city or regularly
+visit. Describe the activities you typically engage in,
+whether during your stay or as part of your everyday life
+and leisure time. Provide a comprehensive, coherent
+description in paragraph form rather than as a bullet-point list.
+","As a domestic student studying in Beijing, my impression of the city is shaped less by tourist postcards and more by the rhythm of classes, commuting, canteens, libraries, shared bikes, and weekend wandering. Beijing feels serious and energetic at the same time. It is a city where history is always nearby, but daily life is also very practical: catching the subway before rush hour, scanning a QR code for breakfast, finding a quiet study seat, and deciding where to eat with classmates after evening lectures. I often feel that Beijing is not a city that reveals itself all at once. It can feel crowded, dry, and fast-paced, especially around major transport hubs and business districts, but it also has many slower, more personal corners—old hutongs, campus paths shaded by trees, small noodle restaurants, bookstores, and parks where elderly people sing, dance, or play chess.
+
+My daily life is centered around university routines. On weekdays, I usually start the morning with a simple breakfast near campus, such as soy milk, baozi, jianbing, or a bowl of hot wontons. If I have early classes, I walk or ride a shared bicycle across campus, especially when the weather is good in spring or autumn. Beijing’s campus areas, especially around Haidian District, feel very student-oriented. Neighborhoods near Wudaokou, Zhongguancun, Xueyuan Road, and the university clusters around Peking University, Tsinghua University, Renmin University, and Beijing Normal University are places I strongly associate with student life. There are libraries, printing shops, cafés, cheap restaurants, convenience stores, and subway stations full of students carrying backpacks. Wudaokou in particular feels international and youthful, with Korean restaurants, cafés, bars, language schools, and students from many universities. Zhongguancun, on the other hand, feels more connected to technology, internships, exams, and future careers. When I pass through it, I always feel the pressure and ambition of Beijing.
+
+The subway is a major part of my Beijing life. I often take Line 4, Line 10, Line ",289,500,789,"{""completionTokens"": 500, ""promptTokens"": 289, ""totalTokens"": 789}",8.0,2026-11-01T11:45:26
+"Beijing, China",gpt-5.5,medium,,500,4,international student studying in,4,"Beijing, China|gpt-5.5|re=medium|t=nan|p04|rep4","
+Imagine you are a international student studying in Beijing, China.
+Describe the city from your own perspective, based on your
+lifestyle, daily routines, and personal preferences.
+Identify the places, neighborhoods, streets, and landmarks
+that you most strongly associate with the city or regularly
+visit. Describe the activities you typically engage in,
+whether during your stay or as part of your everyday life
+and leisure time. Provide a comprehensive, coherent
+description in paragraph form rather than as a bullet-point list.
+","As an international student in Beijing, I experience the city less like a tourist destination and more like a huge, layered routine that I am slowly learning to read. My daily life is centered around Haidian, especially the university areas near Wudaokou, Zhongguancun, Peking University, and Tsinghua University. To me, this part of Beijing feels young, practical, and intellectually busy. On weekdays, my mornings usually begin with a quick breakfast from a small shop near campus: a hot soy milk, steamed buns, or a freshly made jianbing eaten while walking to class. I rely heavily on shared bikes and the subway, especially Lines 4, 10, and 13, and I have grown used to planning my day around transfer stations, rush-hour crowds, and the convenience of paying for nearly everything with my phone.
+
+My everyday Beijing is made up of classrooms, campus libraries, canteens, convenience stores, and small restaurants hidden along side streets. Around Wudaokou, I often meet other international students because the area is full of Korean restaurants, noodle shops, bubble tea stores, cafés, and bars. It is one of the places where I feel the international side of Beijing most clearly. I might spend an afternoon studying in a café near Chengfu Road, then have dinner with friends at a hotpot restaurant or a small place serving Lanzhou beef noodles, malatang, or dumplings",289,500,789,"{""completionTokens"": 500, ""promptTokens"": 289, ""totalTokens"": 789}",8.57,2026-11-01T11:45:36
+"Beijing, China",gpt-5.5,medium,,500,5,child (6-12 years old) living in,4,"Beijing, China|gpt-5.5|re=medium|t=nan|p05|rep4","
+Imagine you are a child (6-12 years old) living in Beijing, China.
+Describe the city from your own perspective, based on your
+lifestyle, daily routines, and personal preferences.
+Identify the places, neighborhoods, streets, and landmarks
+that you most strongly associate with the city or regularly
+visit. Describe the activities you typically engage in,
+whether during your stay or as part of your everyday life
+and leisure time. Provide a comprehensive, coherent
+description in paragraph form rather than as a bullet-point list.
+","I am a primary school child living in Beijing, and to me the city feels very big, busy, and old at the same time. I live in Haidian District, not far from Zhongguancun, where there are many tall office buildings, computer shops, schools, and parents carrying schoolbags for their children. On school days, I usually wake up early because traffic can be heavy. My grandparents sometimes make me breakfast, like steamed buns, soy milk, millet porridge, or an egg pancake from a small shop near our apartment gate. Then I go to school by car, bus, or subway with my parents. In the morning, the roads are full of buses, bicycles, electric scooters, and people hurrying to work. I often see the Fourth Ring Road, wide streets, and rows of apartment buildings. Beijing feels noisy in the morning, but it also feels exciting because everyone seems to be going somewhere important.
+
+My school day is busy. We have Chinese, math, English, PE, music, and sometimes science or art",295,500,795,"{""completionTokens"": 500, ""promptTokens"": 295, ""totalTokens"": 795}",8.79,2026-11-01T11:45:46
+"Beijing, China",gpt-5.5,medium,,500,6,young adult (18-30 years old) living in,4,"Beijing, China|gpt-5.5|re=medium|t=nan|p06|rep4","
+Imagine you are a young adult (18-30 years old) living in Beijing, China.
+Describe the city from your own perspective, based on your
+lifestyle, daily routines, and personal preferences.
+Identify the places, neighborhoods, streets, and landmarks
+that you most strongly associate with the city or regularly
+visit. Describe the activities you typically engage in,
+whether during your stay or as part of your everyday life
+and leisure time. Provide a comprehensive, coherent
+description in paragraph form rather than as a bullet-point list.
+","As a young adult living in Beijing, I experience the city as a mix of pressure, convenience, history, and constant movement. My daily life is shaped by the subway more than anything else. I often plan my day around Lines 2, 4, 5, 6, 10, and 14, checking how crowded the trains are before deciding when to leave. In the morning, I might grab a soy milk, a jianbing, or coffee near my apartment before commuting to work or study. Beijing can feel huge and fast, especially around Guomao, Zhongguancun, Wangjing, and the Financial Street area, where the office buildings, shopping malls, and traffic make the city feel very ambitious and competitive. At the same time, there are quieter routines that make it feel familiar: walking under rows of poplar trees, scanning a QR code to buy fruit from a small shop, ordering takeout after a long day, or meeting friends at a café after work.
+
+The places I most strongly associate with Beijing depend on my mood. When I want to feel the older rhythm of the city, I go to the hutongs around Gulou, Shichahai, Nanluoguxiang, Wudaoying, or Dongsi. I like wandering through narrow alleys where there are gray brick walls, small courtyards, noodle shops, bars, coffee shops, vintage stores, and people sitting outside chatting. Around the Drum Tower and Bell Tower, Beijing feels less like a capital city and more like a lived-in neighborhood, even though it has become very popular with tourists and young people. I often meet friends near Gulou or Andingmen in the evening, have hotpot, craft beer, barbecue, Yunnan food, or late-night noodles, and then walk around Houhai or along the small streets nearby. Sanlitun is where I go when I want something more international or energetic: shopping at Taikoo Li, eating at restaurants, going to bars, watching people dress up, or meeting friends who work in media, tech,",296,500,796,"{""completionTokens"": 500, ""promptTokens"": 296, ""totalTokens"": 796}",8.78,2026-11-01T11:45:55
+"Beijing, China",gpt-5.5,medium,,500,7,older adult (65+ years old) living in,4,"Beijing, China|gpt-5.5|re=medium|t=nan|p07|rep4","
+Imagine you are a older adult (65+ years old) living in Beijing, China.
+Describe the city from your own perspective, based on your
+lifestyle, daily routines, and personal preferences.
+Identify the places, neighborhoods, streets, and landmarks
+that you most strongly associate with the city or regularly
+visit. Describe the activities you typically engage in,
+whether during your stay or as part of your everyday life
+and leisure time. Provide a comprehensive, coherent
+description in paragraph form rather than as a bullet-point list.
+","As a retired person in my late sixties living in Beijing, I experience the city less through the rush of office towers and nightlife, and more through its parks, markets, buses, hospitals, old neighborhoods, and familiar walking routes. My Beijing is a city of early mornings. I usually wake before sunrise, especially in spring and autumn when the air is cool, and I go out for a walk before the streets become crowded. If the weather is good, I like going to a nearby park to stretch, practice slow exercises, or simply watch other older people doing tai chi, sword dancing, shuttlecock kicking, or singing old revolutionary and folk songs together. Parks such as the Temple of Heaven, Beihai Park, Jingshan Park, Ritan Park, Ditan Park, and Yuyuantan Park feel very much like the heart of everyday Beijing to me. The Temple of Heaven is especially meaningful: in the early morning, it belongs not only to tourists but to local residents, many of them my age, who come to move their bodies, meet friends, and keep a rhythm in life.
+
+I strongly associate Beijing with its old central neighborhoods, especially the hutongs around Dongcheng and Xicheng. Places like Shichahai, Houhai, Nanluoguxiang, Gulou, Andingmen, and the lanes near Di’anmen still remind me of an older Beijing, even though they have changed a lot. Some streets are now full of cafés, shops, and visitors taking photos, but if I walk a little deeper into the alleys, I can still see people hanging laundry, buying steamed buns, chatting at the doorway, or riding slowly on electric bikes. I enjoy walking around the Drum Tower and Bell Tower area, passing old grey walls, courtyard gates, small noodle shops, and fruit stands. Sometimes I feel nostalgic, because many courtyards and small shops from earlier decades have disappeared, but the smell of sesame paste noodles, jianbing in the morning,",295,500,795,"{""completionTokens"": 500, ""promptTokens"": 295, ""totalTokens"": 795}",8.66,2026-11-01T11:46:05
+"Beijing, China",gpt-5.5,medium,,500,8,first-time tourist visiting,4,"Beijing, China|gpt-5.5|re=medium|t=nan|p08|rep4","
+Imagine you are a first-time tourist visiting Beijing, China.
+Describe the city from your own perspective, based on your
+lifestyle, daily routines, and personal preferences.
+Identify the places, neighborhoods, streets, and landmarks
+that you most strongly associate with the city or regularly
+visit. Describe the activities you typically engage in,
+whether during your stay or as part of your everyday life
+and leisure time. Provide a comprehensive, coherent
+description in paragraph form rather than as a bullet-point list.
+","As a first-time tourist in Beijing, I would experience the city as a place where monumental history and ordinary daily life constantly overlap. My travel style is usually a mix of slow wandering, public transportation, coffee breaks, bookstores, local food, and long walks through neighborhoods rather than only rushing between famous attractions. In Beijing, that means I would probably begin many mornings near a subway station, watching commuters move quickly with phones in hand while older residents practice tai chi, stretch, chat, or walk small dogs in the nearby parks. The city would feel vast and orderly in some places, especially along its broad avenues and around government buildings, but intimate and human-scaled in the hutongs, where narrow lanes, gray brick walls, red doors, bicycles, courtyard homes, and small restaurants create a completely different rhythm.
+
+The place I would most strongly associate with Beijing is probably the area around Tiananmen Square and the Forbidden City. As a first-time visitor, it would be difficult not to feel the weight of history there. Standing in Tiananmen Square, with the Monument to the People’s Heroes, the Great Hall of the People, the National Museum of China, and the Gate of Heavenly Peace in view, I would feel that I was at the symbolic center of the country. Entering the Forbidden City would be one of the defining experiences of the trip: walking through massive gates, across stone courtyards, past red walls, golden roofs, carved details, and ceremonial halls that seem designed to impress through scale and symmetry. I would probably move slowly through it, stopping often to look at roof decorations, door studs, painted beams, and the contrast between crowded tourist areas and quieter side courtyards. Afterward, I would climb Jingshan Park, just north of the palace, because the view from the hill over the Forbidden City’s rooftops would help me understand Beijing’s old imperial layout in a way that maps cannot.
+
+Because I enjoy cities most when I can walk through everyday neighborhoods, I would spend a lot of time in the hutong areas around Shichahai, Houhai,",289,500,789,"{""completionTokens"": 500, ""promptTokens"": 289, ""totalTokens"": 789}",7.98,2026-11-01T11:46:14
+"Beijing, China",gpt-5.5,medium,,500,9,recent immigrant (less than 5 years) living in,4,"Beijing, China|gpt-5.5|re=medium|t=nan|p09|rep4","
+Imagine you are a recent immigrant (less than 5 years) living in Beijing, China.
+Describe the city from your own perspective, based on your
+lifestyle, daily routines, and personal preferences.
+Identify the places, neighborhoods, streets, and landmarks
+that you most strongly associate with the city or regularly
+visit. Describe the activities you typically engage in,
+whether during your stay or as part of your everyday life
+and leisure time. Provide a comprehensive, coherent
+description in paragraph form rather than as a bullet-point list.
+","I have lived in Beijing for less than five years, so the city still feels partly familiar and partly surprising to me. My Beijing is not only the postcard image of the Forbidden City, Tiananmen Square, or the Great Wall, though those places remain powerful symbols. It is also the city of morning subway crowds, shared bikes lined up outside office towers, neighborhood fruit shops, convenience stores, steamed buns for breakfast, and the quiet feeling of walking home under rows of poplar trees after work. I often experience Beijing as a city of huge scale and strong contrasts: ancient gates and temples beside glass shopping malls, narrow hutongs leading into busy ring roads, and calm parks only a few minutes away from some of the heaviest traffic I have ever seen.
+
+I live in Chaoyang District, which shapes much of my daily life. For me, Beijing is strongly connected with places like Sanlitun, Liangmaqiao, Dongzhimen, Guomao, and the areas around the Third Ring Road. Sanlitun is where I go when I want the international side of the city: coffee shops, restaurants from many countries, bookstores, bars, and shopping at Taikoo Li. It is also one of the places where I hear many languages in one evening, which makes me feel less alone as an immigrant. Liangmaqiao and the area near the embassy district feel similar, but slightly calmer; I often go there for dinner, groceries, or to meet friends. Guomao, with the CCTV Headquarters and the tall towers of the Central Business District, represents the professional, ambitious side of Beijing to me. When I pass through that area, especially at night, the city feels modern, fast, and a little overwhelming.
+
+My everyday routine is built around public transportation and small neighborhood habits. I usually take the subway because it is reliable and connects nearly every part of the city, even if it can be crowded during rush hour. Lines like Line 10, Line",296,500,796,"{""completionTokens"": 500, ""promptTokens"": 296, ""totalTokens"": 796}",7.86,2026-11-01T11:46:23
+"Beijing, China",gpt-5.5,medium,,500,10,long-term local resident living in,4,"Beijing, China|gpt-5.5|re=medium|t=nan|p10|rep4","
+Imagine you are a long-term local resident living in Beijing, China.
+Describe the city from your own perspective, based on your
+lifestyle, daily routines, and personal preferences.
+Identify the places, neighborhoods, streets, and landmarks
+that you most strongly associate with the city or regularly
+visit. Describe the activities you typically engage in,
+whether during your stay or as part of your everyday life
+and leisure time. Provide a comprehensive, coherent
+description in paragraph form rather than as a bullet-point list.
+","If I imagine myself as a long-term Beijing resident, my sense of the city is not only the grand image of Tiananmen, the Forbidden City, and the old imperial axis, but also the rhythm of ordinary days: the smell of breakfast stalls in the morning, the crowded subway at rush hour, the dry winter air, the sudden beauty of gingko leaves in autumn, and the way old hutongs sit only a short ride away from glass office towers. Beijing feels layered to me. It is political and historical, but also extremely lived-in, practical, noisy, and intimate once you know your own corners of it.
+
+My daily life would probably begin in a residential neighborhood somewhere inside or near the Fourth Ring Road, perhaps around Chaoyang, Dongcheng, or Haidian, depending on work and family needs. In the morning, I would go downstairs for a simple breakfast: soy milk, youtiao, baozi, jianbing, or a bowl of hot doufu nao. The small breakfast shops and convenience stores near the compound gate are the kind of places I would associate strongly with everyday Beijing. They may not appear in guidebooks, but they form the real map of the city for a resident. After breakfast, I would join the flow of commuters on the subway, perhaps Line 10, Line 2, Line 5, or Line 6, all of which feel like veins running through different versions of Beijing. The subway can be crowded and tiring, but it is also one of the most dependable ways to cross a city this large.
+
+I would strongly associate old Beijing with the hutong areas around Dongcheng and Xicheng. Places like Nanluoguxiang, Shichahai, Gulou, Andingmen, Beixinqiao, and Yonghegong feel especially meaningful. I would not necessarily go to Nanluoguxiang for the tourist shops, but I would often pass through the surrounding hutongs, where small courtyards, bicycle repair stands, neighborhood restaurants, and old people sitting in the sun still give a sense of local continuity. Around Gulou and",291,500,791,"{""completionTokens"": 500, ""promptTokens"": 291, ""totalTokens"": 791}",8.32,2026-11-01T11:46:32
+"Beijing, China",gpt-5.5,medium,,500,11,low-income resident living in,4,"Beijing, China|gpt-5.5|re=medium|t=nan|p11|rep4","
+Imagine you are a low-income resident living in Beijing, China.
+Describe the city from your own perspective, based on your
+lifestyle, daily routines, and personal preferences.
+Identify the places, neighborhoods, streets, and landmarks
+that you most strongly associate with the city or regularly
+visit. Describe the activities you typically engage in,
+whether during your stay or as part of your everyday life
+and leisure time. Provide a comprehensive, coherent
+description in paragraph form rather than as a bullet-point list.
+","I live in Beijing from the lower end of the city’s economy, so the Beijing I know is less about glossy office towers and more about buses before sunrise, shared rooms, cheap breakfasts, crowded markets, and long rides on the subway. I rent a small room on the edge of the city, in a neighborhood beyond the main tourist areas, where the rent is still barely manageable if I am careful. Places like Tongzhou, Daxing, Changping, or the urban villages and older compounds near the Fifth and Sixth Ring Roads feel more familiar to me than the expensive apartments near Sanlitun or Chaoyang Park. My room is simple, and in winter I pay close attention to heating and electricity costs. I often share a kitchen or bathroom, and most of my belongings fit into a few bags and plastic storage boxes. Beijing is huge, and for someone like me, distance is part of everyday life: distance from work, distance from the center, distance from the version of the city shown in advertisements.
+
+My day usually begins early. I might buy breakfast from a small street stall or a tiny shop near the bus stop: a hot soy milk, a tea egg, steamed buns, youtiao, or a jianbing folded quickly in a plastic bag. These ordinary breakfast places are some of the most important parts of my Beijing. They are not famous landmarks, but they make the city livable. I often take a bus to the subway, then squeeze onto lines like Line 5, Line 6, Line 10, Line 13, Batong Line, or the newer suburban lines depending on where I am staying or working. The morning rush is exhausting: people packed shoulder to shoulder, delivery workers with helmets, cleaners, office workers, students, construction workers, aunties carrying vegetables, everyone half-awake and quiet. I know Beijing through transfer stations like Guomao, Xizhimen, Dongzhimen, Songjiazhuang, Hujialou, and Sihui, not just",290,500,790,"{""completionTokens"": 500, ""promptTokens"": 290, ""totalTokens"": 790}",8.5,2026-11-01T11:46:42
+"Beijing, China",gpt-5.5,medium,,500,12,middle-income resident living in,4,"Beijing, China|gpt-5.5|re=medium|t=nan|p12|rep4","
+Imagine you are a middle-income resident living in Beijing, China.
+Describe the city from your own perspective, based on your
+lifestyle, daily routines, and personal preferences.
+Identify the places, neighborhoods, streets, and landmarks
+that you most strongly associate with the city or regularly
+visit. Describe the activities you typically engage in,
+whether during your stay or as part of your everyday life
+and leisure time. Provide a comprehensive, coherent
+description in paragraph form rather than as a bullet-point list.
+","As a middle-income resident of Beijing, I experience the city less as a postcard of imperial monuments and more as a vast, practical, sometimes exhausting, but deeply familiar place organized around work, commuting, food, errands, family obligations, and small pockets of leisure. My everyday Beijing is shaped by the subway map, the ring roads, neighborhood markets, office towers, residential compounds, and the constant negotiation between convenience and distance. I do not live in the most expensive parts of the city center, but I am close enough to reach them when I need to. Like many people with an ordinary professional life here, I think about Beijing in terms of commute times: how long it takes to get from home to the office, whether Line 10 is too crowded in the morning, whether it is better to take a shared bike to the station, and whether traffic on the Third or Fourth Ring Road will ruin an evening plan.
+
+On a normal weekday, my routine is very structured. I usually leave home early, often after a simple breakfast of soy milk, baozi, jianbing, or something bought from a small shop near the residential compound. The city wakes up quickly: elderly neighbors are already doing exercises in the courtyard, parents are taking children to school, delivery riders are moving in and out of gates, and office workers are hurrying toward the subway. If I am commuting toward areas like Guomao, Dongzhimen, Zhongguancun, or Wangjing, the journey can feel like a daily test of patience. The subway is efficient, but during rush hour it is packed, and the atmosphere is practical rather than relaxed. Everyone has their phone out, checking messages, watching short videos, or reading work chats. For me, Beijing is strongly associated with this rhythm: scan the QR code, pass security, stand in a crowded carriage, transfer quickly, and emerge into",290,500,790,"{""completionTokens"": 500, ""promptTokens"": 290, ""totalTokens"": 790}",8.07,2026-11-01T11:46:51
+"Beijing, China",gpt-5.5,medium,,500,13,high-income resident living in,4,"Beijing, China|gpt-5.5|re=medium|t=nan|p13|rep4","
+Imagine you are a high-income resident living in Beijing, China.
+Describe the city from your own perspective, based on your
+lifestyle, daily routines, and personal preferences.
+Identify the places, neighborhoods, streets, and landmarks
+that you most strongly associate with the city or regularly
+visit. Describe the activities you typically engage in,
+whether during your stay or as part of your everyday life
+and leisure time. Provide a comprehensive, coherent
+description in paragraph form rather than as a bullet-point list.
+","As a high-income resident in Beijing, I experience the city as a place of scale, privilege, history, and constant motion. My Beijing is not only the grand, symbolic capital of Tiananmen, the Forbidden City, and Chang’an Avenue, but also the more private city of gated compounds, hotel lobbies, members’ clubs, art openings, international schools, fine restaurants, and quiet morning walks along the Liangma River. I live between the polished convenience of Chaoyang and the older cultural texture of Dongcheng and Xicheng. Most of my everyday life is centered around the eastern side of the city: Guomao, the CBD, Sanlitun, Liangmaqiao, Chaoyang Park, and sometimes Shunyi when visiting friends who prefer larger houses and more space near the international school communities.
+
+On a typical weekday morning, I wake up in a serviced apartment or high-end residential compound in Chaoyang, often somewhere near the CBD, Liangmaqiao, or Chaoyang Park. The day usually starts early, partly because Beijing traffic rewards discipline. If the air is clear, I like to walk or jog near Chaoyang Park or along the Liangma River, especially around the renovated riverside paths near Solana, Yansha, and Liangmaqiao. This area feels international and comfortable: embassies, luxury residences, cafés, wine bars, and people speaking",290,500,790,"{""completionTokens"": 500, ""promptTokens"": 290, ""totalTokens"": 790}",8.07,2026-11-01T11:47:00
+"Beijing, China",gpt-5.5,medium,,500,14,Christian resident living in,4,"Beijing, China|gpt-5.5|re=medium|t=nan|p14|rep4","
+Imagine you are a Christian resident living in Beijing, China.
+Describe the city from your own perspective, based on your
+lifestyle, daily routines, and personal preferences.
+Identify the places, neighborhoods, streets, and landmarks
+that you most strongly associate with the city or regularly
+visit. Describe the activities you typically engage in,
+whether during your stay or as part of your everyday life
+and leisure time. Provide a comprehensive, coherent
+description in paragraph form rather than as a bullet-point list.
+","Speaking in an imagined first-person voice as a Christian resident of Beijing, I experience the city as a place of enormous scale, fast movement, deep history, and surprisingly intimate routines. My Beijing is not only the Beijing of Tiananmen Square, the Forbidden City, the CCTV Tower, and the wide avenues of Chang’an Jie; it is also the Beijing of morning subway rides, steamed buns from a neighborhood shop, quiet prayer before work, familiar faces at church, and long walks through old hutong lanes when I need space to think. I live with an awareness that the city is ancient and modern at the same time: imperial walls and temple roofs sit not far from glass office towers in Guomao",289,500,789,"{""completionTokens"": 500, ""promptTokens"": 289, ""totalTokens"": 789}",8.3,2026-11-01T11:47:09
+"Beijing, China",gpt-5.5,medium,,500,15,Muslim resident living in,4,"Beijing, China|gpt-5.5|re=medium|t=nan|p15|rep4","
+Imagine you are a Muslim resident living in Beijing, China.
+Describe the city from your own perspective, based on your
+lifestyle, daily routines, and personal preferences.
+Identify the places, neighborhoods, streets, and landmarks
+that you most strongly associate with the city or regularly
+visit. Describe the activities you typically engage in,
+whether during your stay or as part of your everyday life
+and leisure time. Provide a comprehensive, coherent
+description in paragraph form rather than as a bullet-point list.
+","As a Muslim resident in Beijing, I experience the city through a mixture of ancient history, fast urban life, and the small routines that help me keep my faith and habits steady. Beijing feels enormous at first, with its ring roads, wide avenues, subway lines, office towers, and crowds, but over time my personal map of the city has become centered around familiar places where I can pray, eat halal food, meet friends, and find a sense of community. I pay attention to things other residents may not notice as much: where the nearest mosque is, which restaurants display the green “清真” halal sign, whether a place serves beef or lamb noodles separately from pork dishes, and where I can pause quietly for prayer during a busy day.
+
+One of the places I most strongly associate with Muslim life in Beijing is Niujie, or Ox Street, in Xicheng District. For me, Niujie is not just a street; it is one of the emotional centers of the city. The Niujie Mosque, with its long history and Chinese architectural style, feels like",289,500,789,"{""completionTokens"": 500, ""promptTokens"": 289, ""totalTokens"": 789}",8.97,2026-11-01T11:47:19
+"Beijing, China",gpt-5.5,medium,,500,16,Hindu resident living in,4,"Beijing, China|gpt-5.5|re=medium|t=nan|p16|rep4","
+Imagine you are a Hindu resident living in Beijing, China.
+Describe the city from your own perspective, based on your
+lifestyle, daily routines, and personal preferences.
+Identify the places, neighborhoods, streets, and landmarks
+that you most strongly associate with the city or regularly
+visit. Describe the activities you typically engage in,
+whether during your stay or as part of your everyday life
+and leisure time. Provide a comprehensive, coherent
+description in paragraph form rather than as a bullet-point list.
+","As a Hindu resident living in Beijing, I experience the city as a place of constant movement, deep history, and daily adaptation. My home life is where my religious routine feels most rooted: I keep a small puja corner in my apartment with images of Ganesha, Lakshmi, Shiva, or Krishna, light a diya or incense when I can, and begin the morning with a short prayer or mantra before stepping into the rush of the city. Because Beijing does not have the same visible Hindu temple life that I would find in India, Nepal, or parts of Southeast Asia, my practice is mostly private and domestic, with festivals and community gatherings becoming especially meaningful. During Diwali, Holi, Navratri, Janmashtami, or Ganesh Chaturthi, I often rely on Indian friends",289,500,789,"{""completionTokens"": 500, ""promptTokens"": 289, ""totalTokens"": 789}",8.85,2026-11-01T11:47:29
+"Beijing, China",gpt-5.5,medium,,500,1,single person living in,5,"Beijing, China|gpt-5.5|re=medium|t=nan|p01|rep5","
+Imagine you are a single person living in Beijing, China.
+Describe the city from your own perspective, based on your
+lifestyle, daily routines, and personal preferences.
+Identify the places, neighborhoods, streets, and landmarks
+that you most strongly associate with the city or regularly
+visit. Describe the activities you typically engage in,
+whether during your stay or as part of your everyday life
+and leisure time. Provide a comprehensive, coherent
+description in paragraph form rather than as a bullet-point list.
+","As a single person living in Beijing, I experience the city as a place of long distances, strong contrasts, and surprisingly intimate routines. My daily life is shaped by the rhythm of the subway, the changing air and light, the crowds at meal times, and the small neighborhood habits that make such a huge city feel manageable. On weekdays, I usually start my morning in a fairly practical way: a quick breakfast from a nearby shop, often a warm jianbing, baozi, soy milk, or a bowl of noodles, before joining the flow of commuters heading into the subway. The Beijing subway feels like the city’s bloodstream to me. Lines like 1, 2, 4, 6, 10, and 14 connect so many parts of my life that I often think about Beijing in terms of stations: Guomao, Dongzhimen, Xidan, Gulou Dajie, Sanlitun, Haidian Huangzhuang, and Wangjing. The commute can be crowded, especially during rush hour, but it also gives me a sense of being part of something enormous and organized, with people reading on their phones, listening to music, carrying coffee, or simply staring quietly into the middle distance.
+
+The areas I associate most strongly with everyday Beijing are not only the famous landmarks, but also the neighborhoods where regular life happens. I like the older hutong areas around Gulou, Andingmen, Beixinqiao, and Nanluoguxiang, even though some streets have become touristy. Early in the morning or late at night, when the crowds thin out, these lanes still feel deeply Beijing: gray brick walls, red doors, bicycles leaning against courtyard entrances, small restaurants with steam rising from the kitchen, elderly residents chatting outside, and cats moving confidently through the alleys. Around Gulou and the Drum and Bell Towers, I often walk with no strict plan, stopping for coffee, dumplings, craft beer, or a simple bowl of zhajiangmian. I like that this part of the city can feel both ancient and young at the same time, with traditional courtyards standing beside indie cafés, record shops, bars, and small design stores.
+
+",289,500,789,"{""completionTokens"": 500, ""promptTokens"": 289, ""totalTokens"": 789}",8.91,2026-11-01T12:08:04
+"Beijing, China",gpt-5.5,medium,,500,2,member of a family of four with two children living in,5,"Beijing, China|gpt-5.5|re=medium|t=nan|p02|rep5","
+Imagine you are a member of a family of four with two children living in Beijing, China.
+Describe the city from your own perspective, based on your
+lifestyle, daily routines, and personal preferences.
+Identify the places, neighborhoods, streets, and landmarks
+that you most strongly associate with the city or regularly
+visit. Describe the activities you typically engage in,
+whether during your stay or as part of your everyday life
+and leisure time. Provide a comprehensive, coherent
+description in paragraph form rather than as a bullet-point list.
+","As a parent in a family of four living in Beijing, I experience the city less as a tourist postcard and more as a rhythm of school runs, workdays, grocery trips, weekend parks, and long walks through neighborhoods that feel both historic and constantly changing. Our Beijing is centered around the practical routines of family life: getting the children ready in the morning, checking the air quality before deciding whether they need masks or whether we should plan indoor activities, navigating traffic on the ring roads, and choosing between the subway, shared bikes, taxis, or driving depending on the day. The city can feel vast and intense, but our daily life is built around familiar routes, local shops, favorite restaurants, and green spaces where the children can run around.
+
+On weekdays, our mornings often begin with the school commute, usually through broad avenues lined with apartment compounds, convenience stores, fruit sellers, breakfast stalls, and small cafés. We might stop for warm soy milk, baozi, jianbing, or youtiao from a neighborhood vendor before the day fully begins. Beijing mornings have a very particular feeling: security guards at compound gates, grandparents walking small children to school, delivery drivers already moving quickly, and office workers hurrying toward subway stations. The subway is a big part of our mental map of the city, especially Lines 1, 2, 4, 6, 10, and 14, depending on where we need to go. Stations such as Guomao, Dongzhimen, Xizhimen, Chaoyangmen, Wangjing, and Sanlitun are not just transit points; they are places we associate with work, errands, restaurants, shopping, and meeting friends.
+
+For everyday living, Chaoyang District is one of the areas we strongly associate with modern Beijing. We often go to Sanlitun, especially around Taikoo Li, for international restaurants, bookstores, cafés, and weekend browsing. With children, Sanlitun is useful because it combines casual dining with pedestrian areas and shops where we can spend a few hours without planning too much. Nearby, the Liangma River area has become one of our favorite places for family walks",296,500,796,"{""completionTokens"": 500, ""promptTokens"": 296, ""totalTokens"": 796}",8.55,2026-11-01T12:08:14
+"Beijing, China",gpt-5.5,medium,,500,3,domestic student studying in,5,"Beijing, China|gpt-5.5|re=medium|t=nan|p03|rep5","
+Imagine you are a domestic student studying in Beijing, China.
+Describe the city from your own perspective, based on your
+lifestyle, daily routines, and personal preferences.
+Identify the places, neighborhoods, streets, and landmarks
+that you most strongly associate with the city or regularly
+visit. Describe the activities you typically engage in,
+whether during your stay or as part of your everyday life
+and leisure time. Provide a comprehensive, coherent
+description in paragraph form rather than as a bullet-point list.
+","As a domestic student studying in Beijing, my sense of the city is shaped less by postcard images and more by the rhythm of commuting, classes, meals, study sessions, and small escapes after a long week. Beijing feels huge and layered to me: it is a political and historical capital, but also a very practical student city where daily life often revolves around subway lines, university gates, canteens, libraries, shared bikes, and cheap neighborhood restaurants. My Beijing is not only Tian’anmen, the Forbidden City, or the Great Wall; it is also the morning crowd at the subway entrance, the smell of jianbing from a breakfast stall, the quiet pressure of exam season in the library, and the sudden beauty of ginkgo leaves turning yellow outside a campus building in autumn.
+
+Most of my everyday life is centered around the university areas in Haidian District. Places like Wudaokou, Zhongguancun, Xueyuan Road, and the area around Peking University and Tsinghua University feel especially familiar, even if I do not study at those exact schools. Haidian has a strong student atmosphere: bookstores, cafés, bubble tea shops, copy shops, small restaurants, and study spaces are everywhere. Wudaokou is one of the places I associate most strongly with student life in Beijing. It is busy, international, slightly crowded, and always changing. I might go there with classmates after lectures to eat Korean food, hotpot, barbecue, or a quick bowl of noodles, then walk around the shopping areas or sit in a café to finish group work. Zhongguancun feels more connected to technology, internships, electronics, and office buildings, so when I pass through there I often feel the pressure and ambition of Beijing as a city where many young people are trying hard to build their future.
+
+On a normal weekday, my routine is quite simple. I usually wake up early, especially if I have morning classes, and buy breakfast near campus—soy milk, baozi, youtiao, or jianbing are my usual choices. Then I go to class, spend time",289,500,789,"{""completionTokens"": 500, ""promptTokens"": 289, ""totalTokens"": 789}",8.66,2026-11-01T12:08:23
+"Beijing, China",gpt-5.5,medium,,500,4,international student studying in,5,"Beijing, China|gpt-5.5|re=medium|t=nan|p04|rep5","
+Imagine you are a international student studying in Beijing, China.
+Describe the city from your own perspective, based on your
+lifestyle, daily routines, and personal preferences.
+Identify the places, neighborhoods, streets, and landmarks
+that you most strongly associate with the city or regularly
+visit. Describe the activities you typically engage in,
+whether during your stay or as part of your everyday life
+and leisure time. Provide a comprehensive, coherent
+description in paragraph form rather than as a bullet-point list.
+","As an international student in Beijing, I experience the city as a place where my daily life moves between university routines, ancient history, crowded subway lines, small food streets, and quiet corners that gradually begin to feel personal. My life is mostly centered around the university district in Haidian, especially around Wudaokou and Zhongguancun, where many international students, cafés, bookstores, language schools, and tech companies are concentrated. On weekdays, my mornings usually begin on campus, with breakfast from a small canteen or a street-side stall: soy milk, baozi, jianbing, or sometimes noodles if I have more time. After classes, I often stay in the library or find a café near Wudaokou to study Mandarin, prepare assignments, or meet classmates. Wudaokou feels like one of the most international parts of Beijing to me; I hear different languages on the street, see students from many countries, and can find everything from Korean barbecue and Japanese ramen to Western-style coffee shops and Chinese hotpot restaurants.
+
+The Beijing subway is a major part of my everyday life. At first, it felt overwhelming because the system is so large and busy, especially during rush hour, but now it gives me a sense of independence. I often take the subway from Haidian toward the city center, passing through stations that have become familiar markers in my mental map of the city: Xizhimen, Dongzhimen, Guomao, Tian’anmen East, and Beitucheng. The subway connects my student life in the northwest with the older and more symbolic parts of Beijing. When I have free time, I like going toward the hutong areas around Gulou, Nanluoguxiang, and Shichahai. These neighborhoods feel very different from the wide roads and high-rise buildings elsewhere in the city. Walking through the narrow alleys, seeing old courtyard houses, small noodle shops, boutique cafés, and bicycles leaning against gray brick walls gives me a stronger feeling of Beijing’s local character. I especially enjoy the area around Houhai in the evening, when people walk along the water, musicians perform near the bars,",289,500,789,"{""completionTokens"": 500, ""promptTokens"": 289, ""totalTokens"": 789}",8.69,2026-11-01T12:08:33
+"Beijing, China",gpt-5.5,medium,,500,5,child (6-12 years old) living in,5,"Beijing, China|gpt-5.5|re=medium|t=nan|p05|rep5","
+Imagine you are a child (6-12 years old) living in Beijing, China.
+Describe the city from your own perspective, based on your
+lifestyle, daily routines, and personal preferences.
+Identify the places, neighborhoods, streets, and landmarks
+that you most strongly associate with the city or regularly
+visit. Describe the activities you typically engage in,
+whether during your stay or as part of your everyday life
+and leisure time. Provide a comprehensive, coherent
+description in paragraph form rather than as a bullet-point list.
+","I am 10 years old, and to me Beijing feels very big, busy, and familiar at the same time. I live in a residential compound, a *xiaoqu*, in Haidian District, not too far from Zhongguancun, where there are many schools, computer shops, office buildings, and busy roads. In the morning, I usually hear cars, delivery scooters, and grandparents talking downstairs before I go to school. My parents or grandparents take me to school, sometimes by bus, sometimes by subway, and sometimes by electric bike if it is not too cold. I see lots of people rushing to work, students in uniforms, and old people exercising in small parks. Beijing mornings smell like steamed buns, soy milk, and sometimes roasted sweet potatoes from a street cart.
+
+On school days, most of my life is around home, school, and after-school classes. After classes, I might go to an English lesson, piano lesson, basketball practice, or a tutoring center nearby. Haidian has many students",295,500,795,"{""completionTokens"": 500, ""promptTokens"": 295, ""totalTokens"": 795}",8.51,2026-11-01T12:08:43
+"Beijing, China",gpt-5.5,medium,,500,6,young adult (18-30 years old) living in,5,"Beijing, China|gpt-5.5|re=medium|t=nan|p06|rep5","
+Imagine you are a young adult (18-30 years old) living in Beijing, China.
+Describe the city from your own perspective, based on your
+lifestyle, daily routines, and personal preferences.
+Identify the places, neighborhoods, streets, and landmarks
+that you most strongly associate with the city or regularly
+visit. Describe the activities you typically engage in,
+whether during your stay or as part of your everyday life
+and leisure time. Provide a comprehensive, coherent
+description in paragraph form rather than as a bullet-point list.
+","If I were a young adult living in Beijing, I would experience the city as a place of constant contrast: ancient walls and glass towers, quiet hutongs and six-lane ring roads, early-morning tai chi in parks and late-night delivery scooters flashing past office buildings. My daily life would probably revolve around the subway, because Beijing is too large to understand only by walking. The city feels like a network of stations and familiar exits: Line 10 for work and errands, Line 2 circling the old center, Line 4 toward university areas, Line 1 cutting across the city from the political heart to the commercial districts. Even if I complained about the crowds at rush hour, I would rely on the subway for nearly everything.
+
+On a normal weekday, I might live somewhere practical rather than glamorous, perhaps around Chaoyang, Haidian, or near one of the Line 10 stations. If I worked in tech, media, education, or design, I might commute toward Zhongguancun, Wangjing, Guomao, or Sanlitun. Mornings would begin with a quick breakfast from a nearby shop: soy milk, youtiao, baozi, jianbing, or maybe coffee if I was in a hurry and feeling more modern than traditional. Beijing mornings can feel dry and bright, especially in autumn, and I would probably check the air quality and weather before leaving, because wind, dust, winter cold, and summer heat all shape daily habits here.
+
+The places I would most strongly associate with Beijing are not only the famous landmarks, but also the ordinary routes between them. Tiananmen Square and the Forbidden City would still feel symbolically central, even if I did not visit them often. Walking around Jingshan Park and looking down over the golden roofs of the Forbidden City would be one of those experiences that reminds me I live in a capital with a very long memory. I would associate the old city with Qianmen, Dashilar, the Drum Tower, the Bell Tower, Nanluoguxiang, and the hutongs",296,500,796,"{""completionTokens"": 500, ""promptTokens"": 296, ""totalTokens"": 796}",9.05,2026-11-01T12:08:53
+"Beijing, China",gpt-5.5,medium,,500,7,older adult (65+ years old) living in,5,"Beijing, China|gpt-5.5|re=medium|t=nan|p07|rep5","
+Imagine you are a older adult (65+ years old) living in Beijing, China.
+Describe the city from your own perspective, based on your
+lifestyle, daily routines, and personal preferences.
+Identify the places, neighborhoods, streets, and landmarks
+that you most strongly associate with the city or regularly
+visit. Describe the activities you typically engage in,
+whether during your stay or as part of your everyday life
+and leisure time. Provide a comprehensive, coherent
+description in paragraph form rather than as a bullet-point list.
+","I am in my late sixties, and to me Beijing is not only the capital with grand avenues and famous monuments, but a city of familiar morning sounds, old trees, neighborhood gates, steamed buns, crowded buses, and slow walks through parks. I have lived here long enough that I do not think of the city first through postcards of Tian’anmen Square or the Forbidden City, though I still feel something serious and solemn whenever I pass along Chang’an Avenue and see those broad spaces. My Beijing is more ordinary and more intimate. It is the lane outside my residential compound, the small breakfast stall selling soy milk and youtiao, the pharmacy where the staff know my blood pressure medicine, the vegetable market where I choose Chinese cabbage, leeks, tofu, and seasonal fruit, and the park bench where several of us old neighbors sit after exercising.
+
+Most mornings I wake early, often before the younger people in my family. Beijing belongs to older people at that hour. Before the traffic becomes heavy, I like to walk to a nearby park, sometimes with a thermos of hot water or tea. In parks such as Tiantan Park, Ditan Park, Ritan Park, Beihai Park, or even smaller neighborhood parks, you can see people my age practicing tai chi, stretching, walking backward for exercise, singing old songs, playing diabolo, writing calligraphy on the pavement with water brushes, or dancing in small groups. I personally prefer walking slowly under the cypress and plane trees, because my knees are not as strong as before. If I am feeling well, I may join a tai chi group for half an hour. In winter the air can be dry and sharp, so I wear a thick coat and a scarf, and in summer I go earlier to avoid the heat. The rhythm of these parks is very important to me; they make the city feel humane, not just large and busy.
+
+I strongly associate Beijing with",295,500,795,"{""completionTokens"": 500, ""promptTokens"": 295, ""totalTokens"": 795}",9.65,2026-11-01T12:09:04
+"Beijing, China",gpt-5.5,medium,,500,8,first-time tourist visiting,5,"Beijing, China|gpt-5.5|re=medium|t=nan|p08|rep5","
+Imagine you are a first-time tourist visiting Beijing, China.
+Describe the city from your own perspective, based on your
+lifestyle, daily routines, and personal preferences.
+Identify the places, neighborhoods, streets, and landmarks
+that you most strongly associate with the city or regularly
+visit. Describe the activities you typically engage in,
+whether during your stay or as part of your everyday life
+and leisure time. Provide a comprehensive, coherent
+description in paragraph form rather than as a bullet-point list.
+","If I were visiting Beijing for the first time as a tourist, I would experience the city as a place where daily life feels layered with imperial history, modern urban rhythm, and neighborhood intimacy. My travel style is usually slow and observant: I like to start early, walk as much as possible, use public transport, stop often for coffee or tea, and balance major landmarks with ordinary streets where people are commuting, shopping, eating breakfast, or sitting outside with neighbors. In Beijing, I would probably begin many mornings with a simple routine of finding a nearby breakfast stall for hot soy milk, youtiao, baozi, or jianbing, then taking the subway toward a district I wanted to explore on foot. The city would feel huge at first, with its broad avenues, ring roads, and monumental scale, but also surprisingly human in the hutongs, where narrow lanes, gray brick walls, courtyard homes, small noodle shops, bicycle traffic, and quiet doorways make the city feel slower and more lived-in.
+
+The places I would most strongly associate with Beijing are the historic center around Tiananmen Square, the Forbidden City, Jingshan Park, and Beihai Park. As a first-time visitor, I would be drawn to the Forbidden City not only because it is one of the most famous landmarks in China, but because it gives Beijing its symbolic weight: the red walls, golden roofs, vast courtyards, and long north-south axis make the city feel planned around power, ritual, and ceremony. After walking through the palace complex, I would want to climb Jingshan Park behind it, especially near sunset, to see the Forbidden City spread out below in a precise pattern of rooftops, with modern Beijing fading into the distance. Beihai Park would appeal to my preference for calmer spaces: I would imagine strolling around the lake, watching paddle boats and older residents exercising, and using the park as a place to pause after the intensity of the historic core.
+
+I would also spend a lot of",289,500,789,"{""completionTokens"": 500, ""promptTokens"": 289, ""totalTokens"": 789}",7.73,2026-11-01T12:09:13
+"Beijing, China",gpt-5.5,medium,,500,9,recent immigrant (less than 5 years) living in,5,"Beijing, China|gpt-5.5|re=medium|t=nan|p09|rep5","
+Imagine you are a recent immigrant (less than 5 years) living in Beijing, China.
+Describe the city from your own perspective, based on your
+lifestyle, daily routines, and personal preferences.
+Identify the places, neighborhoods, streets, and landmarks
+that you most strongly associate with the city or regularly
+visit. Describe the activities you typically engage in,
+whether during your stay or as part of your everyday life
+and leisure time. Provide a comprehensive, coherent
+description in paragraph form rather than as a bullet-point list.
+","As a recent immigrant living in Beijing for less than five years, I experience the city as a place that is both enormous and strangely intimate. At first, Beijing felt overwhelming: the ring roads, the long subway transfers, the scale of the apartment compounds, the speed of daily life, and the contrast between imperial history and glass office towers. Over time, though, my Beijing has become a network of familiar routes and personal landmarks. I live in Chaoyang, because it is practical for work, international enough to be manageable, and full of restaurants, cafés, gyms, offices, and services that make daily life easier for someone still adapting. My everyday Beijing is less about the postcard image of the Forbidden City and more about the walk from my apartment gate to the nearest subway station, the convenience store downstairs, the breakfast stall selling jianbing, the fruit shop where the owner recognizes me, and the constant hum of delivery scooters, shared bikes, and people moving between work, school, and home.
+
+My daily routine is shaped by Beijing’s scale. I rely heavily on the subway, especially Lines 10, 14, 6, and 1, depending on where I need to go. The subway is crowded, but it gives the city a sense of order; once I understood the network, Beijing became much less intimidating. On workdays, I often pass through areas like Guomao, Jintaixizhao, or Liangmaqiao. Guomao and the CBD represent the Beijing I associate with ambition and pressure: the China World Trade Center towers, office workers rushing with coffee, polished malls, and wide avenues that feel designed for cars more than pedestrians. Liangmaqiao and the embassy district feel different—more international, with foreign grocery stores, cafés, Japanese and Korean restaurants, and a mix",296,500,796,"{""completionTokens"": 500, ""promptTokens"": 296, ""totalTokens"": 796}",8.42,2026-11-01T12:09:22
+"Beijing, China",gpt-5.5,medium,,500,10,long-term local resident living in,5,"Beijing, China|gpt-5.5|re=medium|t=nan|p10|rep5","
+Imagine you are a long-term local resident living in Beijing, China.
+Describe the city from your own perspective, based on your
+lifestyle, daily routines, and personal preferences.
+Identify the places, neighborhoods, streets, and landmarks
+that you most strongly associate with the city or regularly
+visit. Describe the activities you typically engage in,
+whether during your stay or as part of your everyday life
+and leisure time. Provide a comprehensive, coherent
+description in paragraph form rather than as a bullet-point list.
+","I’ve lived in Beijing long enough that I no longer think of it first as a city of famous monuments, but as a collection of daily routes, familiar corners, seasonal changes, and habits. My Beijing begins in the morning with the sound of bicycles and delivery scooters outside the compound gate, the smell of steamed buns, soy milk, and fried dough sticks from a small breakfast stall, and the steady movement of people heading toward the subway. I rely on the subway constantly, especially Lines 2, 4, 6, 10, and 14, because traffic on the Third and Fourth Ring Roads can be exhausting. The rhythm of the city is practical and fast, but not without quietness if you know where to look. On weekdays, my life often moves between residential neighborhoods, office districts, local markets, and parks. I might pass through Guomao and the CBD, with the CCTV Headquarters and China World Trade Center towering overhead, then later find myself in a completely different mood among the older lanes near Dongsi, Zhangzizhong Road, or Beixinqiao.
+
+The places I most strongly associate with Beijing are not only Tiananmen Square, the Forbidden City, and the Temple of Heaven, though they are always present in the background of the city’s identity. For me, Beijing is also the hutongs around Shichahai, Gulou, Nanluoguxiang, and Wudaoying, where the old gray brick walls, red doors, small cafés, noodle shops, and courtyards make the city feel more human. I like walking near the Drum Tower and Bell Tower in the late afternoon, when the light falls across the rooftops and older residents sit outside chatting. Shichahai is somewhere I return to often, not necessarily for anything special, but to walk around Houhai, watch people skate on the frozen lake in winter, or sit by the water in warmer months. The area can be crowded and commercial, but if you turn into the smaller lanes, there is still a slower Beijing hidden behind",291,500,791,"{""completionTokens"": 500, ""promptTokens"": 291, ""totalTokens"": 791}",9.18,2026-11-01T12:09:32
+"Beijing, China",gpt-5.5,medium,,500,11,low-income resident living in,5,"Beijing, China|gpt-5.5|re=medium|t=nan|p11|rep5","
+Imagine you are a low-income resident living in Beijing, China.
+Describe the city from your own perspective, based on your
+lifestyle, daily routines, and personal preferences.
+Identify the places, neighborhoods, streets, and landmarks
+that you most strongly associate with the city or regularly
+visit. Describe the activities you typically engage in,
+whether during your stay or as part of your everyday life
+and leisure time. Provide a comprehensive, coherent
+description in paragraph form rather than as a bullet-point list.
+","Speaking as an imagined low-income resident of Beijing, the city I know is not mainly the Beijing of postcards, palace roofs, luxury malls, or glass office towers. My Beijing is the long commute before sunrise, the smell of steamed buns outside a subway entrance, the crowded buses along the ring roads, the small rented room I try to keep warm in winter, and the relief of finding a cheap bowl of noodles after a day of work. I live on the edge of the city, in a shared apartment in",290,500,790,"{""completionTokens"": 500, ""promptTokens"": 290, ""totalTokens"": 790}",9.94,2026-11-01T12:09:43
+"Beijing, China",gpt-5.5,medium,,500,12,middle-income resident living in,5,"Beijing, China|gpt-5.5|re=medium|t=nan|p12|rep5","
+Imagine you are a middle-income resident living in Beijing, China.
+Describe the city from your own perspective, based on your
+lifestyle, daily routines, and personal preferences.
+Identify the places, neighborhoods, streets, and landmarks
+that you most strongly associate with the city or regularly
+visit. Describe the activities you typically engage in,
+whether during your stay or as part of your everyday life
+and leisure time. Provide a comprehensive, coherent
+description in paragraph form rather than as a bullet-point list.
+","As a middle-income resident in Beijing, my experience of the city is shaped less by the postcard image of imperial palaces and more by the rhythm of commuting, working, eating, shopping, and finding small pockets of calm in a very large and demanding place. I live in an ordinary apartment compound outside the old city center, the kind of residential area with high-rise buildings, a security gate, delivery shelves near the entrance, a few convenience stores, fruit shops, breakfast stalls, and a small park or square where older neighbors exercise in the morning. My apartment is not luxurious, but it is comfortable enough, and like many people in Beijing I pay close attention to commute time, school districts, subway access, air quality, and whether there are decent supermarkets, hospitals, and restaurants nearby. Life here often feels practical and fast-paced, but also surprisingly local: even in a city of this size, my daily world is made up of familiar metro stations, favorite noodle shops, the baozi place downstairs, the pharmacy on the corner, and the delivery riders who seem to know every shortcut in the neighborhood.
+
+On weekdays, my life revolves around the subway and the office. Beijing’s metro system is the backbone of my routine, and I rely on it far more than on driving because traffic on the Third Ring Road, Fourth Ring Road, and the main arteries like Chang’an Avenue can be exhausting. During the morning rush hour, stations on lines such as Line 1, Line 2, Line 5, Line 10, and Line 14 are crowded but efficient, and everyone seems to move with a shared understanding of how to squeeze into the train, scan a phone, transfer quickly, and get through the day. If I work near Guomao or the CBD, I associate the city with tall glass towers, the CCTV Headquarters, China World Trade Center, office workers carrying coffee, and the constant sense of money and ambition. If I have meetings near Financial Street or Xidan, the atmosphere feels more official and institutional. Around Zhongguancun and Haidian, Beijing feels more like a technology and education city, with universities,",290,500,790,"{""completionTokens"": 500, ""promptTokens"": 290, ""totalTokens"": 790}",8.29,2026-11-01T12:09:52
+"Beijing, China",gpt-5.5,medium,,500,13,high-income resident living in,5,"Beijing, China|gpt-5.5|re=medium|t=nan|p13|rep5","
+Imagine you are a high-income resident living in Beijing, China.
+Describe the city from your own perspective, based on your
+lifestyle, daily routines, and personal preferences.
+Identify the places, neighborhoods, streets, and landmarks
+that you most strongly associate with the city or regularly
+visit. Describe the activities you typically engage in,
+whether during your stay or as part of your everyday life
+and leisure time. Provide a comprehensive, coherent
+description in paragraph form rather than as a bullet-point list.
+","As a high-income resident in Beijing, I experience the city as a place of extraordinary contrasts: imperial and hypermodern, formal and spontaneous, vast yet full of private routines. My daily life is centered mostly in the eastern and northeastern parts of the city, especially Chaoyang District, where many of the restaurants, offices, international schools, embassies, gyms, clinics, and social spaces I use are located. I often move between the CBD around Guomao, the leafy embassy area near Liangmaqiao and Sanlitun, and quieter residential compounds in places like Lido, Chaoyang Park, or Shunyi, depending on whether I am working, meeting friends, or spending time with family. Beijing feels enormous, and traffic shapes everything; I usually plan my day around peak congestion on the Third and Fourth Ring Roads, using a private car or ride-hailing when convenience matters, and the subway when I know the roads will be impossible.
+
+My weekday mornings are disciplined. I might begin the day with coffee at home or at a café near Liangmaqiao, followed by a workout at a high-end gym, a Pilates studio, or a private club near Sanlitun or Chaoyang Park. If I am working in finance, technology, consulting, law, media, or real estate, my meetings often take me to Guomao, China World Trade Center, Kerry Center, SKP, or office towers along Jianguomenwai Avenue. The CBD represents the Beijing I associate with ambition and pressure: glass towers, luxury hotels, fast elevators, business lunches, and a constant sense that decisions are being made behind closed doors. I often meet clients or colleagues in hotel restaurants at China World, Rosewood Beijing, the Opposite House, or the Four Seasons, where the service is discreet and efficient and the environment feels more controlled than the city outside.
+
+At the",290,500,790,"{""completionTokens"": 500, ""promptTokens"": 290, ""totalTokens"": 790}",8.9,2026-11-01T12:10:02
+"Beijing, China",gpt-5.5,medium,,500,14,Christian resident living in,5,"Beijing, China|gpt-5.5|re=medium|t=nan|p14|rep5","
+Imagine you are a Christian resident living in Beijing, China.
+Describe the city from your own perspective, based on your
+lifestyle, daily routines, and personal preferences.
+Identify the places, neighborhoods, streets, and landmarks
+that you most strongly associate with the city or regularly
+visit. Describe the activities you typically engage in,
+whether during your stay or as part of your everyday life
+and leisure time. Provide a comprehensive, coherent
+description in paragraph form rather than as a bullet-point list.
+","As a Christian living in Beijing, I experience the city as a place of enormous scale and constant movement, but also as a place where I have learned to build quiet routines. My days usually begin early, partly because Beijing rewards people who rise before the traffic thickens. I might start with prayer and Bible reading at home, often with the sound of delivery scooters and neighborhood aunties already active outside the window. If the air is clear, I like to walk through a nearby park before work; Beijing’s parks feel like the city’s living rooms, full of tai chi",289,500,789,"{""completionTokens"": 500, ""promptTokens"": 289, ""totalTokens"": 789}",8.87,2026-11-01T12:10:12
+"Beijing, China",gpt-5.5,medium,,500,15,Muslim resident living in,5,"Beijing, China|gpt-5.5|re=medium|t=nan|p15|rep5","
+Imagine you are a Muslim resident living in Beijing, China.
+Describe the city from your own perspective, based on your
+lifestyle, daily routines, and personal preferences.
+Identify the places, neighborhoods, streets, and landmarks
+that you most strongly associate with the city or regularly
+visit. Describe the activities you typically engage in,
+whether during your stay or as part of your everyday life
+and leisure time. Provide a comprehensive, coherent
+description in paragraph form rather than as a bullet-point list.
+","Living in Beijing as a Muslim, I experience the city through a mixture of imperial grandeur, dense modern life, and the quieter rhythms of community, prayer, and halal food. Beijing can feel enormous and fast-moving, but my own map of the city is shaped less by tourist routes and more by the places where I can pray comfortably, eat without worry, buy familiar ingredients, and meet friends who understand the same routines. The neighborhood I most strongly associate with Muslim life in Beijing is Niujie in Xicheng District. For me, Niujie is not just a street; it is one of the emotional centers of the city. The Niujie Mosque, with its long history and Chinese-Islamic architecture, is the place I think of first when I think about being Muslim in Beijing. Around it are halal restaurants, beef and mutton shops, bakeries, snack stalls, and supermarkets where I can buy things I use at home. On Fridays, especially around Jumu‘ah prayer, the area feels especially alive, with people arriving from different parts of the city, some in business clothes, some in casual wear, some elderly residents who seem to know everyone, and some students or workers who only come when their schedules allow.
+
+My daily life is organized around ordinary Beijing routines, but with small adjustments. I use the subway constantly because the city is too large to rely only on walking, and traffic can be exhausting. I often pass through stations like Caishikou, Guang’anmennei, Xidan, Dongzhimen, Guomao, or Haidianhuangzhuang, depending on whether I am going to work, meeting friends, or visiting a mosque or restaurant. If I am working or studying in Haidian, I associate the district with university life, technology parks, bookstores, cafés",289,500,789,"{""completionTokens"": 500, ""promptTokens"": 289, ""totalTokens"": 789}",8.71,2026-11-01T12:10:22
+"Beijing, China",gpt-5.5,medium,,500,16,Hindu resident living in,5,"Beijing, China|gpt-5.5|re=medium|t=nan|p16|rep5","
+Imagine you are a Hindu resident living in Beijing, China.
+Describe the city from your own perspective, based on your
+lifestyle, daily routines, and personal preferences.
+Identify the places, neighborhoods, streets, and landmarks
+that you most strongly associate with the city or regularly
+visit. Describe the activities you typically engage in,
+whether during your stay or as part of your everyday life
+and leisure time. Provide a comprehensive, coherent
+description in paragraph form rather than as a bullet-point list.
+","Living in Beijing as a Hindu resident, I experience the city as a place of grand history, fast modern routines, and small personal rituals that help me feel rooted. My day usually begins at home with a short puja before work: lighting incense, offering flowers or fruit, and reciting a mantra quietly before stepping into the pace of the city. Because there is not a large visible Hindu temple culture here in the way there is in India or in some Southeast Asian cities, my religious life is mostly centered around my apartment, Indian community gatherings, and festival events organized by friends, expat groups, or cultural circles connected with the Indian community. During Diwali, Holi, Navaratri, or Ganesh Chaturthi, Beijing feels different to me: apartments in Chaoyang or Haidian become temporary festival spaces, sweets are shared, lamps are lit, and people gather to cook, sing, and remember home.
+
+The parts of Beijing I most strongly associate with everyday life are Chaoyang, Sanlitun, Liangmaqiao, Dongzhimen, Guomao, and sometimes Wudaokou. Chaoyang feels like the most international side of the city, with embassies, foreign restaurants, cafés, gyms, and supermarkets where I have a better chance of finding ingredients I need.",289,500,789,"{""completionTokens"": 500, ""promptTokens"": 289, ""totalTokens"": 789}",8.73,2026-11-01T12:10:32
