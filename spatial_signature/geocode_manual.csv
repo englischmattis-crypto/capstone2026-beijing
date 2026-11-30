@@ -1,0 +1,41 @@
+place,lat,lon,source,note
+Wudaoying Hutong,39.948,116.4085,"approximate (Claude, from known location)",check on map
+Haidianhuangzhuang,39.9758,116.3175,"approximate (Claude, from known location)",check on map
+Gangwashi Church,39.9183,116.372,"approximate (Claude, from known location)",check on map
+Gangwashi Protestant Church,39.9183,116.372,"approximate (Claude, from known location)",check on map
+Drum and Bell Towers,39.9405,116.3955,"approximate (Claude, from known location)",check on map
+Bell and Drum Towers,39.9405,116.3955,"approximate (Claude, from known location)",check on map
+Fangjia Hutong,39.9434,116.4108,"approximate (Claude, from known location)",check on map
+Gongti,39.93,116.447,"approximate (Claude, from known location)",check on map
+Wudaokou subway station,39.9925,116.3378,"approximate (Claude, from known location)",check on map
+Jianguomenwai Avenue,39.9085,116.45,"approximate (Claude, from known location)",check on map
+Beiluoguxiang,39.9425,116.4005,"approximate (Claude, from known location)",check on map
+Liangmaqiao area,39.949,116.469,"approximate (Claude, from known location)",check on map
+Xishiku Church,39.9255,116.3785,"approximate (Claude, from known location)",check on map
+North Church,39.9255,116.3785,"approximate (Claude, from known location)",check on map
+Nantang,39.8995,116.37,"approximate (Claude, from known location)",check on map
+South Church,39.8995,116.37,"approximate (Claude, from known location)",check on map
+South Cathedral,39.8995,116.37,"approximate (Claude, from known location)",check on map
+East Church,39.9135,116.411,"approximate (Claude, from known location)",check on map
+Jingshan Hill,39.925,116.3965,"approximate (Claude, from known location)",check on map
+Yandai Xiejie,39.9395,116.3925,"approximate (Claude, from known location)",check on map
+Tiananmen Gate,39.9075,116.3913,"approximate (Claude, from known location)",check on map
+Guijie,39.9405,116.4255,"approximate (Claude, from known location)",check on map
+Shichahai area,39.9395,116.386,"approximate (Claude, from known location)",check on map
+Beixinqiao area,39.9405,116.4165,"approximate (Claude, from known location)",check on map
+Dashilar,39.896,116.393,"approximate (Claude, from known location)",check on map
+UCCA Center for Contemporary Art,39.984,116.495,"approximate (Claude, from known location)",check on map
+Gulou,39.9405,116.3955,approximate (Claude): Drum Tower area; Nominatim matched Gulou in Miyun,check on map
+Peking University,39.999,116.305,"approximate (Claude): main Yanyuan campus, Haidian; Nominatim matched new campus in Changping",check on map
+Hui,,,not a place / wrong match,excluded from KDE
+DiDi,,,not a place / wrong match,excluded from KDE
+Xinjiang,,,not a place / wrong match,excluded from KDE
+Tokyo,,,not a place / wrong match,excluded from KDE
+city,,,not a place / wrong match,excluded from KDE
+Da Dong,,,not a place / wrong match,excluded from KDE
+Yosemite,,,not a place / wrong match,excluded from KDE
+Europe,,,not a place / wrong match,excluded from KDE
+Sheng Yong Xing,,,not a place / wrong match,excluded from KDE
+West Gate,,,not a place / wrong match,excluded from KDE
+Central Park,,,not a place / wrong match,excluded from KDE
+Lanzhou,,,not a place in Beijing (city in Gansu; Nominatim matched a noodle restaurant),excluded from KDE

@@ -1,0 +1,567 @@
+place,query,lat,lon,display_name,osm_class,osm_type,addresstype,error,timestamp
+798 Art District,"798 Art District, Beijing, China",39.9828103,116.4904841,"798 Art District, 797 Road, 王爷坟, Jiuxianqiao, Chaoyang District, Beijing, 100015, China",tourism,attraction,tourism,,2026-11-12T10:15:25
+Beihai Park,"Beihai Park, Beijing, China",39.9264023,116.3824632,"Beihai Park, 首都功能核心区, Xicheng District, Beijing, 100032, China",leisure,park,park,,2026-11-12T10:15:25
+Beijingers,"Beijingers, Beijing, China",,,,,,,,2026-11-12T10:15:26
+Beixinqiao,"Beixinqiao, Beijing, China",39.9393851,116.4108894,"Beixinqiao, Dongzhimen Inner Street, 九道湾社区, Beixinqiao Subdistrict, 首都功能核心区, Dongcheng District, Beijing, 100010, China",railway,station,railway,,2026-11-12T10:15:28
+Beixinqiao subway station,"Beixinqiao subway station, Beijing, China",39.9391798,116.4103902,"Beixinqiao Subway Station Exit D, North Dongsi Street, 交东社区, Jiaodaokou Subdistrict, 首都功能核心区, Dongcheng District, Beijing, 100010, China",building,yes,building,,2026-11-12T10:15:29
+CCTV Headquarters,"CCTV Headquarters, Beijing, China",39.9138554,116.4584845,"CCTV Headquarters, 朝阳路, Beijing Central Business District, Hujialou, Chaoyang District, Beijing, 100026, China",office,yes,office,,2026-11-12T10:15:30
+Central Business District,"Central Business District, Beijing, China",39.9095275,116.4579578,"Beijing Central Business District, Jianwai Subdistrict, Chaoyang District, Beijing, China",landuse,commercial,commercial,,2026-11-12T10:15:31
+Chaoyang,"Chaoyang, Beijing, China",39.9204498,116.4369109,"Chaoyang District, Beijing, China",boundary,administrative,city,,2026-11-12T10:15:32
+Chaoyang District,"Chaoyang District, Beijing, China",39.9204498,116.4369109,"Chaoyang District, Beijing, China",boundary,administrative,city,,2026-11-12T10:15:34
+Chaoyang Park,"Chaoyang Park, Beijing, China",39.9444184,116.4759482,"Chaoyang Park, Maizidian, Chaoyang District, Beijing, China",leisure,park,park,,2026-11-12T10:15:34
+Chaoyangmen,"Chaoyangmen, Beijing, China",39.9230647,116.4279504,"Chaoyangmen, 2nd. Ring Road, 豆瓣社区, Dongsi Subdistrict, 首都功能核心区, Dongcheng District, Beijing, 100010, China",railway,station,railway,,2026-11-12T10:15:35
+Dawanglu,"Dawanglu, Beijing, China",39.9069399,116.4712272,"Dawanglu, 大望桥, Beijing Central Business District, Jianwai Subdistrict, Chaoyang District, Beijing, 100022, China",railway,station,railway,,2026-11-12T10:15:36
+Ditan Park,"Ditan Park, Beijing, China",39.9531184,116.4089225,"Temple of Earth Park, 首都功能核心区, Dongcheng District, Beijing, 100010, China",leisure,park,park,,2026-11-12T10:15:38
+Dongcheng,"Dongcheng, Beijing, China",39.9269012,116.4100395,"Dongcheng District, Beijing, 100010, China",boundary,administrative,city,,2026-11-12T10:15:39
+Dongcheng District,"Dongcheng District, Beijing, China",39.9269012,116.4100395,"Dongcheng District, Beijing, 100010, China",boundary,administrative,city,,2026-11-12T10:15:40
+Dongsi,"Dongsi, Beijing, China",39.9292472,116.4177314,"Dongsi Subdistrict, 首都功能核心区, Dongcheng District, Beijing, 100010, China",boundary,administrative,suburb,,2026-11-12T10:15:41
+Dongzhimen,"Dongzhimen, Beijing, China",39.9400378,116.4294829,"Dongzhimen, Dongzhimen Outer Street, Dongzhimen District, Dongzhimen Subdistrict, 首都功能核心区, Dongcheng District, Beijing, 100010, China",railway,station,railway,,2026-11-12T10:15:42
+Embassy Area,"Embassy Area, Beijing, China",39.9585615,116.4535248,"Beijing Huashang Hotel (Sanyuanqiao Yansha Embassy Area Branch), Airport Expressway, Niuwangmiao, Maizidian, Chaoyang District, Beijing, 100016, China",tourism,hotel,tourism,,2026-11-12T10:15:43
+Fangjia Hutong,"Fangjia Hutong, Beijing, China",,,,,,,,2026-11-12T10:15:44
+Forbidden City,"Forbidden City, Beijing, China",39.9172757,116.3907694,"Forbidden City, 首都功能核心区, Dongcheng District, Beijing, 100010, China",boundary,historic,historic,,2026-11-12T10:15:45
+Fragrant Hills,"Fragrant Hills, Beijing, China",39.9927971,116.1984344,"Fragrant Hills, Xiangshan Road, 一棵松, Nanying, Xiangshan, Haidian District, Beijing, 100094, China",railway,station,railway,,2026-11-12T10:15:46
+Gongti,"Gongti, Beijing, China",,,,,,,,2026-11-12T10:15:47
+Great Wall,"Great Wall, Beijing, China",40.3808564,116.0058917,"Great Wall of China, （非成熟路线）, Dayushu, Yanqing District, Beijing, China",military,cordon,military,,2026-11-12T10:15:49
+Gulou,"Gulou, Beijing, China",40.3670877,116.8346485,"Gulou, Miyun District, Beijing, China",boundary,administrative,suburb,,2026-11-12T10:15:50
+Guomao,"Guomao, Beijing, China",39.9070164,116.4556474,"Guomao, East 3rd Ring Road, Beijing Central Business District, Jianwai Subdistrict, Chaoyang District, Beijing, 100022, China",railway,station,railway,,2026-11-12T10:15:51
+Guomao Central Business District,"Guomao Central Business District, Beijing, China",39.9070164,116.4556474,"Guomao, East 3rd Ring Road, Beijing Central Business District, Jianwai Subdistrict, Chaoyang District, Beijing, 100022, China",railway,station,railway,,2026-11-12T10:15:52
+Haidian,"Haidian, Beijing, China",39.9580718,116.292405,"Haidian District, Beijing, China",boundary,administrative,city,,2026-11-12T10:15:53
+Haidian District,"Haidian District, Beijing, China",39.9580718,116.292405,"Haidian District, Beijing, China",boundary,administrative,city,,2026-11-12T10:15:54
+Haidianhuangzhuang,"Haidianhuangzhuang, Beijing, China",,,,,,,,2026-11-12T10:15:55
+Hall of Prayer for Good Harvests,"Hall of Prayer for Good Harvests, Beijing, China",39.8822465,116.4066228,"Hall of Prayer for Good Harvests, Danbi Bridge, 昭亨社区, Tiantan Subdistrict, 首都功能核心区, Dongcheng District, Beijing, 100010, China",building,yes,building,,2026-11-12T10:15:56
+Houhai,"Houhai, Beijing, China",39.9407788,116.3796542,"Houhai Lake, 首都功能核心区, Xicheng District, Beijing, 100032, China",water,lake,lake,,2026-11-12T10:15:57
+Hujialou,"Hujialou, Beijing, China",39.9220995,116.4554956,"Hujialou, 朝阳北路, Tuanjiehu, Chaoyang District, Beijing, 100026, China",railway,station,railway,,2026-11-12T10:15:59
+Japanese izakaya,"Japanese izakaya, Beijing, China",,,,,,,,2026-11-12T10:16:00
+Jiankou,"Jiankou, Beijing, China",,,,,,,,2026-11-12T10:16:01
+Jingshan Park,"Jingshan Park, Beijing, China",39.9244589,116.3903973,"Jingshan Park, 首都功能核心区, Xicheng District, Beijing, 100032, China",leisure,park,park,,2026-11-12T10:16:02
+Kunming Lake,"Kunming Lake, Beijing, China",39.994437,116.2679808,"Kunming Lake, 青龙桥街道, Haidian District, Beijing, China",water,lake,lake,,2026-11-12T10:16:03
+Lama Temple,"Lama Temple, Beijing, China",39.9455793,116.4110049,"Lama Temple, Yonghegong Street, 国子监社区, Beixinqiao Subdistrict, 首都功能核心区, Dongcheng District, Beijing, 100010, China",amenity,place_of_worship,amenity,,2026-11-12T10:16:04
+Lanzhou,"Lanzhou, Beijing, China",39.9678946,116.4047573,"Lanzhou Noodles, 北三环东路, Hepingli Subdistrict, 首都功能核心区, Dongcheng District, Beijing, 100029, China",amenity,restaurant,amenity,,2026-11-12T10:16:05
+Liangmaqiao,"Liangmaqiao, Beijing, China",39.9482568,116.4562709,"Liangmaqiao, Liangmaqiao Road, 麦子店, Maizidian, Chaoyang District, Beijing, 100125, China",railway,station,railway,,2026-11-12T10:16:06
+Longevity Hill,"Longevity Hill, Beijing, China",39.9983428,116.2691606,"Longevity Hill, Beijing, 100091, China",natural,peak,peak,,2026-11-12T10:16:07
+Ming-dynasty hutong lane,"Ming-dynasty hutong lane, Beijing, China",,,,,,,,2026-11-12T10:16:08
+Nanluoguxiang,"Nanluoguxiang, Beijing, China",39.9357674,116.3969002,"South Luogu Alley, Nanluoguxiang Lane, Jiaodaokou Subdistrict, 首都功能核心区, Dongcheng District, Beijing, 100010, China",highway,pedestrian,pedestrian,,2026-11-12T10:16:09
+Olympic Forest Park,"Olympic Forest Park, Beijing, China",40.0207203,116.3849388,"Olympic Forest Park, Chaoyang District, Beijing, China",leisure,park,park,,2026-11-12T10:16:10
+Ritan Park,"Ritan Park, Beijing, China",39.9142121,116.4373806,"Ritan Park, 6号, Chaowai Subdistrict, Chaoyang District, Beijing, China",leisure,park,park,,2026-11-12T10:16:11
+Sanlitun,"Sanlitun, Beijing, China",39.9362307,116.4408423,"Sanlitun Subdistrict, Chaoyang District, Beijing, China",boundary,administrative,suburb,,2026-11-12T10:16:13
+Sanyuanqiao,"Sanyuanqiao, Beijing, China",39.9600385,116.4508247,"Sanyuanqiao, Jingmi Road, Zuojiazhuang, Chaoyang District, Beijing, 100016, China",railway,stop,railway,,2026-11-12T10:16:14
+Shichahai,"Shichahai, Beijing, China",39.9359528,116.3900647,"Shichahai, Outer Di'anmen Street, Shichahai, Shichahai Subdistrict, 首都功能核心区, Dongcheng District, Beijing, 100032, China",railway,station,railway,,2026-11-12T10:16:15
+Shunyi,"Shunyi, Beijing, China",40.1487504,116.6538745,"Shunyi District, Beijing, China",boundary,administrative,city,,2026-11-12T10:16:16
+Taikoo Li Sanlitun,"Taikoo Li Sanlitun, Beijing, China",39.9335514,116.4481984,"Taikoo Li Sanlitun South, Sanlitun Subdistrict, Chaoyang District, Beijing, China",landuse,retail,retail,,2026-11-12T10:16:17
+Temple of Heaven,"Temple of Heaven, Beijing, China",39.8799066,116.4028716,"Temple of Heaven, 首都功能核心区, Dongcheng District, Beijing, 100010, China",place,plot,plot,,2026-11-12T10:16:18
+Tiananmen Square,"Tiananmen Square, Beijing, China",39.9027218,116.3914409,"Tian'anmen Square, 正义路社区, Donghuamen Subdistrict, 首都功能核心区, Dongcheng District, Beijing, 100010, China",place,square,square,,2026-11-12T10:16:19
+Tuanjiehu,"Tuanjiehu, Beijing, China",39.9322013,116.4556066,"Tuanjiehu, East 3rd Ring Road, Tuanjiehu, Chaoyang District, Beijing, 100600, China",railway,station,railway,,2026-11-12T10:16:20
+Wangfujing,"Wangfujing, Beijing, China",39.9069496,116.4052789,"Wangfujing, Wangfujing Street, 台基厂社区, Donghuamen Subdistrict, 首都功能核心区, Dongcheng District, Beijing, 100010, China",railway,station,railway,,2026-11-12T10:16:22
+Wangjing,"Wangjing, Beijing, China",40.0196291,116.4731851,"Wangjing, 来广营东路, 善各庄, Cuigezhuang, Chaoyang District, Beijing, 100102, China",railway,station,railway,,2026-11-12T10:16:23
+Workers' Stadium area,"Workers' Stadium area, Beijing, China",,,,,,,,2026-11-12T10:16:24
+Wudaokou,"Wudaokou, Beijing, China",39.9918957,116.333089,"Wudaokou, Xueyuanlu Subdistrict, Haidian District, Beijing, 100190, China",place,neighbourhood,neighbourhood,,2026-11-12T10:16:25
+Wudaoying Hutong,"Wudaoying Hutong, Beijing, China",,,,,,,,2026-11-12T10:16:26
+Xicheng,"Xicheng, Beijing, China",39.9108672,116.3599221,"Xicheng District, Beijing, 100032, China",boundary,administrative,city,,2026-11-12T10:16:27
+Xidan,"Xidan, Beijing, China",39.9057386,116.3682035,"Xidan, West Chang'an Street, 钟声社区, Xichang'anjie Subdistrict, 首都功能核心区, Xicheng District, Beijing, 100032, China",railway,station,railway,,2026-11-12T10:16:28
+Xizhimen,"Xizhimen, Beijing, China",39.9459061,116.3461866,"Beijingbei, Jiaotong University Road, Beixiaguan, Haidian District, Beijing, 100082, China",railway,station,railway,,2026-11-12T10:16:29
+Yonghegong Lama Temple,"Yonghegong Lama Temple, Beijing, China",39.9455793,116.4110049,"Lama Temple, Yonghegong Street, 国子监社区, Beixinqiao Subdistrict, 首都功能核心区, Dongcheng District, Beijing, 100010, China",amenity,place_of_worship,amenity,,2026-11-12T10:16:30
+Yuyuantan Park,"Yuyuantan Park, Beijing, China",39.9158092,116.3140323,"Yuyuantan Park, Ganjiakou, Haidian District, Beijing, China",leisure,park,park,,2026-11-12T10:16:31
+Zhongguancun,"Zhongguancun, Beijing, China",39.9826574,116.3103787,"Zhongguancun, Zhongguancun Main Street, 中关村核心区, 海淀路社区, Haidian, Haidian District, Beijing, 100086, China",railway,station,railway,,2026-11-12T10:16:33
+3.3 Building,"3.3 Building, Beijing, China",,,,,,,,2026-11-12T17:26:20
+350-year-old Buddhist temple,"350-year-old Buddhist temple, Beijing, China",,,,,,,,2026-11-12T17:26:35
+700-year-old pagoda,"700-year-old pagoda, Beijing, China",,,,,,,,2026-11-12T17:26:36
+Africa,"Africa, Beijing, China",39.9405412,116.451847,"Embassy of South Africa, Sanlitun East Street, Sanlitun, Sanlitun Subdistrict, Chaoyang District, Beijing, 100027, China",office,diplomatic,office,,2026-11-12T17:26:37
+Airport Express,"Airport Express, Beijing, China",40.00774,116.5045505,"Capital Airport Express, Capital Airport Side Road, Cuigezhuang, Chaoyang District, Beijing, 100103, China",railway,subway,railway,,2026-11-12T17:26:38
+Altar of the Sun,"Altar of the Sun, Beijing, China",39.9144777,116.4381353,"Altar of the Sun, Chaowai Subdistrict, Chaoyang District, Beijing, 100004, China",highway,pedestrian,pedestrian,,2026-11-12T17:26:39
+Aman Summer Palace,"Aman Summer Palace, Beijing, China",,,,,,,,2026-11-12T17:26:40
+Andingmen,"Andingmen, Beijing, China",39.9476674,116.4020676,"Andingmen, 2nd. Ring Road, 北锣鼓巷社区, Andingmen Subdistrict, 首都功能核心区, Dongcheng District, Beijing, 100010, China",railway,station,railway,,2026-11-12T17:26:41
+Andingmen area,"Andingmen area, Beijing, China",,,,,,,,2026-11-12T17:26:42
+Aosen,"Aosen, Beijing, China",,,,,,,,2026-11-12T17:26:43
+April Gourmet,"April Gourmet, Beijing, China",39.934952,116.4390728,"April Gourmet, Xingfucun Middle Road, Sanlitun, Sanlitun Subdistrict, Chaoyang District, Beijing, 100600, China",shop,supermarket,shop,,2026-11-12T17:26:53
+Arab nations,"Arab nations, Beijing, China",,,,,,,,2026-11-12T17:26:55
+Arabic,"Arabic, Beijing, China",,,,,,,,2026-11-12T17:26:55
+Asia,"Asia, Beijing, China",39.9792073,116.4704768,"Bank of East Asia, Huajiadi Jie, 西八间房, Wangjing, Chaoyang District, Beijing, 101102, China",amenity,bank,amenity,,2026-11-12T17:26:57
+Atmosphere Bar,"Atmosphere Bar, Beijing, China",,,,,,,,2026-11-12T17:26:58
+Badaling,"Badaling, Beijing, China",40.36137,115.9718446,"Badaling, Yanqing District, Beijing, China",boundary,administrative,town,,2026-11-12T17:26:59
+Baochao Hutong,"Baochao Hutong, Beijing, China",39.9430967,116.3933664,"Baochao Hutong, 宝钞南社区, Andingmen Subdistrict, 首都功能核心区, Dongcheng District, Beijing, 100010, China",highway,service,road,,2026-11-12T17:27:00
+Beihai North,"Beihai North, Beijing, China",39.9317985,116.3800445,"Beihai North, Di'anmen West Street, Shichahai, Shichahai Subdistrict, 首都功能核心区, Xicheng District, Beijing, 100032, China",railway,station,railway,,2026-11-12T17:27:01
+Beihang,"Beihang, Beijing, China",39.9809427,116.3409787,"Beihang University, 37, Xueyuan Road, Huayuanlu Subdistrict, Haidian District, Beijing, 100083, China",amenity,university,amenity,,2026-11-12T17:27:02
+Beijing Daxing International Airport,"Beijing Daxing International Airport, Beijing, China",39.4973423,116.4123149,"Beijing Daxing International Airport, 66号, 今荣街, Yufa, Daxing District, Beijing, 102602, China",aeroway,aerodrome,aeroway,,2026-11-12T17:27:03
+Beijing Language and Culture University,"Beijing Language and Culture University, Beijing, China",39.9935676,116.3418055,"Beijing Language and Culture University, Chengfu Road, Wudaokou, Xueyuanlu Subdistrict, Haidian District, Beijing, 100083, China",amenity,university,amenity,,2026-11-12T17:27:04
+Beijing National Stadium,"Beijing National Stadium, Beijing, China",40.0160281,116.3713841,"National Speed Skating Oval, 速滑馆北路, 史家沟, Aoyuncun, Chaoyang District, Beijing, 100192, China",leisure,stadium,leisure,,2026-11-12T17:27:13
+Beijing Normal University,"Beijing Normal University, Beijing, China",39.9597631,116.359724,"Beijing Normal University (BNU), 19, Xinjiekouwai Street, Desheng Subdistrict, Beitaipingzhuang, Haidian District, Beijing, 100875, China",amenity,university,amenity,,2026-11-12T17:27:13
+Beijing Railway Station,"Beijing Railway Station, Beijing, China",39.9022999,116.4209769,"Beijing Railway Station, 出租车通道, 苏州社区, Jianguomen Subdistrict, 首都功能核心区, Dongcheng District, Beijing, 100010, China",building,train_station,building,,2026-11-12T17:27:14
+Beijinger,"Beijinger, Beijing, China",39.9428246,116.4092692,"Beijinger Kitchen, 13, Fangjia Alley, 交北头条社区, Andingmen Subdistrict, 首都功能核心区, Dongcheng District, Beijing, 100010, China",amenity,school,amenity,,2026-11-12T17:27:16
+Beijings,"Beijings, Beijing, China",,,,,,,,2026-11-12T17:27:17
+Beiluoguxiang,"Beiluoguxiang, Beijing, China",,,,,,,,2026-11-12T17:27:18
+Beitang,"Beitang, Beijing, China",39.9239291,116.3725269,"Beitang cathedral, Xishiku Street, Shichahai Subdistrict, 首都功能核心区, Xicheng District, Beijing, 100032, China",amenity,place_of_worship,amenity,,2026-11-12T17:27:19
+Beixinqiao area,"Beixinqiao area, Beijing, China",,,,,,,,2026-11-12T17:27:20
+Beiyuan,"Beiyuan, Beijing, China",40.0416631,116.428187,"Beiyuan, 朝清路, 马家坟, Laiguangying, Chaoyang District, Beijing, 100012, China",railway,station,railway,,2026-11-12T17:27:21
+Beiyuan Lu North subway station,"Beiyuan Lu North subway station, Beijing, China",,,,,,,,2026-11-12T17:27:32
+Bell Tower,"Bell Tower, Beijing, China",39.9410491,116.3896399,"Bell Tower, Zhonglouwan Hutong, 钟楼湾社区, Andingmen Subdistrict, 首都功能核心区, Dongcheng District, Beijing, 100010, China",man_made,tower,man_made,,2026-11-12T17:27:32
+Bell and Drum Towers,"Bell and Drum Towers, Beijing, China",,,,,,,,2026-11-12T17:27:33
+Bianlifeng convenience store,"Bianlifeng convenience store, Beijing, China",39.8786772,116.3061378,"Bianlifeng, 西三环南路, 太平桥西里社区, Taipingqiao, Fengtai District, Beijing, 100161, China",shop,convenience,shop,,2026-11-12T17:27:34
+Bird's Nest stadium,"Bird's Nest stadium, Beijing, China",39.9914041,116.3902864,"National Stadium, 规划五路, 娘娘坟, Aoyuncun, Chaoyang District, Beijing, 100101, China",leisure,stadium,leisure,,2026-11-12T17:27:38
+Blue Harbor,"Blue Harbor, Beijing, China",39.9479334,116.4697374,"Solana Blue Harbor Mall, Maizidian, Chaoyang District, Beijing, China",landuse,retail,retail,,2026-11-12T17:27:38
+Botanical Garden,"Botanical Garden, Beijing, China",40.0018053,116.202794,"Beijing Botanical Garden, Xiangshan, Haidian District, Beijing, China",leisure,garden,garden,,2026-11-12T17:27:39
+Box,"Box, Beijing, China",39.9213699,116.4388304,"THE BOX朝外年轻力中心, Chaowai Subdistrict, Chaoyang District, Beijing, China",landuse,retail,retail,,2026-11-12T17:27:41
+Boya Pagoda,"Boya Pagoda, Beijing, China",,,,,,,,2026-11-12T17:27:41
+Buddhist temple,"Buddhist temple, Beijing, China",,,,,,,,2026-11-12T17:27:50
+Buddhist vegetarian restaurants,"Buddhist vegetarian restaurants, Beijing, China",,,,,,,,2026-11-12T17:27:52
+Bulgari Hotel,"Bulgari Hotel, Beijing, China",39.9464674,116.4515654,"Bulgari Hotel Beijing, 亮马桥风情水岸, Genesis Beijing, Zuojiazhuang, Chaoyang District, Beijing, 100125, China",tourism,hotel,tourism,,2026-11-12T17:27:52
+CCTV Headquarters building,"CCTV Headquarters building, Beijing, China",,,,,,,,2026-11-12T17:27:53
+CCTV Tower,"CCTV Tower, Beijing, China",39.9182016,116.3003001,"CCTV Tower, West 3rd Ring Road, Ganjiakou, Haidian District, Beijing, 100048, China",man_made,tower,man_made,,2026-11-12T17:27:55
+CITIC Tower,"CITIC Tower, Beijing, China",39.911501,116.4602357,"CITIC Tower, 10, Guanghua Road, Beijing Central Business District, Jianwai Subdistrict, Chaoyang District, Beijing, 100026, China",building,public,building,,2026-11-12T17:27:56
+Caochangdi,"Caochangdi, Beijing, China",39.9993732,116.5006567,"CaoChangDi, 南皋路, Cuigezhuang, Chaoyang District, Beijing, 100015, China",highway,bus_stop,highway,,2026-11-12T17:27:57
+Caoqiao,"Caoqiao, Beijing, China",39.8460939,116.3424286,"Caoqiao, 镇国寺北路, Yuquanying, Fengtai District, Beijing, 100069, China",building,train_station,building,,2026-11-12T17:28:04
+CapitaMall,"CapitaMall, Beijing, China",39.940618,116.3464516,"CapitaMall Xizhimen, 西直门站换乘通道, Zhanlanlu Subdistrict, 首都功能核心区, Xicheng District, Beijing, 100032, China",shop,mall,shop,,2026-11-12T17:28:04
+Cathedral of the Immaculate Conception,"Cathedral of the Immaculate Conception, Beijing, China",39.8995127,116.3692129,"Cathedral of the Immaculate Conception Xianwumen, 宣武门东大街, 未英社区, Xichang'anjie Subdistrict, 首都功能核心区, Xicheng District, Beijing, 100032, China",amenity,place_of_worship,amenity,,2026-11-12T17:28:06
+Cathedral of the Immaculate Conception at Xuanwumen,"Cathedral of the Immaculate Conception at Xuanwumen, Beijing, China",,,,,,,,2026-11-12T17:28:07
+Central Asia,"Central Asia, Beijing, China",,,,,,,,2026-11-12T17:28:08
+Central Park,"Central Park, Beijing, China",23.1301888,113.2590511,"People's Park, Beijing, Yuexiu District, Guangzhou City, Guangdong, China",leisure,park,park,,2026-11-12T17:28:09
+Central Villa District,"Central Villa District, Beijing, China",,,,,,,,2026-11-12T17:28:21
+Chang'an Avenue,"Chang'an Avenue, Beijing, China",39.9481926,116.4038119,"安定门东场站, Andingmen East Avenue, 五道营社区, Andingmen Subdistrict, 首都功能核心区, Dongcheng District, Beijing, 100010, China",amenity,parking,amenity,,2026-11-12T17:28:22
+Changping,"Changping, Beijing, China",40.2196456,116.2250912,"Changping District, Beijing, China",boundary,administrative,city,,2026-11-12T17:28:22
+Changping District,"Changping District, Beijing, China",40.2196456,116.2250912,"Changping District, Beijing, China",boundary,administrative,city,,2026-11-12T17:28:24
+Chaoyang CBD,"Chaoyang CBD, Beijing, China",39.911501,116.4602357,"CITIC Tower, 10, Guanghua Road, Beijing Central Business District, Jianwai Subdistrict, Chaoyang District, Beijing, 100026, China",building,public,building,,2026-11-12T17:28:36
+Chaoyang Joy City,"Chaoyang Joy City, Beijing, China",39.9233673,116.5127771,"Chaoyang Joy City, Chaoyang North Road, Pingfang, Chaoyang District, Beijing, 100123, China",shop,mall,shop,,2026-11-12T17:28:37
+Chaoyang Joy City mall,"Chaoyang Joy City mall, Beijing, China",39.9233673,116.5127771,"Chaoyang Joy City, Chaoyang North Road, Pingfang, Chaoyang District, Beijing, 100123, China",shop,mall,shop,,2026-11-12T17:28:38
+Chaoyang North Road,"Chaoyang North Road, Beijing, China",39.9225232,116.5287119,"Chaoyang North Road, Pingfang, Chaoyang District, Beijing, 100123, China",highway,primary,primary,,2026-11-12T17:28:39
+Chaoyang area,"Chaoyang area, Beijing, China",39.9351035,116.4471871,"Chaoyang Area Health Clinic, 雅秀东路, Sanlitun, Sanlitun Subdistrict, Chaoyang District, Beijing, 100600, China",amenity,clinic,amenity,,2026-11-12T17:28:40
+Chengfu Road,"Chengfu Road, Beijing, China",39.9918381,116.3404942,"Chengfu Road, Wudaokou, Xueyuanlu Subdistrict, Haidian District, Beijing, 100083, China",highway,secondary,secondary,,2026-11-12T17:28:41
+China World Mall,"China World Mall, Beijing, China",39.9114589,116.4522446,"China World Mall, 1, Guanghua Road, Beijing Central Business District, Jianwai Subdistrict, Chaoyang District, Beijing, 100004, China",shop,mall,shop,,2026-11-12T17:28:53
+China World complex,"China World complex, Beijing, China",,,,,,,,2026-11-12T17:28:53
+Chinese,"Chinese, Beijing, China",39.9099946,116.4110562,"Chinese Academy of Medical Sciences - Peking Union Medical College, 9, Dongdan Santiao, 王府井社区, Donghuamen Subdistrict, 首都功能核心区, Dongcheng District, Beijing, 100730, China",amenity,university,amenity,,2026-11-12T17:28:54
+Chinese restaurants,"Chinese restaurants, Beijing, China",39.9709606,116.2965431,"塔斯汀中国汉堡(Tastien Chinese burger), 万泉河路, 万泉庄北社区, 倒座庙社区, Haidian, Haidian District, Beijing, 100872, China",amenity,restaurant,amenity,,2026-11-12T17:28:57
+Chinese vegetarian restaurants,"Chinese vegetarian restaurants, Beijing, China",,,,,,,,2026-11-12T17:28:59
+Chongqing,"Chongqing, Beijing, China",39.9399677,116.4198412,"Chongqing Hotpot, 东直门北小街, 北新仓社区, Beixinqiao Subdistrict, 首都功能核心区, Dongcheng District, Beijing, 100010, China",amenity,restaurant,amenity,,2026-11-12T17:28:59
+Chongwenmen Church,"Chongwenmen Church, Beijing, China",39.9016095,116.4141866,"Beijing Christian Chongwenmen Church, Hougou Hutongb, 崇内社区, Jianguomen Subdistrict, 首都功能核心区, Dongcheng District, Beijing, 100010, China",amenity,place_of_worship,amenity,,2026-11-12T17:29:00
+Christian faith,"Christian faith, Beijing, China",,,,,,,,2026-11-12T17:29:02
+Christianity,"Christianity, Beijing, China",,,,,,,,2026-11-12T17:29:02
+Confucius Temple,"Confucius Temple, Beijing, China",39.9451172,116.4083122,"Beijing Temple of Confucius, Guozijian Street, 国子监社区, Andingmen Subdistrict, 首都功能核心区, Dongcheng District, Beijing, 100010, China",amenity,place_of_worship,amenity,,2026-11-12T17:29:04
+Courtyard 4,"Courtyard 4, Beijing, China",39.9300678,116.4520829,"Okra1949, The Hidden City, Courtyard 4, Gongrentiyuchang North Road, Sanlitun, Sanlitun Subdistrict, Chaoyang District, Beijing, 100027, China",amenity,restaurant,amenity,,2026-11-12T17:29:24
+Cow Street,"Cow Street, Beijing, China",,,,,,,,2026-11-12T17:29:30
+Da Dong,"Da Dong, Beijing, China",40.5970227,116.7767663,"大洞, Shicheng, Miyun District, Beijing, 101513, China",natural,cliff,cliff,,2026-11-12T17:29:31
+Dabeiyao,"Dabeiyao, Beijing, China",,,,,,,,2026-11-12T17:29:31
+Dafuzuo,"Dafuzuo, Beijing, China",,,,,,,,2026-11-12T17:29:36
+Dashilan,"Dashilan, Beijing, China",39.8915005,116.3869006,"Dashilanr Subdistrict, 首都功能核心区, Xicheng District, Beijing, 100032, China",boundary,administrative,suburb,,2026-11-12T17:29:36
+Dashilar,"Dashilar, Beijing, China",,,,,,,,2026-11-12T17:29:37
+Daxing,"Daxing, Beijing, China",39.725413,116.3354417,"Daxing District, Beijing, China",boundary,administrative,city,,2026-11-12T17:29:38
+Delhi,"Delhi, Beijing, China",,,,,,,,2026-11-12T17:29:43
+Di'anmen,"Di'anmen, Beijing, China",39.9314523,116.3787197,"Industrial and Commercial Bank of China, Di'anmen West Street, Shichahai, Shichahai Subdistrict, 首都功能核心区, Xicheng District, Beijing, 100032, China",amenity,bank,amenity,,2026-11-12T17:29:43
+Di'anmen Outer Street,"Di'anmen Outer Street, Beijing, China",39.9347262,116.3898148,"China Post, Outer Di'anmen Street, Shichahai, Shichahai Subdistrict, 首都功能核心区, Xicheng District, Beijing, 100032, China",amenity,post_office,amenity,,2026-11-12T17:29:44
+DiDi,"DiDi, Beijing, China",40.4918248,116.2296392,"Great Wall of China, Yongning, Yanqing District, Beijing, China",historic,citywalls,historic,,2026-11-12T17:29:46
+Diaoyutai,"Diaoyutai, Beijing, China",39.917215,116.3254731,"Diaoyutai National Guesthouse, Ganjiakou, Haidian District, Beijing, China",landuse,commercial,commercial,,2026-11-12T17:29:51
+Diaoyutai State Guesthouse,"Diaoyutai State Guesthouse, Beijing, China",,,,,,,,2026-11-12T17:29:51
+Dongcheng hutongs,"Dongcheng hutongs, Beijing, China",,,,,,,,2026-11-12T17:29:52
+Dongdan,"Dongdan, Beijing, China",39.9068579,116.412626,"Dongdan, Jianguomen Inner Avenue, 苏州社区, Jianguomen Subdistrict, 首都功能核心区, Dongcheng District, Beijing, 100010, China",railway,station,railway,,2026-11-12T17:29:53
+Dongsi Mosque,"Dongsi Mosque, Beijing, China",39.9218783,116.4107607,"Dongsi Mosque, No. 13, South Dongsi Street, 灯市口社区, Donghuamen Subdistrict, 首都功能核心区, Dongcheng District, Beijing, 100010, China",amenity,place_of_worship,amenity,,2026-11-12T17:29:54
+Dongsi subdistrict,"Dongsi subdistrict, Beijing, China",39.9292472,116.4177314,"Dongsi Subdistrict, 首都功能核心区, Dongcheng District, Beijing, 100010, China",boundary,administrative,suburb,,2026-11-12T17:29:55
+Dongsishitiao,"Dongsishitiao, Beijing, China",39.9323665,116.4231827,"Dongsishitiao, 海运仓社区, Beixinqiao Subdistrict, 首都功能核心区, Dongcheng District, Beijing, 100010, China",highway,primary,primary,,2026-11-12T17:29:57
+Dongzhimen Mosque,"Dongzhimen Mosque, Beijing, China",,,,,,,,2026-11-12T17:29:58
+Dongzhimen Outer Street,"Dongzhimen Outer Street, Beijing, China",39.9399929,116.452294,"Dongzhimen Outer Street, Sanlitun, Sanlitun Subdistrict, Chaoyang District, Beijing, 100600, China",highway,secondary,secondary,,2026-11-12T17:30:18
+Dongzhimen Station,"Dongzhimen Station, Beijing, China",39.941652,116.4285738,"Dongzhimen, 东直门北大街, Dongzhimen District, Dongzhimen Subdistrict, 首都功能核心区, Dongcheng District, Beijing, 100010, China",railway,station,railway,,2026-11-12T17:30:18
+Drum Tower,"Drum Tower, Beijing, China",39.9393176,116.3897454,"Drum Tower, Gulou East Street, 钟楼湾社区, Andingmen Subdistrict, 首都功能核心区, Dongcheng District, Beijing, 100010, China",man_made,tower,man_made,,2026-11-12T17:30:21
+Drum Tower (Gulou),"Drum Tower (Gulou), Beijing, China",39.9393176,116.3897454,"Drum Tower, Gulou East Street, 钟楼湾社区, Andingmen Subdistrict, 首都功能核心区, Dongcheng District, Beijing, 100010, China",man_made,tower,man_made,,2026-11-12T17:30:24
+Drum Tower East Street,"Drum Tower East Street, Beijing, China",39.9393176,116.3897454,"Drum Tower, Gulou East Street, 钟楼湾社区, Andingmen Subdistrict, 首都功能核心区, Dongcheng District, Beijing, 100010, China",man_made,tower,man_made,,2026-11-12T17:30:24
+Drum and Bell Towers,"Drum and Bell Towers, Beijing, China",,,,,,,,2026-11-12T17:30:25
+Dubai,"Dubai, Beijing, China",,,,,,,,2026-11-12T17:30:27
+Dulwich,"Dulwich, Beijing, China",40.0382702,116.5633383,"Dulwich College Beijing (Legend Garden Campus), 89, 首都机场辅路, Tianzhu, Shunyi District, Beijing, 101312, China",amenity,college,amenity,,2026-11-12T17:30:28
+East Cathedral,"East Cathedral, Beijing, China",,,,,,,,2026-11-12T17:30:29
+East Church,"East Church, Beijing, China",,,,,,,,2026-11-12T17:30:32
+Ele.me,"Ele.me, Beijing, China",,,,,,,,2026-11-12T17:30:32
+Embassy District,"Embassy District, Beijing, China",39.9531638,116.4601918,"Embassy of the United States of America, 55, 安家楼路, Maizidian, Chaoyang District, Beijing, 100600, China",office,diplomatic,office,,2026-11-12T17:30:55
+Emperors' palaces,"Emperors' palaces, Beijing, China",,,,,,,,2026-11-12T17:30:55
+Europe,"Europe, Beijing, China",22.5607523,113.9639977,"Xili Europe Town Terminus, Beijing-Hongkong-Macao Expressway, Longyue, Taoyuan Sub-District, Nanshan District, Shenzhen, Guangdong, 518000, China",amenity,bus_station,amenity,,2026-11-12T17:30:57
+European bakeries,"European bakeries, Beijing, China",,,,,,,,2026-11-12T17:30:58
+European bistros,"European bistros, Beijing, China",,,,,,,,2026-11-12T17:30:58
+European-style bistros,"European-style bistros, Beijing, China",,,,,,,,2026-11-12T17:31:00
+Fangjia Hutongs,"Fangjia Hutongs, Beijing, China",,,,,,,,2026-11-12T17:31:04
+Fangshan,"Fangshan, Beijing, China",39.7467162,116.1370192,"Fangshan District, Beijing, China",boundary,administrative,city,,2026-11-12T17:31:05
+Fengtai,"Fengtai, Beijing, China",39.8571176,116.2804172,"Fengtai District, Beijing, China",boundary,administrative,city,,2026-11-12T17:31:08
+Fengtai districts,"Fengtai districts, Beijing, China",,,,,,,,2026-11-12T17:31:09
+Financial Street,"Financial Street, Beijing, China",39.9145299,116.3553958,"Beijing Financial Street, Financial Street Subdistrict, 首都功能核心区, Xicheng District, Beijing, 100032, China",landuse,commercial,commercial,,2026-11-12T17:31:10
+Fortune Heights,"Fortune Heights, Beijing, China",,,,,,,,2026-11-12T17:31:11
+French fine dining,"French fine dining, Beijing, China",,,,,,,,2026-11-12T17:31:12
+Fuchengmen,"Fuchengmen, Beijing, China",39.9223101,116.3499722,"Fuchengmen, 阜成门桥, Zhanlanlu Subdistrict, 首都功能核心区, Xicheng District, Beijing, 100032, China",railway,stop,railway,,2026-11-12T17:31:13
+Ganesha,"Ganesha, Beijing, China",,,,,,,,2026-11-12T17:31:14
+Ganges Indian Restaurant,"Ganges Indian Restaurant, Beijing, China",,,,,,,,2026-11-12T17:31:15
+Gangwashi Church,"Gangwashi Church, Beijing, China",,,,,,,,2026-11-12T17:31:25
+Gangwashi Protestant Church,"Gangwashi Protestant Church, Beijing, China",,,,,,,,2026-11-12T17:31:25
+Gate of Heavenly Peace,"Gate of Heavenly Peace, Beijing, China",39.907359,116.391263,"Gate of Heavenly Peace, 1, West Chang'an Street, 北新华街社区, Donghuamen Subdistrict, 首都功能核心区, Dongcheng District, Beijing, 100010, China",building,gatehouse,building,,2026-11-12T17:31:26
+Gemdale Plaza,"Gemdale Plaza, Beijing, China",39.9078873,116.4684103,"Gemdale Plaza, 郎家园东路, Beijing Central Business District, Jianwai Subdistrict, Chaoyang District, Beijing, 100026, China",shop,mall,shop,,2026-11-12T17:31:27
+Georg,"Georg, Beijing, China",39.9332573,116.392737,"The Georg, 45, 东不压桥胡同, 福祥社区, Jiaodaokou Subdistrict, 首都功能核心区, Dongcheng District, Beijing, 100010, China",amenity,restaurant,amenity,,2026-11-12T17:31:28
+Ghost Street,"Ghost Street, Beijing, China",39.9398848,116.4236883,"Ghost street, Inner Dongzhimen Street, 北新仓社区, Beixinqiao Subdistrict, 首都功能核心区, Dongcheng District, Beijing, 100010, China",tourism,attraction,tourism,,2026-11-12T17:31:29
+Gongti North Road,"Gongti North Road, Beijing, China",,,,,,,,2026-11-12T17:31:41
+Grand Summit,"Grand Summit, Beijing, China",39.9506779,116.4580653,"Grand Summit Plaza, Maizidian, Chaoyang District, Beijing, China",landuse,retail,retail,,2026-11-12T17:31:57
+Great Hall of the People,"Great Hall of the People, Beijing, China",39.9034621,116.3871486,"Great Hall of the People, The People's West Crossroad, 西交民巷社区, Xichang'anjie Subdistrict, 首都功能核心区, Xicheng District, Beijing, 100032, China",amenity,conference_centre,amenity,,2026-11-12T17:31:58
+Great Leap,"Great Leap, Beijing, China",39.9342217,116.3935303,"Great Leap brewing, Yu’er Alley, Nanluoguxiang Lane, Jiaodaokou Subdistrict, 首都功能核心区, Dongcheng District, Beijing, 100010, China",amenity,restaurant,amenity,,2026-11-12T17:31:59
+Guang'anmen,"Guang'anmen, Beijing, China",39.8802452,116.3382518,"Guang'anmen, 广安门车站西街, 白菜湾社区, Guanganmenwai Subdistrict, 首都功能核心区, Xicheng District, Beijing, 100032, China",railway,station,railway,,2026-11-12T17:32:00
+Guang'anmennei,"Guang'anmennei, Beijing, China",39.8949816,116.3591744,"Guanganmennei Subdistrict, 首都功能核心区, Xicheng District, Beijing, 100032, China",boundary,administrative,suburb,,2026-11-12T17:32:09
+Guanghua Road,"Guanghua Road, Beijing, China",39.9121926,116.4638883,"Guanghua Road, Beijing Central Business District, Jianwai Subdistrict, Chaoyang District, Beijing, 100026, China",highway,secondary,secondary,,2026-11-12T17:32:09
+Guanzhuang,"Guanzhuang, Beijing, China",39.9087825,116.5900807,"Guanzhuang, Chaoyang District, Beijing, China",boundary,administrative,town,,2026-11-12T17:32:10
+Guijie,"Guijie, Beijing, China",,,,,,,,2026-11-12T17:32:11
+Gulou Dajie,"Gulou Dajie, Beijing, China",39.947544,116.3879183,"Gulou Dajie, 北二环, Andingmen Subdistrict, 首都功能核心区, Dongcheng District, Beijing, 100032, China",railway,station,railway,,2026-11-12T17:32:12
+Gulou East Street,"Gulou East Street, Beijing, China",39.9394462,116.3958602,"Gulou East Street, 钟楼湾社区, Andingmen Subdistrict, 首都功能核心区, Dongcheng District, Beijing, 100010, China",highway,secondary,secondary,,2026-11-12T17:32:13
+Gulou West Street,"Gulou West Street, Beijing, China",39.9432918,116.3810679,"West Gulou Street, Shichahai Subdistrict, 首都功能核心区, Xicheng District, Beijing, 100032, China",highway,secondary,secondary,,2026-11-12T17:32:14
+Guomao CBD,"Guomao CBD, Beijing, China",39.913207,116.4782703,"Hotel Nostalgia S Guomao CBD, Chaoyang Road, Balizhuang, Chaoyang District, Beijing, 100025, China",tourism,motel,tourism,,2026-11-12T17:32:16
+Guomao Creative Zone,"Guomao Creative Zone, Beijing, China",,,,,,,,2026-11-12T17:32:17
+Guomao station,"Guomao station, Beijing, China",39.9070164,116.4556474,"Guomao, East 3rd Ring Road, Beijing Central Business District, Jianwai Subdistrict, Chaoyang District, Beijing, 100022, China",railway,station,railway,,2026-11-12T17:32:18
+Guomao's towers,"Guomao's towers, Beijing, China",,,,,,,,2026-11-12T17:32:19
+Guozijian,"Guozijian, Beijing, China",39.9458544,116.4069724,"Imperial College, Wudaoying Alley, 五道营社区, Andingmen Subdistrict, 首都功能核心区, Dongcheng District, Beijing, 100010, China",tourism,attraction,tourism,,2026-11-12T17:32:20
+Guozijian Street,"Guozijian Street, Beijing, China",39.9440521,116.4062949,"Guozijian Street, 国子监社区, Andingmen Subdistrict, 首都功能核心区, Dongcheng District, Beijing, 100010, China",highway,residential,residential,,2026-11-12T17:32:21
+Haidian Christian Church,"Haidian Christian Church, Beijing, China",39.9819228,116.3014522,"Haidian Christian Church, 中关村创业大街, 中关村核心区, 稻香园北社区, Haidian, Haidian District, Beijing, 100080, China",amenity,place_of_worship,amenity,,2026-11-12T17:32:22
+Haidian Church,"Haidian Church, Beijing, China",39.9819228,116.3014522,"Haidian Christian Church, 中关村创业大街, 中关村核心区, 稻香园北社区, Haidian, Haidian District, Beijing, 100080, China",amenity,place_of_worship,amenity,,2026-11-12T17:32:23
+Haidian Huangzhuang,"Haidian Huangzhuang, Beijing, China",39.9747132,116.3115201,"Haidian Huangzhuang, Zhongguancun Main Street, 科育社区, Zhongguancun, Haidian District, Beijing, 100872, China",railway,station,railway,,2026-11-12T17:32:26
+Haidian Mosque,"Haidian Mosque, Beijing, China",39.9775213,116.2993456,"Haidian Mosque, 27, Suzhou Street, 万泉庄北社区, 合建楼社区, Haidian, Haidian District, Beijing, 100080, China",amenity,place_of_worship,amenity,,2026-11-12T17:32:26
+Haidian area,"Haidian area, Beijing, China",39.9632548,116.3269464,"Haidian District Government Affairs Service Center Lianxiang Bridge Office Area, 农科五路, Beixiaguan, Haidian District, Beijing, 100081, China",office,government,office,,2026-11-12T17:32:42
+Haidian university,"Haidian university, Beijing, China",39.9640304,116.3449763,"China University of Political Science and Law, East Mingguang Road, Beitaipingzhuang, Haidian District, Beijing, 100081, China",amenity,university,amenity,,2026-11-12T17:32:43
+Haidilao,"Haidilao, Beijing, China",40.0284955,116.3301857,"Haidilao Hot Pot, Maofang Road, 清河村, Qinghe, Haidian District, Beijing, 100085, China",amenity,restaurant,amenity,,2026-11-12T17:32:44
+Hebei-style shops,"Hebei-style shops, Beijing, China",,,,,,,,2026-11-12T17:32:45
+Hema,"Hema, Beijing, China",39.8709363,116.304192,"Hema, 西局前街, Liuliqiao, Fengtai District, Beijing, 100161, China",shop,supermarket,shop,,2026-11-12T17:32:46
+Hepingli,"Hepingli, Beijing, China",39.9549059,116.4172666,"Hepingli Subdistrict, 首都功能核心区, Dongcheng District, Beijing, 100010, China",boundary,administrative,suburb,,2026-11-12T17:32:47
+Hepingli Beijie,"Hepingli Beijie, Beijing, China",39.9573887,116.4122352,"Hepingli Beijie, West Hepingli Street, 和平里社区, Hepingli Subdistrict, 首都功能核心区, Dongcheng District, Beijing, 100010, China",railway,station,railway,,2026-11-12T17:32:50
+Hindu temple,"Hindu temple, Beijing, China",,,,,,,,2026-11-12T17:32:51
+Hindu temples,"Hindu temples, Beijing, China",,,,,,,,2026-11-12T17:32:51
+Hong Kong,"Hong Kong, Beijing, China",39.9324252,116.3826365,"Beijing Office of the Government of the Hong Kong Special Administrative Region, Sanzuoqiao Alley, Shichahai, Shichahai Subdistrict, 首都功能核心区, Xicheng District, Beijing, 100032, China",office,diplomatic,office,,2026-11-12T17:32:53
+Hopson One,"Hopson One, Beijing, China",39.8929024,116.4730355,"Chaoyang Hopson One, 茂兴中街, Shuangjing, Chaoyang District, Beijing, 100022, China",shop,mall,shop,,2026-11-12T17:32:54
+Houhai lake area,"Houhai lake area, Beijing, China",,,,,,,,2026-11-12T17:32:55
+Houhai lakes,"Houhai lakes, Beijing, China",,,,,,,,2026-11-12T17:32:56
+Huashi Mosque,"Huashi Mosque, Beijing, China",39.895494,116.4171037,"Huashi Mosque, Xihuashi Street, 西花市南里东区社区, Chongwenmenwai Subdistrict, 首都功能核心区, Dongcheng District, Beijing, 100010, China",amenity,place_of_worship,amenity,,2026-11-12T17:33:04
+Huayuan Road,"Huayuan Road, Beijing, China",39.9691092,116.3594092,"Huayuan Road, 牤牛桥, Huayuanlu Subdistrict, Haidian District, Beijing, 100088, China",highway,tertiary,tertiary,,2026-11-12T17:33:04
+Huguosi Snack Street,"Huguosi Snack Street, Beijing, China",,,,,,,,2026-11-12T17:33:05
+Hui,"Hui, Beijing, China",40.4550586,116.1081548,"Great Wall of China, 南山环线, Jingzhuang, Yanqing District, Beijing, China",historic,citywalls,historic,,2026-11-12T17:33:31
+Hui Muslim restaurants,"Hui Muslim restaurants, Beijing, China",,,,,,,,2026-11-12T17:33:31
+Hui and Xinjiang flavors,"Hui and Xinjiang flavors, Beijing, China",,,,,,,,2026-11-12T17:33:44
+Hui and Xinjiang restaurants,"Hui and Xinjiang restaurants, Beijing, China",,,,,,,,2026-11-12T17:33:44
+Hui-style places,"Hui-style places, Beijing, China",,,,,,,,2026-11-12T17:33:45
+Huilongguan,"Huilongguan, Beijing, China",40.069525,116.329755,"Huilongguan, Huilongguan - Shangdi Cycle Path, Longzeyuan, Changping District, Beijing, 102208, China",railway,station,railway,,2026-11-12T17:33:59
+Huixinxijie Nankou,"Huixinxijie Nankou, Beijing, China",39.9759588,116.4113554,"Huixinxijie Nankou, Huixin Xijie, Xiaoguan, Chaoyang District, Beijing, 100029, China",railway,station,railway,,2026-11-12T17:34:03
+Hujial,"Hujial, Beijing, China",,,,,,,,2026-11-12T17:34:04
+ISB,"ISB, Beijing, China",40.0788322,116.5190989,"ISB ES,MS,HS Building, Anhua Street, Konggang, Shunyi District, Beijing, 101318, China",building,yes,building,,2026-11-12T17:34:05
+India,"India, Beijing, China",39.9520741,116.4609898,"Embassy of India, Tianze Road, 五里沟, Maizidian, Chaoyang District, Beijing, 100016, China",office,diplomatic,office,,2026-11-12T17:34:06
+Indian Embassy,"Indian Embassy, Beijing, China",,,,,,,,2026-11-12T17:34:08
+Indian community,"Indian community, Beijing, China",,,,,,,,2026-11-12T17:34:10
+Indian community groups,"Indian community groups, Beijing, China",,,,,,,,2026-11-12T17:34:10
+Indian cultural groups,"Indian cultural groups, Beijing, China",,,,,,,,2026-11-12T17:34:11
+Indian restaurant,"Indian restaurant, Beijing, China",39.9116173,116.4455014,"Taj Indian Restaurant, Guanghua Road, Beijing Central Business District, Jianwai Subdistrict, Chaoyang District, Beijing, 100004, China",amenity,restaurant,amenity,,2026-11-12T17:34:12
+Indian restaurants,"Indian restaurants, Beijing, China",39.9116173,116.4455014,"Taj Indian Restaurant, Guanghua Road, Beijing Central Business District, Jianwai Subdistrict, Chaoyang District, Beijing, 100004, China",amenity,restaurant,amenity,,2026-11-12T17:34:15
+Indigo,"Indigo, Beijing, China",39.9686074,116.4854771,"Indigo Mall, Jiuxianqiao Road, Jiangtai, Chaoyang District, Beijing, 101102, China",building,yes,building,,2026-11-12T17:34:25
+Indigo Mall,"Indigo Mall, Beijing, China",39.9686074,116.4854771,"Indigo Mall, Jiuxianqiao Road, Jiangtai, Chaoyang District, Beijing, 101102, China",building,yes,building,,2026-11-12T17:34:26
+Japanese and European restaurants,"Japanese and European restaurants, Beijing, China",,,,,,,,2026-11-12T17:34:26
+Japanese and Korean restaurants,"Japanese and Korean restaurants, Beijing, China",,,,,,,,2026-11-12T17:34:35
+Japanese omakase counters,"Japanese omakase counters, Beijing, China",,,,,,,,2026-11-12T17:34:35
+Japanese restaurant,"Japanese restaurant, Beijing, China",39.9813458,116.4487534,"Japanese Restaurant, 望京环绿道, Wangjing, Chaoyang District, Beijing, 101102, China",amenity,restaurant,amenity,,2026-11-12T17:34:36
+Japanese restaurants,"Japanese restaurants, Beijing, China",39.9347466,116.4344912,"Japanese, Shizipo Street, 新中西里社区, Dongzhimen Subdistrict, 首都功能核心区, Dongcheng District, Beijing, 100010, China",amenity,restaurant,amenity,,2026-11-12T17:34:37
+Jenny Lou's,"Jenny Lou's, Beijing, China",39.9388923,116.4886988,"Jenny Lou's, Huazhang Road, 豆各庄, Dongfeng, Chaoyang District, Beijing, 100025, China",shop,supermarket,shop,,2026-11-12T17:34:39
+Jianguomen,"Jianguomen, Beijing, China",39.9071594,116.4292321,"Jianguomen, Jianguomen Bridge, 站东社区, Jianguomen Subdistrict, 首都功能核心区, Dongcheng District, Beijing, 100010, China",railway,station,railway,,2026-11-12T17:34:40
+Jianguomenwai,"Jianguomenwai, Beijing, China",,,,,,,,2026-11-12T17:34:41
+Jianguomenwai Avenue,"Jianguomenwai Avenue, Beijing, China",,,,,,,,2026-11-12T17:34:42
+Jianguomenwai Dajie,"Jianguomenwai Dajie, Beijing, China",,,,,,,,2026-11-12T17:34:43
+Jianwai SOHO,"Jianwai SOHO, Beijing, China",39.9055053,116.4503356,"Bank of China, Jingheng Street, Beijing Central Business District, Jianwai Subdistrict, Chaoyang District, Beijing, 100022, China",amenity,bank,amenity,,2026-11-12T17:34:44
+Jing-A,"Jing-A, Beijing, China",39.9300678,116.4523065,"Jing-A, Gongrentiyuchang East Road, Sanlitun, Sanlitun Subdistrict, Chaoyang District, Beijing, 100600, China",amenity,bar,amenity,,2026-11-12T17:34:45
+Jing-A Brewing Co,"Jing-A Brewing Co, Beijing, China",39.9258784,116.4073194,"Jing-A Brewing Co., 钱粮胡同, 隆福寺社区, Jingshan Subdistrict, 首都功能核心区, Dongcheng District, Beijing, 100010, China",amenity,pub,amenity,,2026-11-12T17:34:46
+Jingkelong,"Jingkelong, Beijing, China",39.9433357,116.4656498,"Jingkelong, North Nongzhanguan Road, 麦子店, Maizidian, Chaoyang District, Beijing, 100125, China",shop,supermarket,shop,,2026-11-12T17:34:47
+Jingmi Road,"Jingmi Road, Beijing, China",39.9606018,116.4516908,"Jingmi Road, Zuojiazhuang, Chaoyang District, Beijing, 100016, China",highway,trunk,trunk,,2026-11-12T17:34:48
+Jingshan Hill,"Jingshan Hill, Beijing, China",,,,,,,,2026-11-12T17:34:50
+Jintai Xizhao,"Jintai Xizhao, Beijing, China",,,,,,,,2026-11-12T17:34:50
+Jintaixizhao,"Jintaixizhao, Beijing, China",39.9159595,116.4555255,"Jintaixizhao, East 3rd Ring Road, Beijing Central Business District, Hujialou, Chaoyang District, Beijing, 100026, China",railway,station,railway,,2026-11-12T17:34:52
+Joy City,"Joy City, Beijing, China",39.9094048,116.3667239,"Xidan Joy City, Damucang Alley, 西单商业区, Financial Street Subdistrict, 首都功能核心区, Xicheng District, Beijing, 100032, China",shop,mall,shop,,2026-11-12T17:34:53
+Jubaoyuan,"Jubaoyuan, Beijing, China",,,,,,,,2026-11-12T17:34:54
+Jubaoyuan restaurant,"Jubaoyuan restaurant, Beijing, China",,,,,,,,2026-11-12T17:34:55
+Kerry Centre,"Kerry Centre, Beijing, China",39.9126851,116.4527456,"Beijing Kerry Centre, Guanghua Road, Beijing Central Business District, Hujialou, Chaoyang District, Beijing, 100004, China",building,yes,building,,2026-11-12T17:34:56
+King's Joy,"King's Joy, Beijing, China",39.9468299,116.409884,"King's Joy, Wudaoying Alley, 五道营社区, Andingmen Subdistrict, 首都功能核心区, Dongcheng District, Beijing, 100010, China",amenity,restaurant,amenity,,2026-11-12T17:34:57
+Korea,"Korea, Beijing, China",39.9519382,116.4593875,"Embassy of South Korea, Liangmaqiao North Street, 麦子店, Maizidian, Chaoyang District, Beijing, 100016, China",office,diplomatic,office,,2026-11-12T17:34:58
+Korean and Japanese restaurants,"Korean and Japanese restaurants, Beijing, China",,,,,,,,2026-11-12T17:34:59
+Korean barbecue joints,"Korean barbecue joints, Beijing, China",,,,,,,,2026-11-12T17:35:00
+Korean or Japanese-style food places,"Korean or Japanese-style food places, Beijing, China",,,,,,,,2026-11-12T17:35:02
+Korean restaurants,"Korean restaurants, Beijing, China",39.9266439,116.4110449,"Korean Barbecue, North Dongsi Street, 魏家社区, Jingshan Subdistrict, 首都功能核心区, Dongcheng District, Beijing, 100010, China",amenity,restaurant,amenity,,2026-11-12T17:35:04
+Krishna,"Krishna, Beijing, China",,,,,,,,2026-11-12T17:35:04
+Kuala Lumpur,"Kuala Lumpur, Beijing, China",,,,,,,,2026-11-12T17:35:05
+Kuanjie Church,"Kuanjie Church, Beijing, China",,,,,,,,2026-11-12T17:35:06
+Lakshmi,"Lakshmi, Beijing, China",,,,,,,,2026-11-12T17:35:07
+Lanzhou Beef Noodle shops,"Lanzhou Beef Noodle shops, Beijing, China",,,,,,,,2026-11-12T17:35:08
+Lanzhou beef noodle restaurant,"Lanzhou beef noodle restaurant, Beijing, China",,,,,,,,2026-11-12T17:35:10
+Lanzhou beef noodle restaurants,"Lanzhou beef noodle restaurants, Beijing, China",,,,,,,,2026-11-12T17:35:10
+Lanzhou lamian place,"Lanzhou lamian place, Beijing, China",,,,,,,,2026-11-12T17:35:12
+Lanzhou noodle shop,"Lanzhou noodle shop, Beijing, China",,,,,,,,2026-11-12T17:35:13
+Lanzhou restaurant,"Lanzhou restaurant, Beijing, China",39.9280427,116.4650212,"Zhongguo Lanzhou Niurou Mian, Yaojiayuan Road, Tuanjiehu, Chaoyang District, Beijing, 100026, China",amenity,restaurant,amenity,,2026-11-12T17:35:14
+Liangma River,"Liangma River, Beijing, China",39.9660826,116.517512,"Liangma River, Dongba, Chaoyang District, Beijing, China",waterway,canal,canal,,2026-11-12T17:35:15
+Liangma River Waterfront,"Liangma River Waterfront, Beijing, China",,,,,,,,2026-11-12T17:35:16
+Liangma River area,"Liangma River area, Beijing, China",,,,,,,,2026-11-12T17:35:17
+Liangmaqiao Road,"Liangmaqiao Road, Beijing, China",39.9501042,116.4622129,"Liangmaqiao Road, 麦子店, Maizidian, Chaoyang District, Beijing, 100125, China",highway,secondary,secondary,,2026-11-12T17:35:18
+Liangmaqiao area,"Liangmaqiao area, Beijing, China",,,,,,,,2026-11-12T17:35:19
+Liangmaqiao subway station,"Liangmaqiao subway station, Beijing, China",,,,,,,,2026-11-12T17:35:20
+Lido,"Lido, Beijing, China",39.9762363,116.4736438,"Beijing Lido Hotel, Jiangtai Road, Jiuxianqiao, Chaoyang District, Beijing, 101102, China",tourism,hotel,tourism,,2026-11-12T17:35:22
+Lido area,"Lido area, Beijing, China",,,,,,,,2026-11-12T17:35:23
+Lishuiqiao,"Lishuiqiao, Beijing, China",40.0515049,116.4057013,"Lishuiqiao, Litang road, Laiguangying, Chaoyang District, Beijing, 102218, China",railway,station,railway,,2026-11-12T17:35:24
+Liujiayao,"Liujiayao, Beijing, China",39.8560744,116.4156074,"Liujiayao, South 3rd Ring Road, Dongtiejiangying, Fengtai District, Beijing, 100075, China",railway,station,railway,,2026-11-12T17:35:25
+Liyuan,"Liyuan, Beijing, China",39.8825292,116.6627324,"Liyuan, Jiukeshu East Street, Yuqiao, Tongzhou District, Beijing, 101100, China",railway,station,railway,,2026-11-12T17:35:30
+London,"London, Beijing, China",39.9352032,116.4481178,"Ace Cafe London, San Li Tun Back Street, Sanlitun, Sanlitun Subdistrict, Chaoyang District, Beijing, 100600, China",amenity,cafe,amenity,,2026-11-12T17:35:45
+Long Corridor,"Long Corridor, Beijing, China",39.9970212,116.2700552,"Long Corridor, 坡上, 青龙桥街道, Haidian District, Beijing, 100091, China",highway,footway,road,,2026-11-12T17:35:46
+Longtan,"Longtan, Beijing, China",39.8855535,116.4316085,"Longtan Subdistrict, 首都功能核心区, Dongcheng District, Beijing, 100010, China",boundary,administrative,suburb,,2026-11-12T17:35:47
+Longtan Park,"Longtan Park, Beijing, China",39.8766804,116.4351301,"Longtan Park, 首都功能核心区, Dongcheng District, Beijing, 100010, China",leisure,park,park,,2026-11-12T17:35:48
+Luckin,"Luckin, Beijing, China",39.9262527,116.5948626,"Luckin, 常营中路, Changying, Chaoyang District, Beijing, 100024, China",amenity,cafe,amenity,,2026-11-12T17:35:49
+Luckin or Manner,"Luckin or Manner, Beijing, China",,,,,,,,2026-11-12T17:35:50
+Lufthansa Center,"Lufthansa Center, Beijing, China",39.947722,116.4583013,"Kempinski Hotel Beijing Lufthansa Center, 亮马桥风情水岸, 麦子店, Maizidian, Chaoyang District, Beijing, 100125, China",tourism,hotel,tourism,,2026-11-12T17:35:51
+Madian,"Madian, Beijing, China",39.9681023,116.372135,"Madian Mosque, Madian Donglu, Huayuanlu Subdistrict, Haidian District, Beijing, 100088, China",amenity,place_of_worship,amenity,,2026-11-12T17:35:52
+Madian Mosque,"Madian Mosque, Beijing, China",39.9681023,116.372135,"Madian Mosque, Madian Donglu, Huayuanlu Subdistrict, Haidian District, Beijing, 100088, China",amenity,place_of_worship,amenity,,2026-11-12T17:35:53
+Maizidian,"Maizidian, Beijing, China",39.9342183,116.4633651,"Maizidian, Chaoyang District, Beijing, China",boundary,administrative,suburb,,2026-11-12T17:35:54
+Malaysia,"Malaysia, Beijing, China",39.9510328,116.4608305,"Malaysian Embassy, 2号, Liangmaqiao North Street, 麦子店, Maizidian, Chaoyang District, Beijing, 100600, China",office,diplomatic,office,,2026-11-12T17:35:56
+Manner,"Manner, Beijing, China",39.9921747,116.3250066,"Manner, Chengfu Road, 三才堂, Zhongguancun, Haidian District, Beijing, 100190, China",amenity,cafe,amenity,,2026-11-12T17:35:57
+Meituan,"Meituan, Beijing, China",,,,,,,,2026-11-12T17:35:58
+Metal Hands,"Metal Hands, Beijing, China",39.941229,116.4033553,"Metal Hands, 68, Jiaodaokoubei Ertiao, 交北头条社区, Andingmen Subdistrict, 首都功能核心区, Dongcheng District, Beijing, 100010, China",amenity,cafe,amenity,,2026-11-12T17:35:59
+Michelin-starred restaurant,"Michelin-starred restaurant, Beijing, China",,,,,,,,2026-11-12T17:36:00
+Middle East,"Middle East, Beijing, China",40.0010092,116.4173905,"Chen Jinglun Middle School - East Campus, 关庄路, 黄庄, Datun, Chaoyang District, Beijing, 100101, China",amenity,school,amenity,,2026-11-12T17:36:01
+Middle Eastern,"Middle Eastern, Beijing, China",,,,,,,,2026-11-12T17:36:03
+Minzu University,"Minzu University, Beijing, China",39.9496858,116.3148443,"Minzu University of China, Minzu University Road West, Zizhuyuan, Haidian District, Beijing, 100872, China",amenity,university,amenity,,2026-11-12T17:36:03
+Minzu University of China,"Minzu University of China, Beijing, China",39.9496858,116.3148443,"Minzu University of China, South Zhongguancun Street, Zizhuyuan, Haidian District, Beijing, 100835, China",amenity,university,amenity,,2026-11-12T17:36:05
+Mongolia,"Mongolia, Beijing, China",39.910001,116.4397012,"Embassy of Mongolia, North Xiushui Street, Jianwai Subdistrict, Chaoyang District, Beijing, 100004, China",office,diplomatic,office,,2026-11-12T17:36:06
+Monument to the People's Heroes,"Monument to the People's Heroes, Beijing, China",39.9031911,116.3914249,"Monument to the People's Heroes, East Guangchang Road, 正义路社区, Donghuamen Subdistrict, 首都功能核心区, Dongcheng District, Beijing, 100010, China",historic,monument,historic,,2026-11-12T17:36:08
+Muslim canteens,"Muslim canteens, Beijing, China",,,,,,,,2026-11-12T17:36:09
+Mutianyu,"Mutianyu, Beijing, China",40.4345154,116.5605754,"Mutianyu Great Wall, Bohai, Huairou District, Beijing, 101405, China",leisure,nature_reserve,nature_reserve,,2026-11-12T17:36:10
+Mutianyu section,"Mutianyu section, Beijing, China",,,,,,,,2026-11-12T17:36:11
+Muxidi,"Muxidi, Beijing, China",39.9061161,116.3315051,"Muxidi, 复兴路—三里河路联络线, 月坛街道, Yuetan Subdistrict, 首都功能核心区, Xicheng District, Beijing, 100032, China",railway,station,railway,,2026-11-12T17:36:12
+Muxiyuan,"Muxiyuan, Beijing, China",39.8554791,116.3936505,"南苑路, 西罗园南里果园社区, Dahongmen Subdistrict, Fengtai District, Beijing, 100068, China",highway,trunk,trunk,,2026-11-12T17:36:13
+Nali Patio,"Nali Patio, Beijing, China",,,,,,,,2026-11-12T17:36:14
+Nanluoguxiang area,"Nanluoguxiang area, Beijing, China",,,,,,,,2026-11-12T17:36:20
+Nantang,"Nantang, Beijing, China",,,,,,,,2026-11-12T17:36:29
+National Aquatics Center,"National Aquatics Center, Beijing, China",39.9915785,116.3841726,"National Aquatics Center, 11, TianChen East Road, 北顶村, Aoyuncun, Chaoyang District, Beijing, 100191, China",leisure,stadium,leisure,,2026-11-12T17:36:30
+National Library,"National Library, Beijing, China",39.9412214,116.3187284,"National Library, 33, South Zhongguancun Street, Zizhuyuan, Haidian District, Beijing, 100081, China",railway,station,railway,,2026-11-12T17:36:31
+National Museum,"National Museum, Beijing, China",39.9037459,116.3953896,"National Museum of China, 16, East Chang'an Street, 南池子社区, Donghuamen Subdistrict, 首都功能核心区, Dongcheng District, Beijing, 100006, China",tourism,museum,tourism,,2026-11-12T17:36:32
+Nepal,"Nepal, Beijing, China",39.943436,116.444965,"Embassy of Nepal, Santilun West Sixth Street, Sanlitun Subdistrict, Chaoyang District, Beijing, 100027, China",office,diplomatic,office,,2026-11-12T17:36:33
+Ningxia-style eateries,"Ningxia-style eateries, Beijing, China",,,,,,,,2026-11-12T17:36:34
+Niujie,"Niujie, Beijing, China",39.8859696,116.3577296,"Niujie, 首都功能核心区, Xicheng District, Beijing, 100032, China",boundary,administrative,suburb,,2026-11-12T17:36:35
+Niujie Mosque,"Niujie Mosque, Beijing, China",39.8843437,116.3584119,"Niujie Mosque, 18, Hui Street, Niujie, 首都功能核心区, Xicheng District, Beijing, 100032, China",amenity,place_of_worship,amenity,,2026-11-12T17:36:36
+Niujie Muslim Supermarket,"Niujie Muslim Supermarket, Beijing, China",,,,,,,,2026-11-12T17:36:38
+Niujie Qingzhen Supermarket,"Niujie Qingzhen Supermarket, Beijing, China",,,,,,,,2026-11-12T17:36:38
+North Cathedral,"North Cathedral, Beijing, China",,,,,,,,2026-11-12T17:36:40
+North Church,"North Church, Beijing, China",,,,,,,,2026-11-12T17:36:41
+Old Beijing,"Old Beijing, Beijing, China",39.8956542,116.4089231,"Old Beijing, East Xinglong Street, 新怡家园社区, Chongwenmenwai Subdistrict, 首都功能核心区, Dongcheng District, Beijing, 100010, China",amenity,restaurant,amenity,,2026-11-12T17:36:42
+Olympic Park,"Olympic Park, Beijing, China",40.0021668,116.3873958,"Olympic Park, Aoyuncun, Chaoyang District, Beijing, China",leisure,park,park,,2026-11-12T17:36:43
+Olympic Tower,"Olympic Tower, Beijing, China",40.0065355,116.3878739,"Beijing Olympic Park Tower, 科荟南路, 北沟泥河, Aoyuncun, Chaoyang District, Beijing, 100101, China",man_made,tower,man_made,,2026-11-12T17:36:45
+Olympic area,"Olympic area, Beijing, China",39.9621654,116.4274961,"Canal to Olympic area, Qisheng Road, Xiangheyuan, Chaoyang District, Beijing, 100028, China",tourism,attraction,tourism,,2026-11-12T17:36:46
+Opposite House,"Opposite House, Beijing, China",39.9361844,116.4485305,"Opposite House, Xingfusancun Alley 4, Sanlitun Taikoo Li North, Sanlitun Subdistrict, Chaoyang District, Beijing, 100027, China",tourism,hotel,tourism,,2026-11-12T17:36:47
+Ox Street,"Ox Street, Beijing, China",,,,,,,,2026-11-12T17:36:49
+Pakistan,"Pakistan, Beijing, China",39.9409825,116.4542975,"Embassy of Pakistan, Dongzhimen Outer Street, Sanlitun, Sanlitun Subdistrict, Chaoyang District, Beijing, 100027, China",office,diplomatic,office,,2026-11-12T17:36:49
+Palm Springs,"Palm Springs, Beijing, China",39.9308749,116.4742731,"Palm Springs, Liulitun, Chaoyang District, Beijing, China",landuse,residential,residential,,2026-11-12T17:36:51
+Panjiayuan,"Panjiayuan, Beijing, China",39.8748619,116.4549705,"Panjiayuan, 潘家园路, Panjiayuan, Chaoyang District, Beijing, 100021, China",railway,station,railway,,2026-11-12T17:36:51
+Park Avenue,"Park Avenue, Beijing, China",39.9309429,116.4804924,"Park Avenue, Dongfeng, Chaoyang District, Beijing, China",landuse,residential,residential,,2026-11-12T17:37:01
+Parkview Green,"Parkview Green, Beijing, China",39.9180399,116.4426765,"Parkview Green, 芳草地北巷, Chaowai Subdistrict, Chaoyang District, Beijing, 100004, China",shop,mall,shop,,2026-11-12T17:37:11
+Peking University,"Peking University, Beijing, China",40.1750746,116.1593872,"Peking University (New Yanyuan Campus), 教师公寓街, Machikou, Changping District, Beijing, 102205, China",amenity,university,amenity,,2026-11-12T17:37:12
+Pine Valley course,"Pine Valley course, Beijing, China",,,,,,,,2026-11-12T17:37:14
+Ping'an Avenue,"Ping'an Avenue, Beijing, China",39.930945,116.3583824,"Ping'anli West Avenue, 官园社区, Xinjiekou Subdistrict, 首都功能核心区, Xicheng District, Beijing, 100032, China",highway,primary,primary,,2026-11-12T17:37:14
+Ping'anli,"Ping'anli, Beijing, China",39.9320831,116.3617483,"Ping'anli, Jinguo Alley, 大觉社区, Xinjiekou Subdistrict, 首都功能核心区, Xicheng District, Beijing, 100032, China",railway,station,railway,,2026-11-12T17:37:15
+Place,"Place, Beijing, China",,,,,,,,2026-11-12T17:37:26
+Qianhai,"Qianhai, Beijing, China",39.9350441,116.3868997,"Qianhai Lake, Shichahai Subdistrict, 首都功能核心区, Xicheng District, Beijing, 100032, China",water,lake,lake,,2026-11-12T17:37:26
+Qianmen,"Qianmen, Beijing, China",39.8986819,116.3925008,"Qianmen, Qianmen East Street, 前门东大街社区, Qianmen Subdistrict, 首都功能核心区, Dongcheng District, Beijing, 100010, China",railway,stop,railway,,2026-11-12T17:37:27
+Qianmen Street,"Qianmen Street, Beijing, China",39.8879249,116.3920467,"Qianmen Street, Tianqiao Subdistrict, 首都功能核心区, Xicheng District, Beijing, 100032, China",highway,primary,primary,,2026-11-12T17:37:28
+Qingfeng Baozi,"Qingfeng Baozi, Beijing, China",,,,,,,,2026-11-12T17:37:45
+Qingnianlu,"Qingnianlu, Beijing, China",39.9216819,116.5108366,"Qingnianlu, Chaoyang North Road, Balizhuang, Chaoyang District, Beijing, 100123, China",railway,station,railway,,2026-11-12T17:37:45
+Qingzhen restaurants,"Qingzhen restaurants, Beijing, China",,,,,,,,2026-11-12T17:37:46
+Quanjude,"Quanjude, Beijing, China",39.9057825,116.2484063,"Quanjude, 复兴路, Yongdinglu, Haidian District, Beijing, 100039, China",amenity,restaurant,amenity,,2026-11-12T17:37:47
+Renmin University,"Renmin University, Beijing, China",39.965744,116.3157286,"Renmin University, Sitong Bridge, 躺碑庙, Zhongguancun, Haidian District, Beijing, 100086, China",railway,station,railway,,2026-11-12T17:37:48
+River Garden,"River Garden, Beijing, China",40.0635595,116.5367308,"River Garden, Konggang, Shunyi District, Beijing, China",landuse,residential,residential,,2026-11-12T17:37:49
+Romanesque Revival Catholic church,"Romanesque Revival Catholic church, Beijing, China",,,,,,,,2026-11-12T17:37:51
+Ruifuxiang,"Ruifuxiang, Beijing, China",39.8946312,116.3907276,"Ruifuxiang Silk, Dashilan Street, Dashilanr Subdistrict, 首都功能核心区, Xicheng District, Beijing, 100032, China",shop,clothes,shop,,2026-11-12T17:37:52
+SKP,"SKP, Beijing, China",39.9086753,116.4727932,"北京SKP, Balizhuang, Chaoyang District, Beijing, China",landuse,retail,retail,,2026-11-12T17:37:53
+SKP Beijing,"SKP Beijing, Beijing, China",39.9086753,116.4727932,"北京SKP, Balizhuang, Chaoyang District, Beijing, China",landuse,retail,retail,,2026-11-12T17:37:58
+SKP-S,"SKP-S, Beijing, China",39.9061497,116.4728811,"北京SKP-S, Gaobeidian, Chaoyang District, Beijing, China",landuse,retail,retail,,2026-11-12T17:37:59
+Sanlihe,"Sanlihe, Beijing, China",39.9329168,116.3272767,"Sanlihe Road, Huangguayuan, Zhanlanlu Subdistrict, 首都功能核心区, Xicheng District, Beijing, 100032, China",highway,secondary,secondary,,2026-11-12T17:37:59
+Sanlitun Dongwujie,"Sanlitun Dongwujie, Beijing, China",,,,,,,,2026-11-12T17:38:04
+Sanlitun Embassy District,"Sanlitun Embassy District, Beijing, China",,,,,,,,2026-11-12T17:38:04
+Sanlitun Road,"Sanlitun Road, Beijing, China",39.9361488,116.4492659,"Sanlitun Road, Sanlitun, Sanlitun Subdistrict, Chaoyang District, Beijing, 100600, China",highway,tertiary,tertiary,,2026-11-12T17:38:05
+Sanlitun area,"Sanlitun area, Beijing, China",,,,,,,,2026-11-12T17:38:06
+Sanlitun-area,"Sanlitun-area, Beijing, China",,,,,,,,2026-11-12T17:38:22
+Sanlitun/Tuanjiehu,"Sanlitun/Tuanjiehu, Beijing, China",,,,,,,,2026-11-12T17:38:22
+Sanyuanli Market,"Sanyuanli Market, Beijing, China",39.9497349,116.4507345,"Sanyuanli Market, Shunyun Street, Zuojiazhuang, Chaoyang District, Beijing, 100125, China",amenity,marketplace,amenity,,2026-11-12T17:38:30
+School,"School, Beijing, China",39.9470524,116.4069562,"School, 53, Wudaoying Alley, 五道营社区, Andingmen Subdistrict, 首都功能核心区, Dongcheng District, Beijing, 100007, China",amenity,bar,amenity,,2026-11-12T17:38:31
+School Bar,"School Bar, Beijing, China",39.9470524,116.4069562,"School, 53, Wudaoying Alley, 五道营社区, Andingmen Subdistrict, 首都功能核心区, Dongcheng District, Beijing, 100007, China",amenity,bar,amenity,,2026-11-12T17:38:32
+Shahe,"Shahe, Beijing, China",40.1470443,116.2827677,"Shahe, 路松街, 丰善, Shahe, Changping District, Beijing, 102206, China",railway,station,railway,,2026-11-12T17:38:33
+Shangdi,"Shangdi, Beijing, China",40.0317646,116.3140843,"Shangdi, 上地东二路, Shangdi, Haidian District, Beijing, 100085, China",railway,station,railway,,2026-11-12T17:38:34
+Shanghai,"Shanghai, Beijing, China",39.6156386,116.7507379,"Beijing-Shanghai Expressway, Langfang Economic and Technological Development Area, Guangyang District, Langfang, Hebei, China",highway,motorway,motorway,,2026-11-12T17:38:35
+Shaxian Delicacies,"Shaxian Delicacies, Beijing, China",39.9494592,116.3875849,"Shaxian delicacies, Outer Jiugulou Street, 安德里社区, Hepingli Subdistrict, 首都功能核心区, Dongcheng District, Beijing, 100010, China",amenity,restaurant,amenity,,2026-11-12T17:38:36
+Shaxian snack restaurants,"Shaxian snack restaurants, Beijing, China",,,,,,,,2026-11-12T17:38:37
+Shaxian snack shop,"Shaxian snack shop, Beijing, China",,,,,,,,2026-11-12T17:38:38
+Sheng Yong Xing,"Sheng Yong Xing, Beijing, China",16.8330458,112.335081,"Agricultural Bank of China - Hainan Branch, Sansha Subbranch, 9, Beijing Road, Binhai, Yongxing, Xisha District, Sansha, Hainan, 573199, China",amenity,bank,amenity,,2026-11-12T17:38:43
+Shenzhen,"Shenzhen, Beijing, China",22.5693416,113.9651673,"Shenzhen Metro Line 7, Beijing-Hongkong-Macao Expressway, Songping Village, Songpingshan, Xili Sub-District, Nanshan District, Shenzhen, Guangdong, 518000, China",railway,subway,railway,,2026-11-12T17:38:49
+Shichahai area,"Shichahai area, Beijing, China",,,,,,,,2026-11-12T17:38:49
+Shichahai lakes,"Shichahai lakes, Beijing, China",,,,,,,,2026-11-12T17:38:50
+Shijingshan,"Shijingshan, Beijing, China",39.9046102,116.216797,"Shijingshan District, Beijing, China",boundary,administrative,city,,2026-11-12T17:38:52
+Shilibao,"Shilibao, Beijing, China",,,,,,,,2026-11-12T17:38:52
+Shuangjing,"Shuangjing, Beijing, China",39.8920933,116.4552314,"Shuangjing, East 3rd Ring Road, Shuangjing, Chaoyang District, Beijing, 100022, China",railway,station,railway,,2026-11-12T17:39:00
+Shuangjing Subway Station,"Shuangjing Subway Station, Beijing, China",,,,,,,,2026-11-12T17:39:01
+Siberia,"Siberia, Beijing, China",,,,,,,,2026-11-12T17:39:02
+Sichuan and Northeastern restaurants,"Sichuan and Northeastern restaurants, Beijing, China",,,,,,,,2026-11-12T17:39:18
+Sih,"Sih, Beijing, China",,,,,,,,2026-11-12T17:39:19
+Sihui,"Sihui, Beijing, China",39.9075722,116.4893819,"Sihui, Jianguo Road, Gaobeidian, Chaoyang District, Beijing, 100025, China",railway,station,railway,,2026-11-12T17:39:20
+Siji Minfu,"Siji Minfu, Beijing, China",39.9169902,116.4026358,"Siji Minfu, West Dengshikou Street, 韶九社区, Donghuamen Subdistrict, 首都功能核心区, Dongcheng District, Beijing, 100010, China",amenity,restaurant,amenity,,2026-11-12T17:39:20
+Singapore,"Singapore, Beijing, China",39.9099267,116.4381055,"Singapore Embassy, Jianhua Street, Jianwai Subdistrict, Chaoyang District, Beijing, 100004, China",office,diplomatic,office,,2026-11-12T17:39:22
+Slow Boat Brewery,"Slow Boat Brewery, Beijing, China",39.9439407,116.4664556,"Slow Boat Brewery, North Nongzhanguan Road, 麦子店, Maizidian, Chaoyang District, Beijing, 100125, China",amenity,restaurant,amenity,,2026-11-12T17:39:38
+Small noodle shops,"Small noodle shops, Beijing, China",,,,,,,,2026-11-12T17:39:38
+Solana,"Solana, Beijing, China",39.9408441,116.4678842,"Solana, Chaoyang Park Road, 大山庄, Maizidian, Chaoyang District, Beijing, 100125, China",shop,department_store,shop,,2026-11-12T17:39:39
+Solana lifestyle hub,"Solana lifestyle hub, Beijing, China",,,,,,,,2026-11-12T17:39:40
+Solana lifestyle shopping mall,"Solana lifestyle shopping mall, Beijing, China",,,,,,,,2026-11-12T17:39:41
+Solana mall,"Solana mall, Beijing, China",39.9479334,116.4697374,"Solana Blue Harbor Mall, Maizidian, Chaoyang District, Beijing, China",landuse,retail,retail,,2026-11-12T17:39:43
+Songjiazhuang,"Songjiazhuang, Beijing, China",39.8443821,116.4219287,"Songjiazhuang, Shiliuzhuang Street, 鲁能·钓鱼台·美高梅公馆, Shiliuzhuang, Fengtai District, Beijing, 100075, China",railway,station,railway,,2026-11-12T17:39:44
+South Asia,"South Asia, Beijing, China",,,,,,,,2026-11-12T17:39:58
+South Asian residents,"South Asian residents, Beijing, China",,,,,,,,2026-11-12T17:39:58
+South Cathedral,"South Cathedral, Beijing, China",,,,,,,,2026-11-12T17:40:00
+South Church,"South Church, Beijing, China",,,,,,,,2026-11-12T17:40:08
+Southeast Asia,"Southeast Asia, Beijing, China",,,,,,,,2026-11-12T17:40:08
+St. Joseph's Catholic Church,"St. Joseph's Catholic Church, Beijing, China",,,,,,,,2026-11-12T17:40:11
+St. Joseph's Church,"St. Joseph's Church, Beijing, China",39.9159425,116.4059366,"St. Joseph's Wangfujing Cathedral, 74, Wangfujing Street, 韶九社区, Donghuamen Subdistrict, 首都功能核心区, Dongcheng District, Beijing, 100010, China",amenity,place_of_worship,amenity,,2026-11-12T17:40:12
+Starbucks,"Starbucks, Beijing, China",39.8706243,116.3583592,"Starbucks, 半步桥街, 自新路社区, 首都功能核心区, Xicheng District, Beijing, 100032, China",amenity,cafe,amenity,,2026-11-12T17:40:14
+Summer Palace,"Summer Palace, Beijing, China",39.9900983,116.2647403,"Summer Palace, 19, 新建宫门路, Qinglongqiao, Haidian, Haidian District, Beijing, 100091, China",leisure,park,leisure,,2026-11-12T17:40:15
+Suzhou Street,"Suzhou Street, Beijing, China",39.9773857,116.2998064,"Suzhou Street, 万泉庄北社区, 合建楼社区, Haidian, Haidian District, Beijing, 100080, China",highway,tertiary,tertiary,,2026-11-12T17:40:16
+Swami Vivekananda Cultural Centre,"Swami Vivekananda Cultural Centre, Beijing, China",,,,,,,,2026-11-12T17:40:32
+TRB Hutong,"TRB Hutong, Beijing, China",39.9382423,116.4132849,"TRB Hutong, 1, Jiudaowan Middle Alley, 九道湾社区, Beixinqiao Subdistrict, 首都功能核心区, Dongcheng District, Beijing, 100001, China",amenity,restaurant,amenity,,2026-11-12T17:40:33
+Taikoo Li mall,"Taikoo Li mall, Beijing, China",,,,,,,,2026-11-12T17:40:34
+Taikoo Li shopping complex,"Taikoo Li shopping complex, Beijing, China",,,,,,,,2026-11-12T17:40:35
+Taikoo Li shopping district,"Taikoo Li shopping district, Beijing, China",,,,,,,,2026-11-12T17:40:36
+Taiyanggong,"Taiyanggong, Beijing, China",39.9712918,116.4411862,"Taiyanggong, 太阳宫中路, 十字口村, Taiyanggong, Chaoyang District, Beijing, 100028, China",railway,station,railway,,2026-11-12T17:40:37
+Taoranting,"Taoranting, Beijing, China",39.8774369,116.3682029,"Taoranting, Caishikou Avenue, 米市社区, Taoranting Subdistrict, 首都功能核心区, Xicheng District, Beijing, 100032, China",railway,station,railway,,2026-11-12T17:40:38
+Taoranting Park,"Taoranting Park, Beijing, China",39.8739173,116.3770654,"Taoranting Park, 首都功能核心区, Xicheng District, Beijing, 100032, China",leisure,park,park,,2026-11-12T17:40:48
+Temple of Confucius,"Temple of Confucius, Beijing, China",39.9451172,116.4083122,"Beijing Temple of Confucius, Guozijian Street, 国子监社区, Andingmen Subdistrict, 首都功能核心区, Dongcheng District, Beijing, 100010, China",amenity,place_of_worship,amenity,,2026-11-12T17:40:48
+Temple of Earth,"Temple of Earth, Beijing, China",39.9514564,116.409788,"Temple of Earth, Hepingli Subdistrict, 首都功能核心区, Dongcheng District, Beijing, 100010, China",landuse,religious,religious,,2026-11-12T17:40:50
+Temple of Heaven (Tiantan),"Temple of Heaven (Tiantan), Beijing, China",39.8844599,116.4009281,"The Temple of Heaven Ecological Popular Science Garden, Tiantan Subdistrict, 首都功能核心区, Dongcheng District, Beijing, 100010, China",leisure,garden,garden,,2026-11-12T17:40:51
+Thai,"Thai, Beijing, China",39.9301479,116.4494568,"Thai, Sanlitun South Road, Sanlitun, Sanlitun Subdistrict, Chaoyang District, Beijing, 100600, China",amenity,restaurant,amenity,,2026-11-12T17:40:52
+Tian'anmen,"Tian'anmen, Beijing, China",39.907359,116.391263,"Gate of Heavenly Peace, 1, West Chang'an Street, 北新华街社区, Donghuamen Subdistrict, 首都功能核心区, Dongcheng District, Beijing, 100010, China",historic,city_gate,historic,,2026-11-12T17:40:53
+Tian'anmen East,"Tian'anmen East, Beijing, China",39.9063337,116.3949169,"Tian'anmen East, East Chang'an Street, 南池子社区, Donghuamen Subdistrict, 首都功能核心区, Dongcheng District, Beijing, 100010, China",railway,station,railway,,2026-11-12T17:40:54
+Tiananmen Gate,"Tiananmen Gate, Beijing, China",,,,,,,,2026-11-12T17:40:55
+Tiantongyuan,"Tiantongyuan, Beijing, China",40.0737747,116.4066402,"Tiantongyuan, Litang road, Tiantongyuanbei, Changping District, Beijing, 102218, China",railway,station,railway,,2026-11-12T17:40:56
+Tiantongyuan Metro Station,"Tiantongyuan Metro Station, Beijing, China",,,,,,,,2026-11-12T17:40:58
+Tiantongyuan North subway station,"Tiantongyuan North subway station, Beijing, China",,,,,,,,2026-11-12T17:41:00
+Tiantongyuan subway station,"Tiantongyuan subway station, Beijing, China",,,,,,,,2026-11-12T17:41:00
+Tibetan Buddhist monastery of Yonghegong,"Tibetan Buddhist monastery of Yonghegong, Beijing, China",,,,,,,,2026-11-12T17:41:01
+Tibetan Buddhist stupa,"Tibetan Buddhist stupa, Beijing, China",,,,,,,,2026-11-12T17:41:02
+Tibetan-style pagoda,"Tibetan-style pagoda, Beijing, China",,,,,,,,2026-11-12T17:41:03
+Tokyo,"Tokyo, Beijing, China",39.9038459,116.7291343,"Mvuke Tokyo, Daji Street, 大台, Beijing Sub-Central Administrative Office Area, Luyuan, Tongzhou District, Beijing, 101160, China",shop,bakery,shop,,2026-11-12T17:41:04
+Tongrentang,"Tongrentang, Beijing, China",39.9962267,116.3769429,"TongRenTang Pharmacy, Sicence Parc South, East Road, 老虎庙, Aoyuncun, Chaoyang District, Beijing, 100191, China",amenity,pharmacy,amenity,,2026-11-12T17:41:06
+Tongzhou,"Tongzhou, Beijing, China",39.9069176,116.6516918,"Tongzhou District, Beijing, China",boundary,administrative,city,,2026-11-12T17:41:07
+Tsinghua University,"Tsinghua University, Beijing, China",40.0022905,116.320963,"Tsinghua University, 30, Shuangqing Road, Dongsheng, Haidian District, Beijing, 100084, China",amenity,university,amenity,,2026-11-12T17:41:08
+Tsinghua universities,"Tsinghua universities, Beijing, China",40.0022905,116.320963,"Tsinghua University, 30, Shuangqing Road, Dongsheng, Haidian District, Beijing, 100084, China",amenity,university,amenity,,2026-11-12T17:41:09
+UCCA Center for Contemporary Art,"UCCA Center for Contemporary Art, Beijing, China",,,,,,,,2026-11-12T17:41:10
+United States,"United States, Beijing, China",39.9531638,116.4601918,"Embassy of the United States of America, 55, 安家楼路, Maizidian, Chaoyang District, Beijing, 100600, China",office,diplomatic,office,,2026-11-12T17:41:11
+WAB,"WAB, Beijing, China",,,,,,,,2026-11-12T17:41:12
+WF Central,"WF Central, Beijing, China",39.9112076,116.4035694,"WF CENTRAL, 王府井西街, 南池子社区, Donghuamen Subdistrict, 首都功能核心区, Dongcheng District, Beijing, 100010, China",shop,mall,shop,,2026-11-12T17:41:13
+Waldorf Astoria,"Waldorf Astoria, Beijing, China",39.9145988,116.4077835,"Waldorf Astoria Beijing, 5-15, Jinyu Hutong, 王府井社区, Donghuamen Subdistrict, 首都功能核心区, Dongcheng District, Beijing, 100006, China",tourism,hotel,tourism,,2026-11-12T17:41:14
+Wanchun Pavilion,"Wanchun Pavilion, Beijing, China",39.9235229,116.3904934,"Pavilion of Everlasting Spring (Wanchun-ting), 景山前街, 银闸社区, Shichahai Subdistrict, 首都功能核心区, Xicheng District, Beijing, 100010, China",amenity,shelter,amenity,,2026-11-12T17:41:15
+Wangfujing Catholic Church,"Wangfujing Catholic Church, Beijing, China",,,,,,,,2026-11-12T17:41:16
+Wangfujing Church,"Wangfujing Church, Beijing, China",39.9159425,116.4059366,"St. Joseph's Wangfujing Cathedral, 74, Wangfujing Street, 韶九社区, Donghuamen Subdistrict, 首都功能核心区, Dongcheng District, Beijing, 100010, China",amenity,place_of_worship,amenity,,2026-11-12T17:41:18
+Wangjing SOHO,"Wangjing SOHO, Beijing, China",,,,,,,,2026-11-12T17:41:19
+Wangjing SOHO towers,"Wangjing SOHO towers, Beijing, China",,,,,,,,2026-11-12T17:41:33
+Wangjing area,"Wangjing area, Beijing, China",,,,,,,,2026-11-12T17:41:34
+Wangjing neighborhood,"Wangjing neighborhood, Beijing, China",39.9946571,116.4647715,"WangJing West 4th Neighborhood, Wangjing, Chaoyang District, Beijing, China",landuse,residential,residential,,2026-11-12T17:41:35
+Weigongcun,"Weigongcun, Beijing, China",39.9563044,116.3171815,"Weigongcun, South Zhongguancun Street, Beixiaguan, Haidian District, Beijing, 100081, China",railway,station,railway,,2026-11-12T17:41:36
+Weigongcun area,"Weigongcun area, Beijing, China",,,,,,,,2026-11-12T17:41:37
+Weiming Lake,"Weiming Lake, Beijing, China",39.9931909,116.3045299,"Weiming Lake, Yanyuan, Haidian District, Beijing, China",water,lake,lake,,2026-11-12T17:41:38
+Wenyu River,"Wenyu River, Beijing, China",39.9359299,116.6385273,"Wenyu River, Tongzhou District, Beijing, China",waterway,river,river,,2026-11-12T17:41:39
+West Church,"West Church, Beijing, China",39.9385442,116.3597722,"Our Lady of Mount Carmel (West Church, Dahoucang Alley, 冠英园社区, Xinjiekou Subdistrict, 首都功能核心区, Xicheng District, Beijing, 100032, China",amenity,place_of_worship,amenity,,2026-11-12T17:41:41
+West Gate,"West Gate, Beijing, China",40.6913405,117.2144195,"West Gate, Great Wall of China, 麻地南沟, Luanping County, Chengde, Hebei, China",shop,ticket,shop,,2026-11-12T17:41:42
+Western Hills,"Western Hills, Beijing, China",39.9754217,116.1861177,"Beijing Western Hills National Forest Park, Haidian District, Beijing, China",leisure,nature_reserve,nature_reserve,,2026-11-12T17:41:43
+Western restaurants,"Western restaurants, Beijing, China",39.8824636,116.4618771,"Western Mahua, 武圣路, Jingsong, Chaoyang District, Beijing, 100122, China",amenity,restaurant,amenity,,2026-11-12T17:42:01
+Western-style café,"Western-style café, Beijing, China",,,,,,,,2026-11-12T17:42:01
+White Dagoba,"White Dagoba, Beijing, China",39.9244219,116.3830226,"White Pagoda, 徒山门街, Shichahai Subdistrict, 首都功能核心区, Xicheng District, Beijing, 100032, China",man_made,tower,man_made,,2026-11-12T17:42:02
+White Pagoda,"White Pagoda, Beijing, China",39.9244219,116.3830226,"White Pagoda, 徒山门街, Shichahai Subdistrict, 首都功能核心区, Xicheng District, Beijing, 100032, China",man_made,tower,man_made,,2026-11-12T17:42:12
+Workers' Stadium,"Workers' Stadium, Beijing, China",39.9323548,116.4442038,"Workers' Stadium, Gongrentiyuchang North Road, Sanlitun, Sanlitun Subdistrict, Chaoyang District, Beijing, 100600, China",railway,station,railway,,2026-11-12T17:42:25
+Wuda,"Wuda, Beijing, China",,,,,,,,2026-11-12T17:42:25
+Wudaok,"Wudaok, Beijing, China",,,,,,,,2026-11-12T17:42:26
+Wudaokou subway station,"Wudaokou subway station, Beijing, China",,,,,,,,2026-11-12T17:42:28
+Wudaokou university district,"Wudaokou university district, Beijing, China",,,,,,,,2026-11-12T17:42:29
+Wudaoying,"Wudaoying, Beijing, China",39.9469886,116.4063623,"Wudaoying Alley, 五道营社区, Andingmen Subdistrict, 首都功能核心区, Dongcheng District, Beijing, 100010, China",highway,living_street,living_street,,2026-11-12T17:42:29
+Wumart,"Wumart, Beijing, China",39.7984254,116.3269494,"Wumart, 京良路, Xihongmen, Daxing District, Beijing, 100076, China",shop,supermarket,shop,,2026-11-12T17:42:31
+Wuyutai Tea Shop,"Wuyutai Tea Shop, Beijing, China",39.9375179,116.4108594,"Wuyutai Tea Shop, North Dongsi Street, 交东社区, Beixinqiao Subdistrict, 首都功能核心区, Dongcheng District, Beijing, 100010, China",shop,tea,shop,,2026-11-12T17:42:32
+Xicheng District,"Xicheng District, Beijing, China",39.9108672,116.3599221,"Xicheng District, Beijing, 100032, China",boundary,administrative,city,,2026-11-12T17:42:34
+Xidan shopping area,"Xidan shopping area, Beijing, China",,,,,,,,2026-11-12T17:42:34
+Xierqi,"Xierqi, Beijing, China",40.0510043,116.3088914,"Xierqi Mingkeyuan Residential Quarter, Qinghe, Haidian District, Beijing, China",landuse,residential,residential,,2026-11-12T17:42:35
+Xin Rong Ji,"Xin Rong Ji, Beijing, China",39.8864877,116.3706164,"中海大吉巷, Taoranting Subdistrict, 首都功能核心区, Xicheng District, Beijing, 100032, China",landuse,retail,retail,,2026-11-12T17:42:36
+Xindong Lu,"Xindong Lu, Beijing, China",39.9328672,116.4440243,"新东路, Sanlitun, Sanlitun Subdistrict, Chaoyang District, Beijing, 100600, China",highway,secondary,secondary,,2026-11-12T17:42:38
+Xindong Road,"Xindong Road, Beijing, China",39.9447136,116.4442327,"Xingdong Road, Zuojiazhuang, Chaoyang District, Beijing, 100027, China",highway,secondary,secondary,,2026-11-12T17:42:42
+Xingfucun neighborhood,"Xingfucun neighborhood, Beijing, China",,,,,,,,2026-11-12T17:42:46
+Xinjiang,"Xinjiang, Beijing, China",40.0871975,116.2703773,"Beijing - Xinjiang Expressway, 李庄子, Shigezhuang, Changping District, Beijing, 100126, China",highway,motorway,motorway,,2026-11-12T17:42:46
+Xinjiang Turpan Restaurant,"Xinjiang Turpan Restaurant, Beijing, China",,,,,,,,2026-11-12T17:42:48
+Xinjiang Uyghur restaurants,"Xinjiang Uyghur restaurants, Beijing, China",,,,,,,,2026-11-12T17:42:49
+Xinjiang restaurants,"Xinjiang restaurants, Beijing, China",39.9204809,116.4110341,"Xinjiang Food, 报房胡同, 多福巷社区, Donghuamen Subdistrict, 首都功能核心区, Dongcheng District, Beijing, 100010, China",amenity,restaurant,amenity,,2026-11-12T17:42:50
+Xinjiekou,"Xinjiekou, Beijing, China",39.9394291,116.3612739,"Xinjiekou, 西直门内大街, 西里四区社区, Xinjiekou Subdistrict, 首都功能核心区, Xicheng District, Beijing, 100032, China",railway,station,railway,,2026-11-12T17:42:51
+Xishiku Cathedral,"Xishiku Cathedral, Beijing, China",,,,,,,,2026-11-12T17:42:52
+Xishiku Catholic Church,"Xishiku Catholic Church, Beijing, China",,,,,,,,2026-11-12T17:43:08
+Xishiku Church,"Xishiku Church, Beijing, China",,,,,,,,2026-11-12T17:43:08
+Xisi,"Xisi, Beijing, China",39.9225455,116.3668145,"Xisi, 阜成门内大街, Financial Street Subdistrict, 首都功能核心区, Xicheng District, Beijing, 100032, China",railway,station,railway,,2026-11-12T17:43:09
+Xisi South Street,"Xisi South Street, Beijing, China",39.9191818,116.3673553,"South Xisi Street, Financial Street Subdistrict, 首都功能核心区, Xicheng District, Beijing, 100032, China",highway,primary,primary,,2026-11-12T17:43:14
+Xizhimen Church,"Xizhimen Church, Beijing, China",,,,,,,,2026-11-12T17:43:14
+Xuanwumen,"Xuanwumen, Beijing, China",39.8983866,116.3680141,"Xuanwumen, Xuanwumen Inner Avenue, Financial Street Subdistrict, 首都功能核心区, Xicheng District, Beijing, 100032, China",railway,station,railway,,2026-11-12T17:43:15
+Xuanwumen Catholic Church,"Xuanwumen Catholic Church, Beijing, China",,,,,,,,2026-11-12T17:43:16
+Xuanwumen Church,"Xuanwumen Church, Beijing, China",,,,,,,,2026-11-12T17:43:17
+Xueyuan Road,"Xueyuan Road, Beijing, China",39.9794302,116.3477728,"Xueyuan Road, Huayuanlu Subdistrict, Haidian District, Beijing, 100083, China",highway,trunk,trunk,,2026-11-12T17:43:19
+Yandai Xiejie,"Yandai Xiejie, Beijing, China",,,,,,,,2026-11-12T17:43:20
+Yansha area,"Yansha area, Beijing, China",39.9585615,116.4535248,"Beijing Huashang Hotel (Sanyuanqiao Yansha Embassy Area Branch), Airport Expressway, Niuwangmiao, Maizidian, Chaoyang District, Beijing, 100016, China",tourism,hotel,tourism,,2026-11-12T17:43:21
+Yinding Bridge,"Yinding Bridge, Beijing, China",39.9376119,116.3871759,"Yinding Bridge, Shichahai, Shichahai Subdistrict, 首都功能核心区, Xicheng District, Beijing, 100032, China",highway,residential,residential,,2026-11-12T17:43:22
+Yongdingmen,"Yongdingmen, Beijing, China",39.8647562,116.3930393,"Outer Yongdingmen, 永定门外大街, 管村社区, Yongdingmenwai Subdistrict, 首都功能核心区, Dongcheng District, Beijing, 100010, China",railway,station,railway,,2026-11-12T17:43:23
+Yonghegong (Lama Temple) subway station,"Yonghegong (Lama Temple) subway station, Beijing, China",,,,,,,,2026-11-12T17:43:24
+Yonghui,"Yonghui, Beijing, China",39.9288976,116.3133675,"Yonghui Superstores, Zizhuyuan South Road, Ganjiakou, Haidian District, Beijing, 100048, China",shop,supermarket,shop,,2026-11-12T17:43:25
+Yosemite,"Yosemite, Beijing, China",40.0746146,116.5131162,"Yosemite Villas B-Section, Konggang, Shunyi District, Beijing, China",landuse,residential,residential,,2026-11-12T17:43:26
+Yuanmingyuan,"Yuanmingyuan, Beijing, China",40.0050249,116.2947969,"Old Summer Palace Park, 28, Haidian District, Beijing, 100084, China",leisure,park,park,,2026-11-12T17:43:27
+Yunnan restaurant,"Yunnan restaurant, Beijing, China",39.9338572,116.4389309,"Yunnan, 21, Gongrentiyuchang North Road, Sanlitun, Sanlitun Subdistrict, Chaoyang District, Beijing, 100020, China",amenity,restaurant,amenity,,2026-11-12T17:43:29
+Yuyuantan,"Yuyuantan, Beijing, China",39.9158092,116.3140323,"Yuyuantan Park, Ganjiakou, Haidian District, Beijing, China",leisure,park,park,,2026-11-12T17:43:29
+Zhangzizhonglu,"Zhangzizhonglu, Beijing, China",,,,,,,,2026-11-12T17:43:31
+Zhao Dai,"Zhao Dai, Beijing, China",39.947818,116.4439527,"Zhao Dai, 19, 新东路, Zuojiazhuang, Chaoyang District, Beijing, 100028, China",amenity,nightclub,amenity,,2026-11-12T17:43:32
+Zhonggu,"Zhonggu, Beijing, China",,,,,,,,2026-11-12T17:43:39
+Zhongguancun East Road,"Zhongguancun East Road, Beijing, China",39.986964,116.3274792,"China Construction Bank, 18, Zhongguin Village East Road, 三才堂, Zhongguancun, Haidian District, Beijing, 100190, China",amenity,bank,amenity,,2026-11-12T17:43:39
+Zhongguancun area,"Zhongguancun area, Beijing, China",,,,,,,,2026-11-12T17:43:40
+Zhonglou,"Zhonglou, Beijing, China",39.9407575,116.3902081,"Zhonglou Wan Hutong, 钟楼湾社区, Andingmen Subdistrict, 首都功能核心区, Dongcheng District, Beijing, 100010, China",highway,service,road,,2026-11-12T17:43:42
+Zhongnanhai,"Zhongnanhai, Beijing, China",39.9135922,116.3794268,"Zhongnanhai, 首都功能核心区, Xicheng District, Beijing, 100032, China",landuse,governmental,governmental,,2026-11-12T17:43:42
+Zhushikou Church,"Zhushikou Church, Beijing, China",39.8895554,116.3918684,"Church of Zhushikou, 129, Qianmen Street, Tianqiao Subdistrict, 首都功能核心区, Xicheng District, Beijing, 100032, China",amenity,place_of_worship,amenity,,2026-11-12T17:43:44
+Zizhuyuan Park,"Zizhuyuan Park, Beijing, China",39.9412059,116.3122747,"Zizhuyuan Park, Zizhuyuan, Haidian District, Beijing, China",leisure,park,park,,2026-11-12T17:43:44
+ancient Drum and Bell Towers,"ancient Drum and Bell Towers, Beijing, China",,,,,,,,2026-11-12T17:43:46
+city,"city, Beijing, China",40.2529874,115.9347849,"Great Wall of China, Liucun, Changping District, Beijing, Hebei, China",highway,path,road,,2026-11-12T17:43:47
+contemporary Chinese restaurant,"contemporary Chinese restaurant, Beijing, China",,,,,,,,2026-11-12T17:43:48
+contemporary Chinese restaurants,"contemporary Chinese restaurants, Beijing, China",,,,,,,,2026-11-12T17:43:49
+formal Hindu temples,"formal Hindu temples, Beijing, China",,,,,,,,2026-11-12T17:43:50
+hutongs,"hutongs, Beijing, China",,,,,,,,2026-11-12T17:43:51
+indie English bookstores,"indie English bookstores, Beijing, China",,,,,,,,2026-11-12T17:43:52
+international Muslim students,"international Muslim students, Beijing, China",,,,,,,,2026-11-12T17:43:53
+local Indian diaspora,"local Indian diaspora, Beijing, China",,,,,,,,2026-11-12T17:43:55
+modern Chinese,"modern Chinese, Beijing, China",,,,,,,,2026-11-12T17:43:59
+modern Chinese dining room,"modern Chinese dining room, Beijing, China",,,,,,,,2026-11-12T17:44:03
+modern Chinese restaurant,"modern Chinese restaurant, Beijing, China",,,,,,,,2026-11-12T17:44:04
+nearest Metro station,"nearest Metro station, Beijing, China",,,,,,,,2026-11-12T17:44:05
+northern China,"northern China, Beijing, China",,,,,,,,2026-11-12T17:44:06
+northwestern China,"northwestern China, Beijing, China",,,,,,,,2026-11-12T17:44:12
+old city,"old city, Beijing, China",,,,,,,,2026-11-12T17:44:13
+upscale Chinese restaurant,"upscale Chinese restaurant, Beijing, China",,,,,,,,2026-11-12T17:44:14
+Guomao Station,"Guomao Station, Beijing, China",39.9070164,116.4556474,"Guomao, East 3rd Ring Road, Beijing Central Business District, Jianwai Subdistrict, Chaoyang District, Beijing, 100022, China",railway,station,railway,,2026-11-12T17:49:44
+Tiantongyuan North Subway Station,"Tiantongyuan North Subway Station, Beijing, China",,,,,,,,2026-11-12T17:49:45
+CBD district,"CBD district, Beijing, China",39.911501,116.4602357,"CITIC Tower, 10, Guanghua Road, Beijing Central Business District, Jianwai Subdistrict, Chaoyang District, Beijing, 100026, China",building,public,building,,2026-11-25T11:38:02
+CCTV building,"CCTV building, Beijing, China",39.9147505,116.4600777,"CCTV Service Building, 朝阳路, Beijing Central Business District, Hujialou, Chaoyang District, Beijing, 100026, China",building,yes,building,,2026-11-25T11:38:03
+Cantonese,"Cantonese, Beijing, China",39.9295073,116.4499445,"Famous Cantonese, Sanlitun South Road, Sanlitun, Sanlitun Subdistrict, Chaoyang District, Beijing, 100600, China",amenity,restaurant,amenity,,2026-11-25T11:38:04
+Chaoyang diplomatic area,"Chaoyang diplomatic area, Beijing, China",,,,,,,,2026-11-25T11:38:05
+Chinese Islam,"Chinese Islam, Beijing, China",,,,,,,,2026-11-25T11:38:07
+Chongwenmen,"Chongwenmen, Beijing, China",39.8997371,116.4119567,"Chongwenmen, Chongwenmen West Avenue, 台基厂社区, Donghuamen Subdistrict, 首都功能核心区, Dongcheng District, Beijing, 100010, China",railway,station,railway,,2026-11-25T11:38:07
+Daxing International Airport,"Daxing International Airport, Beijing, China",39.4973423,116.4123149,"Beijing Daxing International Airport, 66号, 今荣街, Yufa, Daxing District, Beijing, 102602, China",aeroway,aerodrome,aeroway,,2026-11-25T11:38:08
+Drum and Bell Tower area,"Drum and Bell Tower area, Beijing, China",,,,,,,,2026-11-25T11:38:10
+Great Wall at Mutianyu,"Great Wall at Mutianyu, Beijing, China",40.4464394,116.554547,"Great Wall of China, 雁栖镇, Huairou District, Beijing, China",highway,footway,road,,2026-11-25T11:38:10
+Gui Jie,"Gui Jie, Beijing, China",39.8614644,116.6364406,"碧桂园和世界一期, Wenjing, Tongzhou District, Beijing, China",landuse,residential,residential,,2026-11-25T11:38:12
+Guomao area,"Guomao area, Beijing, China",,,,,,,,2026-11-25T11:38:13
+Houhai lake district,"Houhai lake district, Beijing, China",39.9407788,116.3796542,"Houhai Lake, 首都功能核心区, Xicheng District, Beijing, 100032, China",water,lake,lake,,2026-11-25T11:38:14
+Jianguo Road,"Jianguo Road, Beijing, China",39.9069204,116.4634346,"Jianguo Road, Beijing Central Business District, Jianwai Subdistrict, Chaoyang District, Beijing, 100022, China",highway,trunk,trunk,,2026-11-25T11:38:15
+Lake district,"Lake district, Beijing, China",,,,,,,,2026-11-25T11:38:19
+Luckin Coffee,"Luckin Coffee, Beijing, China",40.0019504,116.4007884,"Luckin Coffee, 安立路, 天创世缘, Datun, Chaoyang District, Beijing, 100101, China",amenity,cafe,amenity,,2026-11-25T11:38:19
+National Centre for the Performing Arts,"National Centre for the Performing Arts, Beijing, China",39.903349,116.3835476,"National Centre for the Performing Arts, Shibei Alley, 西交民巷社区, Xichang'anjie Subdistrict, 首都功能核心区, Xicheng District, Beijing, 100032, China",amenity,theatre,amenity,,2026-11-25T11:38:20
+Niujie area,"Niujie area, Beijing, China",,,,,,,,2026-11-25T11:38:21
+Pi village,"Pi village, Beijing, China",39.9872577,116.6293751,"Picun, Beijing, China",place,village,village,,2026-11-25T11:38:25
+Sanlitun district,"Sanlitun district, Beijing, China",39.9367778,116.4446522,"China Merchants Bank, 新东路, Sanlitun, Sanlitun Subdistrict, Chaoyang District, Beijing, 100027, China",amenity,bank,amenity,,2026-11-25T11:38:26
+Shanxi noodle shop,"Shanxi noodle shop, Beijing, China",39.9335669,116.4462246,"Shanxi Noodle Shop, YAXIU West Road, Sanlitun, Sanlitun Subdistrict, Chaoyang District, Beijing, 100600, China",amenity,restaurant,amenity,,2026-11-25T11:38:26
+Shichahai lake area,"Shichahai lake area, Beijing, China",,,,,,,,2026-11-25T11:38:27
+Shuangjing area,"Shuangjing area, Beijing, China",,,,,,,,2026-11-25T11:38:28
+Shunyi District,"Shunyi District, Beijing, China",40.1487504,116.6538745,"Shunyi District, Beijing, China",boundary,administrative,city,,2026-11-25T11:38:30
+Sichuan place,"Sichuan place, Beijing, China",,,,,,,,2026-11-25T11:38:31
+Silk Market,"Silk Market, Beijing, China",39.908119,116.4435002,"Silk Street Market, Jianwai Subdistrict, Chaoyang District, Beijing, China",landuse,retail,retail,,2026-11-25T11:38:32
+Southern Cathedral,"Southern Cathedral, Beijing, China",,,,,,,,2026-11-25T11:38:33
+Taikooli complex,"Taikooli complex, Beijing, China",,,,,,,,2026-11-25T11:38:34
+Taj Pavilion,"Taj Pavilion, Beijing, China",,,,,,,,2026-11-25T11:38:36
+Tea houses,"Tea houses, Beijing, China",,,,,,,,2026-11-25T11:38:36
+Temple Hotel,"Temple Hotel, Beijing, China",39.8883675,116.4329098,"Xi Zhào Si Temple Hotel, 夕照寺中街, 华城社区, Longtan Subdistrict, 首都功能核心区, Dongcheng District, Beijing, 100010, China",tourism,hotel,tourism,,2026-11-25T11:38:38
+Temple of Earth Park,"Temple of Earth Park, Beijing, China",39.9531184,116.4089225,"Temple of Earth Park, 首都功能核心区, Dongcheng District, Beijing, 100010, China",leisure,park,park,,2026-11-25T11:38:39
+Tibetan Buddhist,"Tibetan Buddhist, Beijing, China",,,,,,,,2026-11-25T11:38:40
+Tibetan Buddhist monastery,"Tibetan Buddhist monastery, Beijing, China",,,,,,,,2026-11-25T11:38:41
+Wangfujing shopping street,"Wangfujing shopping street, Beijing, China",,,,,,,,2026-11-25T11:38:42
+Xinjiang restaurant,"Xinjiang restaurant, Beijing, China",39.9805079,116.3683709,"Baron Rozi Restaurant Xinjiang Cuisine, 龙翔路, Huayuanlu Subdistrict, Haidian District, Beijing, 100191, China",amenity,restaurant,amenity,,2026-11-25T11:38:43
+Yunnan place,"Yunnan place, Beijing, China",,,,,,,,2026-11-25T11:38:45
+Zhongguancun district,"Zhongguancun district, Beijing, China",39.9878553,116.3148438,"Zhongguancun District, Yanyuan, Haidian District, Beijing, 100190, China",place,neighbourhood,neighbourhood,,2026-11-25T11:38:45
+modern China,"modern China, Beijing, China",39.9833398,116.4237828,"China Modern Literature Institute, Wenxueguan Lu, 慧忠庵, Xiaoguan, Chaoyang District, Beijing, 100029, China",tourism,museum,tourism,,2026-11-25T11:38:46

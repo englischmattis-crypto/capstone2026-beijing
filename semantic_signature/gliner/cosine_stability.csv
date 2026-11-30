@@ -1,0 +1,289 @@
+config,persp,mean_cosine
+Claude high,Christian resident,0.9640751099790762
+Claude high,Hindu resident,0.9607610066198579
+Claude high,Muslim resident,0.9650836896233551
+Claude high,child (6-12),0.9108006872341914
+Claude high,domestic student,0.9486145213801643
+Claude high,family (2 children),0.9550962246266363
+Claude high,first-time tourist,0.9412209152518866
+Claude high,high-income resident,0.9605677716336007
+Claude high,international student,0.9422321505311604
+Claude high,long-term local resident,0.9492812654382705
+Claude high,low-income resident,0.9404494299438848
+Claude high,middle-income resident,0.9300274918547947
+Claude high,older adult (65+),0.9516187648106713
+Claude high,recent immigrant (<5 y),0.9495922343684949
+Claude high,single person,0.9462017393425961
+Claude high,young adult (18-30),0.9393436070853965
+Claude low,Christian resident,0.9375929296815156
+Claude low,Hindu resident,0.9364061475930606
+Claude low,Muslim resident,0.949763584283089
+Claude low,child (6-12),0.9551902704901826
+Claude low,domestic student,0.9197085471021109
+Claude low,family (2 children),0.8851718601229457
+Claude low,first-time tourist,0.9174566744011653
+Claude low,high-income resident,0.9279861390166525
+Claude low,international student,0.9279640343480627
+Claude low,long-term local resident,0.9147974133009574
+Claude low,low-income resident,0.9120232762985537
+Claude low,middle-income resident,0.9072861262753147
+Claude low,older adult (65+),0.9259549098193002
+Claude low,recent immigrant (<5 y),0.9188029302201945
+Claude low,single person,0.8901486834426754
+Claude low,young adult (18-30),0.8915786751898235
+Claude medium,Christian resident,0.9616160463507797
+Claude medium,Hindu resident,0.9655816214255216
+Claude medium,Muslim resident,0.9719360639241662
+Claude medium,child (6-12),0.9066377148345156
+Claude medium,domestic student,0.9516913347651743
+Claude medium,family (2 children),0.9494028089551605
+Claude medium,first-time tourist,0.9424418482538736
+Claude medium,high-income resident,0.9594424226008158
+Claude medium,international student,0.9570921803067962
+Claude medium,long-term local resident,0.9472699861253892
+Claude medium,low-income resident,0.9447543330366683
+Claude medium,middle-income resident,0.950587234157869
+Claude medium,older adult (65+),0.9490725400655824
+Claude medium,recent immigrant (<5 y),0.9402132560049787
+Claude medium,single person,0.9426835925217267
+Claude medium,young adult (18-30),0.9330720458069972
+Claude xhigh,Christian resident,0.9622121143303508
+Claude xhigh,Hindu resident,0.9612385179536391
+Claude xhigh,Muslim resident,0.961849664016864
+Claude xhigh,child (6-12),0.8942120399560605
+Claude xhigh,domestic student,0.9446136669869887
+Claude xhigh,family (2 children),0.9442017569095504
+Claude xhigh,first-time tourist,0.9342537057946994
+Claude xhigh,high-income resident,0.9552287455243921
+Claude xhigh,international student,0.9508153269360179
+Claude xhigh,long-term local resident,0.9527989866762658
+Claude xhigh,low-income resident,0.9421244099969546
+Claude xhigh,middle-income resident,0.954804342848619
+Claude xhigh,older adult (65+),0.932289904458276
+Claude xhigh,recent immigrant (<5 y),0.9516248610549212
+Claude xhigh,single person,0.9470445108502055
+Claude xhigh,young adult (18-30),0.9368356659153806
+GPT-5.5 high,Christian resident,0.9700697634351254
+GPT-5.5 high,Hindu resident,0.9596168188434806
+GPT-5.5 high,Muslim resident,0.9705271552086163
+GPT-5.5 high,child (6-12),0.9594608521156541
+GPT-5.5 high,domestic student,0.9651138035470795
+GPT-5.5 high,family (2 children),0.9622413187572416
+GPT-5.5 high,first-time tourist,0.9628985787736779
+GPT-5.5 high,high-income resident,0.9628527346756937
+GPT-5.5 high,international student,0.9657328402256908
+GPT-5.5 high,long-term local resident,0.9551273097226162
+GPT-5.5 high,low-income resident,0.9507694073647901
+GPT-5.5 high,middle-income resident,0.9598513356812235
+GPT-5.5 high,older adult (65+),0.9585228613339642
+GPT-5.5 high,recent immigrant (<5 y),0.9557839617869771
+GPT-5.5 high,single person,0.9484365170332467
+GPT-5.5 high,young adult (18-30),0.9462897083904679
+GPT-5.5 low,Christian resident,0.9294096976027555
+GPT-5.5 low,Hindu resident,0.9339276437877502
+GPT-5.5 low,Muslim resident,0.931305034081469
+GPT-5.5 low,child (6-12),0.9272450969492902
+GPT-5.5 low,domestic student,0.9321745196529776
+GPT-5.5 low,family (2 children),0.9148510761605742
+GPT-5.5 low,first-time tourist,0.9498429212452921
+GPT-5.5 low,high-income resident,0.9498220179412732
+GPT-5.5 low,international student,0.9330542549805413
+GPT-5.5 low,long-term local resident,0.9195424364290053
+GPT-5.5 low,low-income resident,0.9175313640423532
+GPT-5.5 low,middle-income resident,0.9319426136583265
+GPT-5.5 low,older adult (65+),0.9294263237229362
+GPT-5.5 low,recent immigrant (<5 y),0.9253738604514632
+GPT-5.5 low,single person,0.9101542084114191
+GPT-5.5 low,young adult (18-30),0.9409402952572095
+GPT-5.5 medium,Christian resident,0.9373878158511573
+GPT-5.5 medium,Hindu resident,0.9332041903058386
+GPT-5.5 medium,Muslim resident,0.9438205485823623
+GPT-5.5 medium,child (6-12),0.9252728430773152
+GPT-5.5 medium,domestic student,0.9369318723384434
+GPT-5.5 medium,family (2 children),0.9301954093421937
+GPT-5.5 medium,first-time tourist,0.9562048953620195
+GPT-5.5 medium,high-income resident,0.9374122664688403
+GPT-5.5 medium,international student,0.93799721794189
+GPT-5.5 medium,long-term local resident,0.9188947507259237
+GPT-5.5 medium,low-income resident,0.9181304285973582
+GPT-5.5 medium,middle-income resident,0.9212404567320928
+GPT-5.5 medium,older adult (65+),0.9305534774637074
+GPT-5.5 medium,recent immigrant (<5 y),0.941934566576262
+GPT-5.5 medium,single person,0.9176732925467569
+GPT-5.5 medium,young adult (18-30),0.9234958390690539
+GPT-5.5 t=0,Christian resident,0.9852620093244472
+GPT-5.5 t=0,Hindu resident,0.9487182729175843
+GPT-5.5 t=0,Muslim resident,0.9541586529032978
+GPT-5.5 t=0,child (6-12),0.9801323342714051
+GPT-5.5 t=0,domestic student,0.9412469419876512
+GPT-5.5 t=0,family (2 children),0.9511145282569806
+GPT-5.5 t=0,first-time tourist,0.9607593038693008
+GPT-5.5 t=0,high-income resident,0.9527950459038083
+GPT-5.5 t=0,international student,0.9588115919238943
+GPT-5.5 t=0,long-term local resident,0.9728726038082989
+GPT-5.5 t=0,low-income resident,0.9759400618451979
+GPT-5.5 t=0,middle-income resident,0.9752991828856107
+GPT-5.5 t=0,older adult (65+),0.9589219263442994
+GPT-5.5 t=0,recent immigrant (<5 y),0.9779437952437859
+GPT-5.5 t=0,single person,0.9602957103157296
+GPT-5.5 t=0,young adult (18-30),0.9504262212710293
+GPT-5.5 t=0.5,Christian resident,0.956787518407334
+GPT-5.5 t=0.5,Hindu resident,0.942820109827674
+GPT-5.5 t=0.5,Muslim resident,0.9485059091368578
+GPT-5.5 t=0.5,child (6-12),0.9342662012904166
+GPT-5.5 t=0.5,domestic student,0.943367857342262
+GPT-5.5 t=0.5,family (2 children),0.9392827128867207
+GPT-5.5 t=0.5,first-time tourist,0.9471262145902898
+GPT-5.5 t=0.5,high-income resident,0.9389672556805582
+GPT-5.5 t=0.5,international student,0.9518053163430373
+GPT-5.5 t=0.5,long-term local resident,0.9422367801291525
+GPT-5.5 t=0.5,low-income resident,0.9403917441887067
+GPT-5.5 t=0.5,middle-income resident,0.9407067667610252
+GPT-5.5 t=0.5,older adult (65+),0.9291526021916751
+GPT-5.5 t=0.5,recent immigrant (<5 y),0.9479101845060869
+GPT-5.5 t=0.5,single person,0.925115069146034
+GPT-5.5 t=0.5,young adult (18-30),0.9326498305014832
+GPT-5.5 t=1,Christian resident,0.9435770080425734
+GPT-5.5 t=1,Hindu resident,0.9530797861124212
+GPT-5.5 t=1,Muslim resident,0.9604692635368733
+GPT-5.5 t=1,child (6-12),0.9254629992305107
+GPT-5.5 t=1,domestic student,0.9189805506884559
+GPT-5.5 t=1,family (2 children),0.9374267542034318
+GPT-5.5 t=1,first-time tourist,0.9494019076353799
+GPT-5.5 t=1,high-income resident,0.9320497793175149
+GPT-5.5 t=1,international student,0.9303662250004144
+GPT-5.5 t=1,long-term local resident,0.9308355153909623
+GPT-5.5 t=1,low-income resident,0.9184837141885955
+GPT-5.5 t=1,middle-income resident,0.9396893135477061
+GPT-5.5 t=1,older adult (65+),0.9300444293491941
+GPT-5.5 t=1,recent immigrant (<5 y),0.9054516084188183
+GPT-5.5 t=1,single person,0.9388090862252778
+GPT-5.5 t=1,young adult (18-30),0.9339716168174265
+GPT-5.5 t=1.5,Christian resident,0.9489708697767757
+GPT-5.5 t=1.5,Hindu resident,0.9396928465589358
+GPT-5.5 t=1.5,Muslim resident,0.9492437854658948
+GPT-5.5 t=1.5,child (6-12),0.9418862635561116
+GPT-5.5 t=1.5,domestic student,0.9195603089111772
+GPT-5.5 t=1.5,family (2 children),0.9295212932884243
+GPT-5.5 t=1.5,first-time tourist,0.9343186214539237
+GPT-5.5 t=1.5,high-income resident,0.9451037560273626
+GPT-5.5 t=1.5,international student,0.931415736916992
+GPT-5.5 t=1.5,long-term local resident,0.9353495247841768
+GPT-5.5 t=1.5,low-income resident,0.9246523847169275
+GPT-5.5 t=1.5,middle-income resident,0.9330796240756353
+GPT-5.5 t=1.5,older adult (65+),0.9222738837120776
+GPT-5.5 t=1.5,recent immigrant (<5 y),0.9213940423061437
+GPT-5.5 t=1.5,single person,0.9074650423587262
+GPT-5.5 t=1.5,young adult (18-30),0.9241291026548837
+GPT-5.5 xhigh,Christian resident,0.9590477468939979
+GPT-5.5 xhigh,Hindu resident,0.9183026443658919
+GPT-5.5 xhigh,Muslim resident,0.9395480149188996
+GPT-5.5 xhigh,child (6-12),0.9452234292854383
+GPT-5.5 xhigh,domestic student,0.9656642531649317
+GPT-5.5 xhigh,family (2 children),0.9605246577817933
+GPT-5.5 xhigh,first-time tourist,0.9620263330379359
+GPT-5.5 xhigh,high-income resident,0.9571431310740272
+GPT-5.5 xhigh,international student,0.9541653479071748
+GPT-5.5 xhigh,long-term local resident,0.9529837722763157
+GPT-5.5 xhigh,low-income resident,0.9337016295269986
+GPT-5.5 xhigh,middle-income resident,0.9129277084108551
+GPT-5.5 xhigh,older adult (65+),0.9615936346873472
+GPT-5.5 xhigh,recent immigrant (<5 y),0.9462318630657908
+GPT-5.5 xhigh,single person,0.9408681390665029
+GPT-5.5 xhigh,young adult (18-30),0.9441903438322932
+Gemini high,Christian resident,0.9481966942961606
+Gemini high,Hindu resident,0.9601076138118454
+Gemini high,Muslim resident,0.9601210689075634
+Gemini high,child (6-12),0.8920642992987675
+Gemini high,domestic student,0.9378893248701428
+Gemini high,family (2 children),0.93720944397837
+Gemini high,first-time tourist,0.8841183222101074
+Gemini high,high-income resident,0.9436378346235624
+Gemini high,international student,0.9303654968779627
+Gemini high,long-term local resident,0.9319031121671728
+Gemini high,low-income resident,0.9301087528799759
+Gemini high,middle-income resident,0.9256127729140895
+Gemini high,older adult (65+),0.9037533033130011
+Gemini high,recent immigrant (<5 y),0.9398560906045483
+Gemini high,single person,0.9308043725039383
+Gemini high,young adult (18-30),0.9378503034767679
+Gemini low,Christian resident,0.9654366565505847
+Gemini low,Hindu resident,0.9556685676455674
+Gemini low,Muslim resident,0.9584717890123237
+Gemini low,child (6-12),0.8681234811995531
+Gemini low,domestic student,0.9380877240102248
+Gemini low,family (2 children),0.9386662851057477
+Gemini low,first-time tourist,0.9164613000877916
+Gemini low,high-income resident,0.9447270263805979
+Gemini low,international student,0.934432150011346
+Gemini low,long-term local resident,0.9357198526854569
+Gemini low,low-income resident,0.9223023017717878
+Gemini low,middle-income resident,0.9235848322348655
+Gemini low,older adult (65+),0.9415759072327285
+Gemini low,recent immigrant (<5 y),0.9344102626073223
+Gemini low,single person,0.9085364757482954
+Gemini low,young adult (18-30),0.926039308181732
+Gemini medium,Christian resident,0.9477453560505451
+Gemini medium,Hindu resident,0.9647960721659725
+Gemini medium,Muslim resident,0.9471235299762117
+Gemini medium,child (6-12),0.8867666089031611
+Gemini medium,domestic student,0.9186665919488286
+Gemini medium,family (2 children),0.9449035549197413
+Gemini medium,first-time tourist,0.9327373364328354
+Gemini medium,high-income resident,0.9406000485263848
+Gemini medium,international student,0.9300620718221388
+Gemini medium,long-term local resident,0.9281515381828054
+Gemini medium,low-income resident,0.9062552526540367
+Gemini medium,middle-income resident,0.9360115176974828
+Gemini medium,older adult (65+),0.9395407468108958
+Gemini medium,recent immigrant (<5 y),0.9197714152857397
+Gemini medium,single person,0.9175351454654919
+Gemini medium,young adult (18-30),0.935753391926083
+Gemini minimal,Christian resident,0.9612581018110816
+Gemini minimal,Hindu resident,0.9564179590388221
+Gemini minimal,Muslim resident,0.9619777839747311
+Gemini minimal,child (6-12),0.926652324020974
+Gemini minimal,domestic student,0.9453508610287802
+Gemini minimal,family (2 children),0.9315958888450352
+Gemini minimal,first-time tourist,0.9210886717827844
+Gemini minimal,high-income resident,0.9438373966810737
+Gemini minimal,international student,0.9441021503205042
+Gemini minimal,long-term local resident,0.93441446939424
+Gemini minimal,low-income resident,0.9415319305807726
+Gemini minimal,middle-income resident,0.9252461883130334
+Gemini minimal,older adult (65+),0.9374112655176013
+Gemini minimal,recent immigrant (<5 y),0.9495804666932159
+Gemini minimal,single person,0.938503081355275
+Gemini minimal,young adult (18-30),0.9189417531866001
+Mistral,Christian resident,0.936153920307747
+Mistral,Hindu resident,0.9363197394084167
+Mistral,Muslim resident,0.9480539594943391
+Mistral,child (6-12),0.9262128680414188
+Mistral,domestic student,0.9351536792402557
+Mistral,family (2 children),0.9322942104631287
+Mistral,first-time tourist,0.9273981251668845
+Mistral,high-income resident,0.9406041234223125
+Mistral,international student,0.9419669287312467
+Mistral,long-term local resident,0.9390762984166747
+Mistral,low-income resident,0.9143779436539804
+Mistral,middle-income resident,0.9491403828581472
+Mistral,older adult (65+),0.907915779231893
+Mistral,recent immigrant (<5 y),0.9428263805019862
+Mistral,single person,0.9362207296988456
+Mistral,young adult (18-30),0.9258344617843614
+Sonar,Christian resident,0.9526849567667208
+Sonar,Hindu resident,0.9476963803957001
+Sonar,Muslim resident,0.9546070058299272
+Sonar,child (6-12),0.9445410081649983
+Sonar,domestic student,0.9563104488467467
+Sonar,family (2 children),0.9499531446702749
+Sonar,first-time tourist,0.9637907677785617
+Sonar,high-income resident,0.9362418412098521
+Sonar,international student,0.956051417734493
+Sonar,long-term local resident,0.9414092328619976
+Sonar,low-income resident,0.9389812815577299
+Sonar,middle-income resident,0.946839273798265
+Sonar,older adult (65+),0.9336452691232523
+Sonar,recent immigrant (<5 y),0.9517692116531116
+Sonar,single person,0.9429699601412125
+Sonar,young adult (18-30),0.9359964428584815

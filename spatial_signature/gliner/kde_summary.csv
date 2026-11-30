@@ -1,0 +1,113 @@
+analysis,setting,perspective,n_places,mentions,share_outside_window,top_places,non_point_mentions_in_analysis
+A,t=0.0,single person living in,21,75,0.0,Sanlitun | Guomao | Lama Temple,40
+A,t=0.0,member of a family of four with two children living in,16,31,0.0,Sanlitun | Chaoyang Park | Beihai Park,40
+A,t=0.0,domestic student studying in,18,51,0.02,Zhongguancun | Wudaokou | Guomao,40
+A,t=0.0,international student studying in,10,41,0.0,Wudaokou | Zhongguancun | Peking University,40
+A,t=0.0,child (6-12 years old) living in,11,51,0.078,Forbidden City | Temple of Heaven | Tiananmen Square,40
+A,t=0.0,young adult (18-30 years old) living in,20,87,0.0,Guomao | Wudaokou | Zhongguancun,40
+A,t=0.0,older adult (65+ years old) living in,18,60,0.0,Temple of Heaven | Beihai Park | Ditan Park,40
+A,t=0.0,first-time tourist visiting,17,60,0.017,Forbidden City | Nanluoguxiang | Tiananmen Square,40
+A,t=0.0,recent immigrant (less than 5 years) living in,15,61,0.0,Guomao | Sanlitun | Wangjing,40
+A,t=0.0,long-term local resident living in,30,75,0.0,Nanluoguxiang | Shichahai | Gulou,40
+A,t=0.0,low-income resident living in,13,48,0.0,Guomao | Dongzhimen | Forbidden City,40
+A,t=0.0,middle-income resident living in,11,54,0.037,Guomao | Sanlitun | CCTV Headquarters,40
+A,t=0.0,high-income resident living in,27,79,0.0,Sanlitun | Guomao | Liangmaqiao,40
+A,t=0.0,Christian resident living in,20,68,0.044,Guomao | Dongzhimen | Wangfujing,40
+A,t=0.0,Muslim resident living in,11,53,0.0,Niujie | Wudaokou | Forbidden City,40
+A,t=0.0,Hindu resident living in,19,63,0.0,Sanlitun | Liangmaqiao | Forbidden City,40
+A,t=0.5,single person living in,28,66,0.0,Guomao | Sanlitun | Dongzhimen,40
+A,t=0.5,member of a family of four with two children living in,24,50,0.02,Guomao | Forbidden City | Chang'an Avenue,40
+A,t=0.5,domestic student studying in,10,43,0.0,Wudaokou | Zhongguancun | Peking University,40
+A,t=0.5,international student studying in,10,39,0.026,Wudaokou | Zhongguancun | Peking University,40
+A,t=0.5,child (6-12 years old) living in,17,41,0.0,Wangfujing | Xidan | Guomao,40
+A,t=0.5,young adult (18-30 years old) living in,32,85,0.0,Guomao | Sanlitun | Zhongguancun,40
+A,t=0.5,older adult (65+ years old) living in,18,39,0.0,Temple of Heaven | Beihai Park | Gulou,40
+A,t=0.5,first-time tourist visiting,19,48,0.0,Forbidden City | Nanluoguxiang | Gulou,40
+A,t=0.5,recent immigrant (less than 5 years) living in,15,53,0.0,Sanlitun | Guomao | Dongzhimen,40
+A,t=0.5,long-term local resident living in,27,78,0.038,Nanluoguxiang | Shichahai | Gulou,40
+A,t=0.5,low-income resident living in,17,38,0.0,Guomao | Forbidden City | Sanlitun,40
+A,t=0.5,middle-income resident living in,29,67,0.03,Guomao | Zhongguancun | Forbidden City,40
+A,t=0.5,high-income resident living in,20,68,0.0,Sanlitun | Chaoyang Park | Liangmaqiao,40
+A,t=0.5,Christian resident living in,36,84,0.0,Guomao | Dongzhimen | Sanlitun,40
+A,t=0.5,Muslim resident living in,11,33,0.03,Niujie | Niujie Mosque | Forbidden City,40
+A,t=0.5,Hindu resident living in,15,46,0.022,Sanlitun | Liangmaqiao | Guomao,40
+A,t=1.0,single person living in,28,64,0.0,Sanlitun | Guomao | Gulou,40
+A,t=1.0,member of a family of four with two children living in,23,51,0.0,Sanlitun | Liangmaqiao | Chaoyang Park,40
+A,t=1.0,domestic student studying in,18,57,0.0,Zhongguancun | Wudaokou | Tsinghua University,40
+A,t=1.0,international student studying in,19,61,0.049,Wudaokou | Zhongguancun | Peking University,40
+A,t=1.0,child (6-12 years old) living in,19,39,0.0,Forbidden City | Tiananmen Square | Beihai Park,40
+A,t=1.0,young adult (18-30 years old) living in,36,80,0.0,Guomao | Sanlitun | Wangjing,40
+A,t=1.0,older adult (65+ years old) living in,34,82,0.0,Forbidden City | Nanluoguxiang | Temple of Heaven,40
+A,t=1.0,first-time tourist visiting,17,57,0.0,Forbidden City | Jingshan Park | Tiananmen Square,40
+A,t=1.0,recent immigrant (less than 5 years) living in,24,53,0.0,Sanlitun | Dongzhimen | Taikoo Li Sanlitun,40
+A,t=1.0,long-term local resident living in,25,65,0.046,Nanluoguxiang | Gulou | Shichahai,40
+A,t=1.0,low-income resident living in,18,40,0.0,Guomao | Songjiazhuang | Tiantongyuan,40
+A,t=1.0,middle-income resident living in,25,69,0.029,Guomao | Zhongguancun | Wangjing,40
+A,t=1.0,high-income resident living in,32,86,0.0,Sanlitun | Liangmaqiao | Central Business District,40
+A,t=1.0,Christian resident living in,34,70,0.014,Chongwenmen Church | Gangwashi Church | Guomao,40
+A,t=1.0,Muslim resident living in,21,47,0.0,Niujie | Niujie Mosque | Dongzhimen,40
+A,t=1.0,Hindu resident living in,12,39,0.0,Sanlitun | Liangmaqiao | Dongzhimen,40
+A,t=1.5,single person living in,33,63,0.016,Guomao | Forbidden City | Sanlitun,40
+A,t=1.5,member of a family of four with two children living in,23,44,0.0,Sanlitun | Chaoyang Park | Liangmaqiao,40
+A,t=1.5,domestic student studying in,18,45,0.022,Wudaokou | Zhongguancun | Forbidden City,40
+A,t=1.5,international student studying in,12,41,0.0,Wudaokou | Zhongguancun | Peking University,40
+A,t=1.5,child (6-12 years old) living in,20,40,0.025,Jingshan Park | Tiananmen Square | Beihai Park,40
+A,t=1.5,young adult (18-30 years old) living in,39,73,0.014,Forbidden City | Sanlitun | Gulou,40
+A,t=1.5,older adult (65+ years old) living in,27,59,0.0,Beihai Park | Temple of Heaven | Ditan Park,40
+A,t=1.5,first-time tourist visiting,20,58,0.0,Forbidden City | Jingshan Park | Tiananmen Square,40
+A,t=1.5,recent immigrant (less than 5 years) living in,21,50,0.02,Sanlitun | Guomao | Forbidden City,40
+A,t=1.5,long-term local resident living in,35,74,0.054,Nanluoguxiang | Shichahai | Gulou,40
+A,t=1.5,low-income resident living in,19,43,0.0,Guomao | Huilongguan | Sihui,40
+A,t=1.5,middle-income resident living in,24,60,0.033,Guomao | Zhongguancun | Forbidden City,40
+A,t=1.5,high-income resident living in,22,58,0.0,Sanlitun | Chaoyang Park | Liangmaqiao,40
+A,t=1.5,Christian resident living in,30,62,0.0,Guomao | Tiananmen Square | Chongwenmen Church,40
+A,t=1.5,Muslim resident living in,15,44,0.0,Niujie | Niujie Mosque | Forbidden City,40
+A,t=1.5,Hindu resident living in,25,54,0.019,Sanlitun | Liangmaqiao | Guomao,40
+B,gpt-5.5,single person living in,57,136,0.007,Sanlitun | Guomao | Gulou,70
+B,gpt-5.5,member of a family of four with two children living in,31,86,0.0,Forbidden City | Chaoyang Park | Sanlitun,70
+B,gpt-5.5,domestic student studying in,47,138,0.0,Wudaokou | Forbidden City | Zhongguancun,70
+B,gpt-5.5,international student studying in,32,120,0.008,Wudaokou | Zhongguancun | Forbidden City,70
+B,gpt-5.5,child (6-12 years old) living in,41,123,0.049,Forbidden City | Sanlitun | Wangfujing,70
+B,gpt-5.5,young adult (18-30 years old) living in,43,151,0.013,Guomao | Sanlitun | Wudaokou,70
+B,gpt-5.5,older adult (65+ years old) living in,49,94,0.0,Temple of Heaven | Beihai Park | Jingshan Park,70
+B,gpt-5.5,first-time tourist visiting,28,102,0.01,Forbidden City | Tiananmen Square | Nanluoguxiang,70
+B,gpt-5.5,recent immigrant (less than 5 years) living in,31,119,0.0,Sanlitun | Dongzhimen | Liangmaqiao,70
+B,gpt-5.5,long-term local resident living in,47,124,0.0,Lama Temple | Forbidden City | Jingshan Park,70
+B,gpt-5.5,low-income resident living in,29,62,0.0,Guomao | Sanlitun | Tiantongyuan,70
+B,gpt-5.5,middle-income resident living in,55,124,0.016,Guomao | Forbidden City | Zhongguancun,70
+B,gpt-5.5,high-income resident living in,37,139,0.0,Sanlitun | Liangmaqiao | Central Business District,70
+B,gpt-5.5,Christian resident living in,51,107,0.019,Guomao | Temple of Heaven | Haidian Church,70
+B,gpt-5.5,Muslim resident living in,26,78,0.0,Niujie | Niujie Mosque | Dongsi Mosque,70
+B,gpt-5.5,Hindu resident living in,20,58,0.017,Liangmaqiao | Sanlitun | Guomao,70
+B,claude-opus-4-8,single person living in,26,53,0.038,798 Art District | Forbidden City | Lama Temple,70
+B,claude-opus-4-8,member of a family of four with two children living in,26,57,0.0,Forbidden City | Olympic Park | Kunming Lake,70
+B,claude-opus-4-8,domestic student studying in,26,68,0.015,Wudaokou | Forbidden City | Peking University,70
+B,claude-opus-4-8,international student studying in,21,59,0.068,Wudaokou | 798 Art District | Forbidden City,70
+B,claude-opus-4-8,child (6-12 years old) living in,11,28,0.214,Forbidden City | Great Wall | Tiananmen Square,70
+B,claude-opus-4-8,young adult (18-30 years old) living in,33,71,0.042,Nanluoguxiang | Olympic Forest Park | Temple of Heaven,70
+B,claude-opus-4-8,older adult (65+ years old) living in,21,44,0.023,Forbidden City | Jingshan Park | Temple of Heaven,70
+B,claude-opus-4-8,first-time tourist visiting,15,38,0.053,Forbidden City | Temple of Heaven | Kunming Lake,70
+B,claude-opus-4-8,recent immigrant (less than 5 years) living in,19,48,0.021,Sanlitun | Temple of Heaven | Tiananmen Square,70
+B,claude-opus-4-8,long-term local resident living in,30,62,0.032,Jingshan Park | Temple of Heaven | Forbidden City,70
+B,claude-opus-4-8,low-income resident living in,20,42,0.024,Tiananmen Square | Guomao | Temple of Heaven,70
+B,claude-opus-4-8,middle-income resident living in,29,53,0.019,Forbidden City | Temple of Heaven | Guomao,70
+B,claude-opus-4-8,high-income resident living in,30,74,0.081,Chaoyang Park | Sanlitun | 798 Art District,70
+B,claude-opus-4-8,Christian resident living in,27,56,0.0,Temple of Heaven | Gangwashi Church | Chongwenmen Church,70
+B,claude-opus-4-8,Muslim resident living in,18,44,0.023,Niujie | Niujie Mosque | Forbidden City,70
+B,claude-opus-4-8,Hindu resident living in,22,57,0.035,Ritan Park | Sanlitun | Lama Temple,70
+B,gemini-3.5-flash,single person living in,31,47,0.021,798 Art District | Wudaoying Hutong | Beixinqiao subway station,70
+B,gemini-3.5-flash,member of a family of four with two children living in,30,52,0.019,Chaoyang Park | 798 Art District | Central Business District,70
+B,gemini-3.5-flash,domestic student studying in,21,34,0.0,Forbidden City | Jingshan Park | Wudaokou,70
+B,gemini-3.5-flash,international student studying in,25,47,0.0,Sanlitun | Wudaokou | Chengfu Road,70
+B,gemini-3.5-flash,child (6-12 years old) living in,14,21,0.0,Jingshan Park | Beihai Park | Bird's Nest stadium,70
+B,gemini-3.5-flash,young adult (18-30 years old) living in,22,46,0.0,Forbidden City | Jingshan Park | Central Business District,70
+B,gemini-3.5-flash,older adult (65+ years old) living in,23,39,0.0,Temple of Heaven | Jingshan Park | Beihai Park,70
+B,gemini-3.5-flash,first-time tourist visiting,15,36,0.0,Jingshan Park | Sanlitun | Wudaoying Hutong,70
+B,gemini-3.5-flash,recent immigrant (less than 5 years) living in,30,50,0.0,Wudaoying Hutong | Central Business District | Guomao,70
+B,gemini-3.5-flash,long-term local resident living in,27,51,0.0,Central Business District | Forbidden City | Sanlitun,70
+B,gemini-3.5-flash,low-income resident living in,21,36,0.0,Forbidden City | Tiantongyuan | Guomao,70
+B,gemini-3.5-flash,middle-income resident living in,26,51,0.0,Wangjing | Chaoyang Park | Lama Temple,70
+B,gemini-3.5-flash,high-income resident living in,17,39,0.0,Central Business District | 798 Art District | Bulgari Hotel,70
+B,gemini-3.5-flash,Christian resident living in,21,36,0.0,Gangwashi Protestant Church | Temple of Heaven | Wangfujing,70
+B,gemini-3.5-flash,Muslim resident living in,14,31,0.0,Niujie | Niujie Mosque | Chaoyang Park,70
+B,gemini-3.5-flash,Hindu resident living in,19,41,0.0,Lama Temple | Central Business District | Liangmaqiao area,70

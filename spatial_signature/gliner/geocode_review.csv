@@ -1,0 +1,237 @@
+place,check,lat,lon,display_name,mentions
+Chaoyang,"district (large area, no point)",39.9204498,116.4369109,"Chaoyang District, Beijing, China",225.0
+Haidian,"district (large area, no point)",39.9580718,116.292405,"Haidian District, Beijing, China",206.0
+Chaoyang District,"district (large area, no point)",39.9204498,116.4369109,"Chaoyang District, Beijing, China",103.0
+Dongcheng,"district (large area, no point)",39.9269012,116.4100395,"Dongcheng District, Beijing, 100010, China",91.0
+Xicheng,"district (large area, no point)",39.9108672,116.3599221,"Xicheng District, Beijing, 100032, China",54.0
+Dongcheng District,"district (large area, no point)",39.9269012,116.4100395,"Dongcheng District, Beijing, 100010, China",47.0
+Tongzhou,"district (large area, no point)",39.9069176,116.6516918,"Tongzhou District, Beijing, China",44.0
+Xicheng District,"district (large area, no point)",39.9108672,116.3599221,"Xicheng District, Beijing, 100032, China",39.0
+Haidian District,"district (large area, no point)",39.9580718,116.292405,"Haidian District, Beijing, China",38.0
+Shunyi,"district (large area, no point)",40.1487504,116.6538745,"Shunyi District, Beijing, China",32.0
+Changping,"district (large area, no point)",40.2196456,116.2250912,"Changping District, Beijing, China",30.0
+Daxing,"district (large area, no point)",39.725413,116.3354417,"Daxing District, Beijing, China",29.0
+Fengtai,"district (large area, no point)",39.8571176,116.2804172,"Fengtai District, Beijing, China",28.0
+India,foreign place (matched an embassy),39.9520741,116.4609898,"Embassy of India, Tianze Road, 五里沟, Maizidian, Chaoyang District, Beijing, 100016, China",27.0
+Lanzhou,not found,,,excluded from KDE,23.0
+Singapore,foreign place (matched an embassy),39.9099267,116.4381055,"Singapore Embassy, Jianhua Street, Jianwai Subdistrict, Chaoyang District, Beijing, 100004, China",11.0
+Taikoo Li shopping complex,not found,,,,9.0
+Fangshan,"district (large area, no point)",39.7467162,116.1370192,"Fangshan District, Beijing, China",9.0
+Indian Embassy,not found,,,,7.0
+Mutianyu section,not found,,,,7.0
+Sanlitun area,not found,,,,6.0
+Shijingshan,"district (large area, no point)",39.9046102,116.216797,"Shijingshan District, Beijing, China",6.0
+Central Park,not found,,,excluded from KDE,6.0
+city,not found,,,excluded from KDE,5.0
+Da Dong,not found,,,excluded from KDE,4.0
+Shanghai,outside Beijing,39.6156386,116.7507379,"Beijing-Shanghai Expressway, Langfang Economic and Technological Development Area, Guangyang District, Langfang, Hebei, China",4.0
+Nepal,foreign place (matched an embassy),39.943436,116.444965,"Embassy of Nepal, Santilun West Sixth Street, Sanlitun Subdistrict, Chaoyang District, Beijing, 100027, China",4.0
+Europe,not found,,,excluded from KDE,3.0
+Delhi,not found,,,,3.0
+Beijings,not found,,,,3.0
+Houhai lakes,not found,,,,3.0
+Hindu temple,not found,,,,3.0
+Korean barbecue joints,not found,,,,3.0
+Southeast Asia,not found,,,,3.0
+Sheng Yong Xing,not found,,,excluded from KDE,3.0
+Xuanwumen Church,not found,,,,3.0
+Niujie Muslim Supermarket,not found,,,,3.0
+Meituan,not found,,,,3.0
+Jiankou,not found,,,,3.0
+Fortune Heights,not found,,,,3.0
+East Cathedral,not found,,,,3.0
+Fangjia Hutongs,not found,,,,3.0
+Ganges Indian Restaurant,not found,,,,3.0
+Dongzhimen Mosque,not found,,,,3.0
+Boya Pagoda,not found,,,,3.0
+Wangjing area,not found,,,,3.0
+northern China,not found,,,,3.0
+Hui,not found,,,excluded from KDE,2.0
+Lido area,not found,,,,2.0
+Kuala Lumpur,not found,,,,2.0
+Jubaoyuan,not found,,,,2.0
+Ox Street,not found,,,,2.0
+Sanlitun-area,not found,,,,2.0
+Place,not found,,,,2.0
+Xinjiang,not found,,,excluded from KDE,2.0
+North Cathedral,not found,,,,2.0
+Siberia,not found,,,,2.0
+Taikoo Li mall,not found,,,,2.0
+Tiantongyuan subway station,not found,,,,2.0
+Tiantongyuan North subway station,not found,,,,2.0
+Nali Patio,not found,,,,2.0
+Shichahai lakes,not found,,,,2.0
+Houhai lake area,not found,,,,2.0
+European bistros,not found,,,,2.0
+Ele.me,not found,,,,2.0
+Christian faith,not found,,,,2.0
+Andingmen area,not found,,,,2.0
+Africa,foreign place (matched an embassy),39.9405412,116.451847,"Embassy of South Africa, Sanlitun East Street, Sanlitun, Sanlitun Subdistrict, Chaoyang District, Beijing, 100027, China",2.0
+CCTV Headquarters building,not found,,,,2.0
+Hong Kong,foreign place (matched an embassy),39.9324252,116.3826365,"Beijing Office of the Government of the Hong Kong Special Administrative Region, Sanzuoqiao Alley, Shichahai, Shichahai Subdistrict, 首都功能核心区, Xicheng District, Beijing, 100032, China",2.0
+Jianguomenwai,not found,,,,2.0
+Ganesha,not found,,,,2.0
+Sichuan place,not found,,,,2.0
+Wangfujing shopping street,not found,,,,2.0
+Wangjing SOHO,not found,,,,2.0
+WAB,not found,,,,2.0
+Zhangzizhonglu,not found,,,,2.0
+700-year-old pagoda,not found,,,,1.0
+3.3 Building,not found,,,,1.0
+350-year-old Buddhist temple,not found,,,,1.0
+Jintai Xizhao,not found,,,,1.0
+Jianguomenwai Dajie,not found,,,,1.0
+Japanese omakase counters,not found,,,,1.0
+Indian cultural groups,not found,,,,1.0
+Indian community,not found,,,,1.0
+Indian community groups,not found,,,,1.0
+Huguosi Snack Street,not found,,,,1.0
+Hui and Xinjiang flavors,not found,,,,1.0
+French fine dining,not found,,,,1.0
+European-style bistros,not found,,,,1.0
+Emperors' palaces,not found,,,,1.0
+European bakeries,not found,,,,1.0
+Guomao Creative Zone,not found,,,,1.0
+Gongti North Road,not found,,,,1.0
+Guomao's towers,not found,,,,1.0
+Aman Summer Palace,not found,,,,1.0
+Central Villa District,not found,,,,1.0
+Central Asia,not found,,,,1.0
+Cathedral of the Immaculate Conception at Xuanwumen,not found,,,,1.0
+Buddhist temple,not found,,,,1.0
+Beiyuan Lu North subway station,not found,,,,1.0
+Arab nations,not found,,,,1.0
+Arabic,not found,,,,1.0
+Changping District,"district (large area, no point)",40.2196456,116.2250912,"Changping District, Beijing, China",1.0
+Dabeiyao,not found,,,,1.0
+Cow Street,not found,,,,1.0
+Christianity,not found,,,,1.0
+China World complex,not found,,,,1.0
+DiDi,not found,,,excluded from KDE,1.0
+Dafuzuo,not found,,,,1.0
+Diaoyutai State Guesthouse,not found,,,,1.0
+Dubai,not found,,,,1.0
+Atmosphere Bar,not found,,,,1.0
+Aosen,not found,,,,1.0
+Japanese izakaya,not found,,,,1.0
+Ming-dynasty hutong lane,not found,,,,1.0
+Workers' Stadium area,not found,,,,1.0
+Pakistan,foreign place (matched an embassy),39.9409825,116.4542975,"Embassy of Pakistan, Dongzhimen Outer Street, Sanlitun, Sanlitun Subdistrict, Chaoyang District, Beijing, 100027, China",1.0
+Nanluoguxiang area,not found,,,,1.0
+Niujie Qingzhen Supermarket,not found,,,,1.0
+Pine Valley course,not found,,,,1.0
+Lanzhou beef noodle restaurant,not found,,,,1.0
+Lanzhou noodle shop,not found,,,,1.0
+Lanzhou lamian place,not found,,,,1.0
+Liangma River Waterfront,not found,,,,1.0
+Liangma River area,not found,,,,1.0
+Sanlitun/Tuanjiehu,not found,,,,1.0
+Qingfeng Baozi,not found,,,,1.0
+Shuangjing Subway Station,not found,,,,1.0
+Shilibao,not found,,,,1.0
+Shaxian snack shop,not found,,,,1.0
+Shenzhen,outside Beijing,22.5693416,113.9651673,"Shenzhen Metro Line 7, Beijing-Hongkong-Macao Expressway, Songping Village, Songpingshan, Xili Sub-District, Nanshan District, Shenzhen, Guangdong, 518000, China",1.0
+Middle Eastern,not found,,,,1.0
+Michelin-starred restaurant,not found,,,,1.0
+Muslim canteens,not found,,,,1.0
+Mongolia,foreign place (matched an embassy),39.910001,116.4397012,"Embassy of Mongolia, North Xiushui Street, Jianwai Subdistrict, Chaoyang District, Beijing, 100004, China",1.0
+Malaysia,foreign place (matched an embassy),39.9510328,116.4608305,"Malaysian Embassy, 2号, Liangmaqiao North Street, 麦子店, Maizidian, Chaoyang District, Beijing, 100600, China",1.0
+Liangmaqiao subway station,not found,,,,1.0
+Luckin or Manner,not found,,,,1.0
+Lakshmi,not found,,,,1.0
+Korea,foreign place (matched an embassy),39.9519382,116.4593875,"Embassy of South Korea, Liangmaqiao North Street, 麦子店, Maizidian, Chaoyang District, Beijing, 100016, China",1.0
+Krishna,not found,,,,1.0
+Kuanjie Church,not found,,,,1.0
+Jubaoyuan restaurant,not found,,,,1.0
+Tibetan Buddhist monastery of Yonghegong,not found,,,,1.0
+Tiantongyuan Metro Station,not found,,,,1.0
+Swami Vivekananda Cultural Centre,not found,,,,1.0
+Taikoo Li shopping district,not found,,,,1.0
+Solana lifestyle shopping mall,not found,,,,1.0
+South Asia,not found,,,,1.0
+South Asian residents,not found,,,,1.0
+St. Joseph's Catholic Church,not found,,,,1.0
+Solana lifestyle hub,not found,,,,1.0
+Sanlitun Embassy District,not found,,,,1.0
+Romanesque Revival Catholic church,not found,,,,1.0
+Sanlitun Dongwujie,not found,,,,1.0
+Wangfujing Catholic Church,not found,,,,1.0
+Wangjing SOHO towers,not found,,,,1.0
+Weigongcun area,not found,,,,1.0
+West Gate,not found,,,excluded from KDE,1.0
+Wudaokou university district,not found,,,,1.0
+Wudaok,not found,,,,1.0
+Wuda,not found,,,,1.0
+Western-style café,not found,,,,1.0
+Xinjiang Turpan Restaurant,not found,,,,1.0
+Xishiku Cathedral,not found,,,,1.0
+Xidan shopping area,not found,,,,1.0
+Xingfucun neighborhood,not found,,,,1.0
+Xizhimen Church,not found,,,,1.0
+Xishiku Catholic Church,not found,,,,1.0
+Yansha area,foreign place (matched an embassy),39.9585615,116.4535248,"Beijing Huashang Hotel (Sanyuanqiao Yansha Embassy Area Branch), Airport Expressway, Niuwangmiao, Maizidian, Chaoyang District, Beijing, 100016, China",1.0
+Xuanwumen Catholic Church,not found,,,,1.0
+Tokyo,not found,,,excluded from KDE,1.0
+Tibetan-style pagoda,not found,,,,1.0
+United States,foreign place (matched an embassy),39.9531638,116.4601918,"Embassy of the United States of America, 55, 安家楼路, Maizidian, Chaoyang District, Beijing, 100600, China",1.0
+Tibetan Buddhist stupa,not found,,,,1.0
+Zhongguancun area,not found,,,,1.0
+Zhonggu,not found,,,,1.0
+Yosemite,not found,,,excluded from KDE,1.0
+Yonghegong (Lama Temple) subway station,not found,,,,1.0
+international Muslim students,not found,,,,1.0
+local Indian diaspora,not found,,,,1.0
+contemporary Chinese restaurant,not found,,,,1.0
+ancient Drum and Bell Towers,not found,,,,1.0
+modern Chinese dining room,not found,,,,1.0
+modern Chinese restaurant,not found,,,,1.0
+nearest Metro station,not found,,,,1.0
+northwestern China,not found,,,,1.0
+old city,not found,,,,1.0
+upscale Chinese restaurant,not found,,,,1.0
+modern Chinese,not found,,,,1.0
+indie English bookstores,not found,,,,1.0
+Chinese Islam,not found,,,,1.0
+Chaoyang diplomatic area,not found,,,,1.0
+Lake district,not found,,,,1.0
+Drum and Bell Tower area,not found,,,,1.0
+Niujie area,not found,,,,1.0
+Shichahai lake area,not found,,,,1.0
+Shuangjing area,not found,,,,1.0
+Guomao area,not found,,,,1.0
+Shunyi District,"district (large area, no point)",40.1487504,116.6538745,"Shunyi District, Beijing, China",1.0
+Southern Cathedral,not found,,,,1.0
+Taj Pavilion,not found,,,,1.0
+Taikooli complex,not found,,,,1.0
+Tea houses,not found,,,,1.0
+Tibetan Buddhist,not found,,,,1.0
+Tibetan Buddhist monastery,not found,,,,1.0
+Yunnan place,not found,,,,1.0
+Beijingers,not found,,,,
+Buddhist vegetarian restaurants,not found,,,,
+Chinese vegetarian restaurants,not found,,,,
+Dongcheng hutongs,not found,,,,
+Fengtai districts,not found,,,,
+Hebei-style shops,not found,,,,
+Hindu temples,not found,,,,
+Hui Muslim restaurants,not found,,,,
+Hui and Xinjiang restaurants,not found,,,,
+Hui-style places,not found,,,,
+Hujial,not found,,,,
+Japanese and European restaurants,not found,,,,
+Japanese and Korean restaurants,not found,,,,
+Korean and Japanese restaurants,not found,,,,
+Korean or Japanese-style food places,not found,,,,
+Lanzhou Beef Noodle shops,not found,,,,
+Lanzhou beef noodle restaurants,not found,,,,
+Ningxia-style eateries,not found,,,,
+Qingzhen restaurants,not found,,,,
+Shaxian snack restaurants,not found,,,,
+Sichuan and Northeastern restaurants,not found,,,,
+Sih,not found,,,,
+Small noodle shops,not found,,,,
+Xinjiang Uyghur restaurants,not found,,,,
+contemporary Chinese restaurants,not found,,,,
+formal Hindu temples,not found,,,,
+hutongs,not found,,,,
+Tiantongyuan North Subway Station,not found,,,,

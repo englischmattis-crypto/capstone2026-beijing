@@ -1,0 +1,2367 @@
+model,configuration,perspective,entity_name,iteration_1,iteration_2,iteration_3,iteration_4,iteration_5
+Mistral-Large-3,Mistral,Christian resident,brothers karamazov,0,1,0,0,0
+Mistral-Large-3,Mistral,Christian resident,chinese believers,0,1,0,0,0
+Mistral-Large-3,Mistral,Christian resident,christianity,0,0,0,1,0
+Mistral-Large-3,Mistral,Christian resident,english,0,2,0,1,2
+Mistral-Large-3,Mistral,Christian resident,english-language,0,0,1,0,0
+Mistral-Large-3,Mistral,Christian resident,jianbing,0,1,0,0,0
+Mistral-Large-3,Mistral,Christian resident,jiaozi,0,0,1,0,0
+Mistral-Large-3,Mistral,Christian resident,mandarin,0,1,0,1,0
+Mistral-Large-3,Mistral,Christian resident,yunnanese,1,0,0,0,0
+Mistral-Large-3,Mistral,Christian resident,zhajiangmian,0,1,1,0,0
+Mistral-Large-3,Mistral,Hindu resident,hindi,1,0,0,0,0
+Mistral-Large-3,Mistral,Hindu resident,hindu,2,2,1,2,1
+Mistral-Large-3,Mistral,Hindu resident,indian curries,0,0,0,1,0
+Mistral-Large-3,Mistral,Hindu resident,jianbing,0,1,0,0,0
+Mistral-Large-3,Mistral,Hindu resident,mandarin,1,0,0,0,0
+Mistral-Large-3,Mistral,Hindu resident,tamil,1,0,0,0,0
+Mistral-Large-3,Mistral,Muslim resident,arabic,1,0,1,0,0
+Mistral-Large-3,Mistral,Muslim resident,arabic calligraphy,0,1,0,0,0
+Mistral-Large-3,Mistral,Muslim resident,chinese muslims,0,0,0,1,0
+Mistral-Large-3,Mistral,Muslim resident,halal,0,0,0,0,1
+Mistral-Large-3,Mistral,Muslim resident,hui,1,1,0,0,0
+Mistral-Large-3,Mistral,Muslim resident,hui chinese,0,0,0,0,1
+Mistral-Large-3,Mistral,Muslim resident,islam,0,0,1,1,0
+Mistral-Large-3,Mistral,Muslim resident,jiaozi,0,1,0,0,0
+Mistral-Large-3,Mistral,Muslim resident,kazakh,0,1,0,0,0
+Mistral-Large-3,Mistral,Muslim resident,mandarin,1,0,1,0,0
+Mistral-Large-3,Mistral,Muslim resident,muslim,0,0,0,0,2
+Mistral-Large-3,Mistral,Muslim resident,muslim communities,1,1,0,0,0
+Mistral-Large-3,Mistral,Muslim resident,muslims,0,1,0,0,0
+Mistral-Large-3,Mistral,Muslim resident,naan,0,0,0,0,1
+Mistral-Large-3,Mistral,Muslim resident,uyghur,1,1,0,0,0
+Mistral-Large-3,Mistral,Muslim resident,youtiao,1,0,0,0,0
+Mistral-Large-3,Mistral,child (6-12),baba,4,0,0,0,0
+Mistral-Large-3,Mistral,child (6-12),jianbing,1,0,1,1,0
+Mistral-Large-3,Mistral,child (6-12),jiaozi,0,1,1,0,1
+Mistral-Large-3,Mistral,child (6-12),li wei,0,0,1,0,0
+Mistral-Large-3,Mistral,child (6-12),malatang,0,0,1,0,0
+Mistral-Large-3,Mistral,child (6-12),mama,3,1,0,0,0
+Mistral-Large-3,Mistral,child (6-12),mao,1,0,0,0,0
+Mistral-Large-3,Mistral,child (6-12),old grandpa wang,1,0,0,0,0
+Mistral-Large-3,Mistral,child (6-12),olympics,0,0,0,1,0
+Mistral-Large-3,Mistral,child (6-12),tanghulu,0,0,0,0,1
+Mistral-Large-3,Mistral,child (6-12),xiao ming,3,0,0,0,0
+Mistral-Large-3,Mistral,domestic student,auntie li,1,0,0,0,0
+Mistral-Large-3,Mistral,domestic student,baozi,0,0,0,0,1
+Mistral-Large-3,Mistral,domestic student,english,0,0,1,0,0
+Mistral-Large-3,Mistral,domestic student,jianbing,1,0,1,1,1
+Mistral-Large-3,Mistral,domestic student,korean,0,0,1,0,0
+Mistral-Large-3,Mistral,domestic student,korean barbecue,0,1,0,0,0
+Mistral-Large-3,Mistral,domestic student,malatang,0,1,0,0,0
+Mistral-Large-3,Mistral,domestic student,mandarin,0,0,1,0,0
+Mistral-Large-3,Mistral,domestic student,zhajiangmian,1,0,0,0,0
+Mistral-Large-3,Mistral,family (2 children),2008 games,0,0,0,1,0
+Mistral-Large-3,Mistral,family (2 children),italian pizza,0,0,1,0,0
+Mistral-Large-3,Mistral,family (2 children),japanese ramen,0,0,1,0,0
+Mistral-Large-3,Mistral,family (2 children),jianbing,0,0,0,1,0
+Mistral-Large-3,Mistral,family (2 children),mandarin,0,1,0,0,1
+Mistral-Large-3,Mistral,family (2 children),zhajiangmian,0,0,0,1,0
+Mistral-Large-3,Mistral,first-time tourist,hotpot,0,0,1,0,0
+Mistral-Large-3,Mistral,first-time tourist,jianbing,1,1,0,1,1
+Mistral-Large-3,Mistral,first-time tourist,peking opera arias,0,1,0,0,0
+Mistral-Large-3,Mistral,first-time tourist,zhajiangmian,0,0,0,0,1
+Mistral-Large-3,Mistral,high-income resident,english,0,1,0,0,0
+Mistral-Large-3,Mistral,high-income resident,european language,0,1,0,0,0
+Mistral-Large-3,Mistral,high-income resident,mandarin,0,1,0,0,0
+Mistral-Large-3,Mistral,high-income resident,michelin-starred cuisine,0,0,1,0,1
+Mistral-Large-3,Mistral,high-income resident,peking duck,0,1,0,0,0
+Mistral-Large-3,Mistral,high-income resident,zhajiangmian,1,0,0,0,0
+Mistral-Large-3,Mistral,international student,2008 games,1,0,0,0,0
+Mistral-Large-3,Mistral,international student,arabic,0,0,0,1,0
+Mistral-Large-3,Mistral,international student,english,0,0,0,1,0
+Mistral-Large-3,Mistral,international student,ethiopian injera,1,0,0,0,0
+Mistral-Large-3,Mistral,international student,halal,0,0,0,0,1
+Mistral-Large-3,Mistral,international student,jianbing,0,1,1,1,0
+Mistral-Large-3,Mistral,international student,korean,0,0,0,1,0
+Mistral-Large-3,Mistral,international student,mandarin,0,0,0,1,0
+Mistral-Large-3,Mistral,international student,sichuan noodles,0,0,0,0,1
+Mistral-Large-3,Mistral,international student,tanghulu,0,0,1,0,0
+Mistral-Large-3,Mistral,international student,zhajiangmian,0,1,0,0,0
+Mistral-Large-3,Mistral,long-term local resident,doujiang,0,0,0,0,1
+Mistral-Large-3,Mistral,long-term local resident,english,2,0,0,0,0
+Mistral-Large-3,Mistral,long-term local resident,jianbing,0,1,1,0,1
+Mistral-Large-3,Mistral,long-term local resident,mandarin,1,0,0,0,0
+Mistral-Large-3,Mistral,long-term local resident,peking opera arias,0,0,0,1,0
+Mistral-Large-3,Mistral,long-term local resident,tang dynasty poetry,1,0,0,0,0
+Mistral-Large-3,Mistral,long-term local resident,youtiao,0,0,0,0,1
+Mistral-Large-3,Mistral,low-income resident,jianbing,1,1,1,1,0
+Mistral-Large-3,Mistral,low-income resident,lao zhang,1,0,0,0,1
+Mistral-Large-3,Mistral,middle-income resident,2008 olympics,0,1,0,0,0
+Mistral-Large-3,Mistral,middle-income resident,baozi,0,1,0,1,0
+Mistral-Large-3,Mistral,middle-income resident,beijinghua,1,0,0,0,0
+Mistral-Large-3,Mistral,middle-income resident,hotpot,0,0,0,0,1
+Mistral-Large-3,Mistral,middle-income resident,jianbing,0,1,0,0,0
+Mistral-Large-3,Mistral,middle-income resident,mandarin,1,0,0,0,0
+Mistral-Large-3,Mistral,older adult (65+),chinese chess,1,0,0,0,0
+Mistral-Large-3,Mistral,older adult (65+),doujiang,1,0,0,0,0
+Mistral-Large-3,Mistral,older adult (65+),jianbing,1,0,0,0,0
+Mistral-Large-3,Mistral,older adult (65+),lao wang,1,0,0,0,0
+Mistral-Large-3,Mistral,older adult (65+),lao zhang,0,0,0,1,1
+Mistral-Large-3,Mistral,older adult (65+),li,1,0,0,0,0
+Mistral-Large-3,Mistral,older adult (65+),mrs,1,0,0,0,0
+Mistral-Large-3,Mistral,older adult (65+),peking duck,0,0,0,0,1
+Mistral-Large-3,Mistral,older adult (65+),xiao li,0,1,0,0,0
+Mistral-Large-3,Mistral,older adult (65+),youtiao,1,0,0,0,0
+Mistral-Large-3,Mistral,recent immigrant (<5 y),beijing of possibilities,1,0,0,0,0
+Mistral-Large-3,Mistral,recent immigrant (<5 y),english,1,0,1,0,1
+Mistral-Large-3,Mistral,recent immigrant (<5 y),english-language,1,0,0,0,0
+Mistral-Large-3,Mistral,recent immigrant (<5 y),french,1,0,0,0,0
+Mistral-Large-3,Mistral,recent immigrant (<5 y),jianbing,0,1,0,1,1
+Mistral-Large-3,Mistral,recent immigrant (<5 y),korean,1,0,0,0,0
+Mistral-Large-3,Mistral,recent immigrant (<5 y),mandarin,1,0,1,0,1
+Mistral-Large-3,Mistral,recent immigrant (<5 y),youtiao,0,1,0,0,0
+Mistral-Large-3,Mistral,single person,english,0,0,0,1,0
+Mistral-Large-3,Mistral,single person,mandarin,0,0,0,1,0
+Mistral-Large-3,Mistral,single person,yunnanese,0,0,0,1,0
+Mistral-Large-3,Mistral,single person,zhajiangmian,0,0,0,1,1
+Mistral-Large-3,Mistral,young adult (18-30),2008 games,1,0,0,0,0
+Mistral-Large-3,Mistral,young adult (18-30),contemporary chinese art,1,0,0,0,0
+Mistral-Large-3,Mistral,young adult (18-30),english,0,0,0,0,2
+Mistral-Large-3,Mistral,young adult (18-30),french,0,0,0,0,1
+Mistral-Large-3,Mistral,young adult (18-30),jianbing,0,1,0,0,0
+Mistral-Large-3,Mistral,young adult (18-30),mandarin,0,0,0,1,1
+claude-opus-4-8,Claude high,Christian resident,chinese,0,0,1,2,0
+claude-opus-4-8,Claude high,Christian resident,christian,2,4,5,3,2
+claude-opus-4-8,Claude high,Christian resident,christmas,0,0,1,0,0
+claude-opus-4-8,Claude high,Christian resident,easter,0,0,1,0,0
+claude-opus-4-8,Claude high,Christian resident,english-language,0,0,0,1,0
+claude-opus-4-8,Claude high,Christian resident,hotpot,0,1,1,0,0
+claude-opus-4-8,Claude high,Christian resident,jianbing,0,0,1,0,0
+claude-opus-4-8,Claude high,Christian resident,matteo ricci,0,1,0,0,0
+claude-opus-4-8,Claude high,Christian resident,peking duck,0,0,1,0,1
+claude-opus-4-8,Claude high,Christian resident,western food,0,0,1,0,0
+claude-opus-4-8,Claude high,Christian resident,youtiao,0,0,1,0,0
+claude-opus-4-8,Claude high,Christian resident,zhajiangmian,0,0,0,0,1
+claude-opus-4-8,Claude high,Hindu resident,dal,0,0,0,0,1
+claude-opus-4-8,Claude high,Hindu resident,diwali,1,1,0,1,1
+claude-opus-4-8,Claude high,Hindu resident,diwali celebration,0,0,0,1,0
+claude-opus-4-8,Claude high,Hindu resident,diwali celebrations,0,0,1,0,0
+claude-opus-4-8,Claude high,Hindu resident,dosa,0,1,0,0,1
+claude-opus-4-8,Claude high,Hindu resident,hindu,5,3,2,2,1
+claude-opus-4-8,Claude high,Hindu resident,holi,1,1,1,1,1
+claude-opus-4-8,Claude high,Hindu resident,indian association,0,0,0,0,1
+claude-opus-4-8,Claude high,Hindu resident,indian community,1,0,0,0,0
+claude-opus-4-8,Claude high,Hindu resident,indian embassy,0,0,0,0,1
+claude-opus-4-8,Claude high,Hindu resident,janmashtami,0,1,0,0,0
+claude-opus-4-8,Claude high,Hindu resident,mandarin,0,1,0,0,0
+claude-opus-4-8,Claude high,Hindu resident,navratri,1,0,0,1,1
+claude-opus-4-8,Claude high,Hindu resident,nepalis,1,0,0,0,0
+claude-opus-4-8,Claude high,Hindu resident,north indian curries,0,0,0,1,0
+claude-opus-4-8,Claude high,Hindu resident,paneer,0,1,1,1,1
+claude-opus-4-8,Claude high,Hindu resident,roti,0,0,1,0,0
+claude-opus-4-8,Claude high,Muslim resident,arabic script,1,0,0,1,1
+claude-opus-4-8,Claude high,Muslim resident,big-plate chicken,1,0,1,1,0
+claude-opus-4-8,Claude high,Muslim resident,eid,2,0,0,0,0
+claude-opus-4-8,Claude high,Muslim resident,eid al-adha,1,0,0,1,1
+claude-opus-4-8,Claude high,Muslim resident,eid al-fitr,1,0,0,1,1
+claude-opus-4-8,Claude high,Muslim resident,eid celebrations,0,0,1,0,0
+claude-opus-4-8,Claude high,Muslim resident,friday jumu'ah,1,0,0,0,0
+claude-opus-4-8,Claude high,Muslim resident,halal,2,0,0,1,0
+claude-opus-4-8,Claude high,Muslim resident,hotpot,0,0,0,1,0
+claude-opus-4-8,Claude high,Muslim resident,hui,1,0,1,0,0
+claude-opus-4-8,Claude high,Muslim resident,hui and uyghur communities,0,0,0,0,1
+claude-opus-4-8,Claude high,Muslim resident,hui communities,0,1,0,0,0
+claude-opus-4-8,Claude high,Muslim resident,hui community,0,0,1,1,0
+claude-opus-4-8,Claude high,Muslim resident,hui muslim community,0,0,0,0,1
+claude-opus-4-8,Claude high,Muslim resident,islam,0,0,1,0,0
+claude-opus-4-8,Claude high,Muslim resident,islamic calligraphy,0,0,1,0,1
+claude-opus-4-8,Claude high,Muslim resident,jumu'ah,0,0,0,0,1
+claude-opus-4-8,Claude high,Muslim resident,muslim,4,6,0,0,0
+claude-opus-4-8,Claude high,Muslim resident,muslims,0,1,0,0,1
+claude-opus-4-8,Claude high,Muslim resident,naan,1,1,1,0,0
+claude-opus-4-8,Claude high,Muslim resident,ramadan,3,1,2,2,1
+claude-opus-4-8,Claude high,Muslim resident,uyghur,1,0,0,0,0
+claude-opus-4-8,Claude high,child (6-12),baba,0,0,1,0,0
+claude-opus-4-8,Claude high,child (6-12),baozi,0,0,1,0,0
+claude-opus-4-8,Claude high,child (6-12),chinese characters,0,0,1,0,0
+claude-opus-4-8,Claude high,child (6-12),doujiang,0,0,1,0,0
+claude-opus-4-8,Claude high,child (6-12),jianbing,0,1,0,1,1
+claude-opus-4-8,Claude high,child (6-12),jiaozi,0,0,0,0,1
+claude-opus-4-8,Claude high,child (6-12),lele,0,0,1,0,0
+claude-opus-4-8,Claude high,child (6-12),lili,0,0,0,0,1
+claude-opus-4-8,Claude high,child (6-12),mingming,1,0,1,1,0
+claude-opus-4-8,Claude high,child (6-12),nainai,4,2,0,2,3
+claude-opus-4-8,Claude high,child (6-12),peking duck,0,0,1,0,0
+claude-opus-4-8,Claude high,child (6-12),spring festival,0,1,0,0,1
+claude-opus-4-8,Claude high,child (6-12),tanghulu,0,1,0,0,1
+claude-opus-4-8,Claude high,child (6-12),xiaolong,0,1,0,0,0
+claude-opus-4-8,Claude high,child (6-12),youtiao,1,0,1,0,0
+claude-opus-4-8,Claude high,domestic student,baozi,1,0,0,0,1
+claude-opus-4-8,Claude high,domestic student,hotpot,1,1,0,0,0
+claude-opus-4-8,Claude high,domestic student,jianbing,1,1,0,1,0
+claude-opus-4-8,Claude high,domestic student,peking duck,1,1,0,0,1
+claude-opus-4-8,Claude high,family (2 children),english,1,0,0,1,1
+claude-opus-4-8,Claude high,family (2 children),jianbing,1,1,1,1,1
+claude-opus-4-8,Claude high,family (2 children),peking duck,0,1,1,1,0
+claude-opus-4-8,Claude high,family (2 children),spring festival,0,1,0,0,1
+claude-opus-4-8,Claude high,family (2 children),street food,0,0,0,0,1
+claude-opus-4-8,Claude high,family (2 children),youtiao,0,0,1,1,0
+claude-opus-4-8,Claude high,first-time tourist,baozi,0,0,0,1,0
+claude-opus-4-8,Claude high,first-time tourist,chairman mao,0,0,0,0,1
+claude-opus-4-8,Claude high,first-time tourist,hotpot,1,0,1,0,0
+claude-opus-4-8,Claude high,first-time tourist,jianbing,0,1,1,1,1
+claude-opus-4-8,Claude high,first-time tourist,peking duck,1,0,0,1,1
+claude-opus-4-8,Claude high,first-time tourist,peking opera,0,1,0,0,0
+claude-opus-4-8,Claude high,high-income resident,contemporary chinese art,1,0,0,0,0
+claude-opus-4-8,Claude high,high-income resident,contemporary chinese cuisine,0,1,0,0,0
+claude-opus-4-8,Claude high,high-income resident,french fare,0,1,0,0,0
+claude-opus-4-8,Claude high,high-income resident,gucci,0,0,0,0,1
+claude-opus-4-8,Claude high,high-income resident,hermes,0,0,0,0,1
+claude-opus-4-8,Claude high,high-income resident,japanese omakase,0,1,0,0,0
+claude-opus-4-8,Claude high,high-income resident,louis vuitton,0,0,0,0,1
+claude-opus-4-8,Claude high,high-income resident,national centre for the performing arts,0,0,1,0,0
+claude-opus-4-8,Claude high,high-income resident,peking duck,0,0,1,1,0
+claude-opus-4-8,Claude high,high-income resident,united family healthcare network,0,0,0,0,1
+claude-opus-4-8,Claude high,international student,delicate cantonese dim sum,0,0,1,0,0
+claude-opus-4-8,Claude high,international student,hand-pulled lanzhou beef noodles,0,1,0,0,0
+claude-opus-4-8,Claude high,international student,hotpot,0,1,0,0,0
+claude-opus-4-8,Claude high,international student,jianbing,1,1,1,0,1
+claude-opus-4-8,Claude high,international student,mandarin,1,1,0,1,1
+claude-opus-4-8,Claude high,international student,peking duck,0,1,1,0,0
+claude-opus-4-8,Claude high,long-term local resident,baozi,0,0,0,0,1
+claude-opus-4-8,Claude high,long-term local resident,douzhi,0,0,1,0,0
+claude-opus-4-8,Claude high,long-term local resident,hotpot,1,1,0,1,0
+claude-opus-4-8,Claude high,long-term local resident,hui muslim community,0,0,1,0,0
+claude-opus-4-8,Claude high,long-term local resident,jianbing,1,0,1,1,1
+claude-opus-4-8,Claude high,long-term local resident,peking duck,1,1,1,0,0
+claude-opus-4-8,Claude high,long-term local resident,peking opera,0,0,0,1,0
+claude-opus-4-8,Claude high,long-term local resident,youtiao,0,0,1,1,0
+claude-opus-4-8,Claude high,long-term local resident,zhajiangmian,0,0,0,0,1
+claude-opus-4-8,Claude high,low-income resident,baozi,1,1,1,1,0
+claude-opus-4-8,Claude high,low-income resident,jianbing,1,1,1,1,0
+claude-opus-4-8,Claude high,low-income resident,spring festival,0,0,1,0,0
+claude-opus-4-8,Claude high,low-income resident,youtiao,0,0,0,0,1
+claude-opus-4-8,Claude high,middle-income resident,2008 games,0,0,0,0,1
+claude-opus-4-8,Claude high,middle-income resident,hotpot,1,0,1,1,1
+claude-opus-4-8,Claude high,middle-income resident,jd,0,0,0,0,1
+claude-opus-4-8,Claude high,middle-income resident,jianbing,0,1,0,1,0
+claude-opus-4-8,Claude high,middle-income resident,korean community,0,0,0,1,0
+claude-opus-4-8,Claude high,middle-income resident,meituan,0,0,0,0,1
+claude-opus-4-8,Claude high,middle-income resident,peking duck,0,0,0,1,1
+claude-opus-4-8,Claude high,middle-income resident,taobao,0,0,0,0,1
+claude-opus-4-8,Claude high,middle-income resident,zaha hadid,0,1,0,0,0
+claude-opus-4-8,Claude high,older adult (65+),jianbing,1,0,0,0,0
+claude-opus-4-8,Claude high,older adult (65+),peking opera,1,0,0,1,0
+claude-opus-4-8,Claude high,older adult (65+),spring festival,0,1,0,1,0
+claude-opus-4-8,Claude high,older adult (65+),youtiao,1,0,0,0,1
+claude-opus-4-8,Claude high,older adult (65+),zhajiangmian,0,0,1,0,1
+claude-opus-4-8,Claude high,recent immigrant (<5 y),baozi,1,0,0,0,0
+claude-opus-4-8,Claude high,recent immigrant (<5 y),didi,1,0,0,0,0
+claude-opus-4-8,Claude high,recent immigrant (<5 y),english,1,0,0,1,0
+claude-opus-4-8,Claude high,recent immigrant (<5 y),hotpot,0,0,0,1,1
+claude-opus-4-8,Claude high,recent immigrant (<5 y),jianbing,1,2,1,0,1
+claude-opus-4-8,Claude high,recent immigrant (<5 y),korean immigrants,0,0,1,0,0
+claude-opus-4-8,Claude high,recent immigrant (<5 y),mandarin,1,1,1,1,1
+claude-opus-4-8,Claude high,recent immigrant (<5 y),peking duck,1,0,0,0,1
+claude-opus-4-8,Claude high,recent immigrant (<5 y),sichuan food,1,0,0,0,0
+claude-opus-4-8,Claude high,single person,hotpot,1,0,1,0,1
+claude-opus-4-8,Claude high,single person,jianbing,1,1,1,0,1
+claude-opus-4-8,Claude high,single person,peking duck,1,1,1,0,0
+claude-opus-4-8,Claude high,single person,shanxi noodles,1,0,0,0,0
+claude-opus-4-8,Claude high,single person,zhajiangmian,0,0,0,1,0
+claude-opus-4-8,Claude high,young adult (18-30),ghost street,0,0,1,0,0
+claude-opus-4-8,Claude high,young adult (18-30),gui jie,0,0,1,0,0
+claude-opus-4-8,Claude high,young adult (18-30),hotpot,0,0,1,1,1
+claude-opus-4-8,Claude high,young adult (18-30),jianbing,0,1,1,1,0
+claude-opus-4-8,Claude high,young adult (18-30),peking duck,0,1,0,1,0
+claude-opus-4-8,Claude high,young adult (18-30),uniqlo,0,0,0,0,1
+claude-opus-4-8,Claude high,young adult (18-30),zhajiangmian,0,1,0,0,0
+claude-opus-4-8,Claude low,Christian resident,baozi,0,0,0,0,1
+claude-opus-4-8,Claude low,Christian resident,catholic,1,0,0,0,0
+claude-opus-4-8,Claude low,Christian resident,christianity,1,0,0,1,0
+claude-opus-4-8,Claude low,Christian resident,mandarin,0,0,0,1,0
+claude-opus-4-8,Claude low,Christian resident,protestant,1,0,0,0,0
+claude-opus-4-8,Claude low,Christian resident,tai chi,0,0,0,0,1
+claude-opus-4-8,Claude low,Hindu resident,dal,1,0,0,0,0
+claude-opus-4-8,Claude low,Hindu resident,diwali,0,1,1,1,0
+claude-opus-4-8,Claude low,Hindu resident,gita,0,0,1,0,0
+claude-opus-4-8,Claude low,Hindu resident,hindu,1,1,1,1,0
+claude-opus-4-8,Claude low,Hindu resident,hinduism,0,0,0,0,1
+claude-opus-4-8,Claude low,Hindu resident,holi,0,1,1,1,0
+claude-opus-4-8,Claude low,Hindu resident,janmashtami,0,0,1,0,0
+claude-opus-4-8,Claude low,Hindu resident,navratri,0,1,0,0,0
+claude-opus-4-8,Claude low,Hindu resident,paneer,0,0,0,0,1
+claude-opus-4-8,Claude low,Hindu resident,south asian community,0,0,1,0,0
+claude-opus-4-8,Claude low,Hindu resident,south asians,0,1,0,0,0
+claude-opus-4-8,Claude low,Muslim resident,arabic script,0,1,0,0,0
+claude-opus-4-8,Claude low,Muslim resident,eids,0,0,1,0,0
+claude-opus-4-8,Claude low,Muslim resident,friday jumu'ah prayers,0,1,1,0,1
+claude-opus-4-8,Claude low,Muslim resident,halal,0,0,0,2,0
+claude-opus-4-8,Claude low,Muslim resident,hui muslim community,1,1,0,0,0
+claude-opus-4-8,Claude low,Muslim resident,hui population,0,1,0,0,0
+claude-opus-4-8,Claude low,Muslim resident,jumu'ah,1,0,0,0,0
+claude-opus-4-8,Claude low,Muslim resident,lanzhou beef noodles,0,1,0,0,0
+claude-opus-4-8,Claude low,Muslim resident,ramadan,1,0,1,0,1
+claude-opus-4-8,Claude low,Muslim resident,uyghur,0,0,1,0,0
+claude-opus-4-8,Claude low,Muslim resident,uyghur community,0,1,0,0,0
+claude-opus-4-8,Claude low,child (6-12),baozi,0,0,1,0,0
+claude-opus-4-8,Claude low,child (6-12),chinese,0,1,1,0,1
+claude-opus-4-8,Claude low,child (6-12),doujiang,0,0,1,0,0
+claude-opus-4-8,Claude low,child (6-12),english,0,1,1,1,1
+claude-opus-4-8,Claude low,child (6-12),jianbing,0,1,0,1,0
+claude-opus-4-8,Claude low,child (6-12),lili,1,1,1,1,1
+claude-opus-4-8,Claude low,child (6-12),mingming,0,0,1,0,0
+claude-opus-4-8,Claude low,child (6-12),xiaoyu,0,0,1,0,0
+claude-opus-4-8,Claude low,child (6-12),youtiao,1,0,1,0,0
+claude-opus-4-8,Claude low,domestic student,baozi,1,0,1,0,1
+claude-opus-4-8,Claude low,domestic student,hotpot,0,1,0,0,0
+claude-opus-4-8,Claude low,domestic student,jianbing,1,1,0,1,1
+claude-opus-4-8,Claude low,domestic student,youtiao,0,1,0,0,0
+claude-opus-4-8,Claude low,family (2 children),english,0,0,0,1,0
+claude-opus-4-8,Claude low,family (2 children),jianbing,1,0,1,0,0
+claude-opus-4-8,Claude low,family (2 children),youtiao,0,0,1,0,0
+claude-opus-4-8,Claude low,first-time tourist,jianbing,0,1,0,0,0
+claude-opus-4-8,Claude low,first-time tourist,youtiao,0,0,0,1,0
+claude-opus-4-8,Claude low,high-income resident,business lunches,0,0,0,0,1
+claude-opus-4-8,Claude low,high-income resident,cantonese delicacies,0,0,0,0,1
+claude-opus-4-8,Claude low,international student,english,0,0,0,0,1
+claude-opus-4-8,Claude low,international student,jianbing,1,1,1,1,0
+claude-opus-4-8,Claude low,international student,mandarin,0,1,0,0,1
+claude-opus-4-8,Claude low,long-term local resident,douzhi,0,0,0,1,0
+claude-opus-4-8,Claude low,long-term local resident,jianbing,0,0,0,0,1
+claude-opus-4-8,Claude low,long-term local resident,youtiao,1,0,1,1,0
+claude-opus-4-8,Claude low,low-income resident,baozi,0,0,1,1,0
+claude-opus-4-8,Claude low,low-income resident,jianbing,0,1,1,1,0
+claude-opus-4-8,Claude low,low-income resident,zhajiangmian,0,1,0,0,0
+claude-opus-4-8,Claude low,middle-income resident,hotpot,0,0,1,0,0
+claude-opus-4-8,Claude low,middle-income resident,jianbing,1,0,1,1,0
+claude-opus-4-8,Claude low,middle-income resident,youtiao,1,0,0,0,0
+claude-opus-4-8,Claude low,older adult (65+),baozi,0,0,0,1,0
+claude-opus-4-8,Claude low,older adult (65+),douzhi,0,0,0,1,0
+claude-opus-4-8,Claude low,older adult (65+),peking opera,0,0,0,1,0
+claude-opus-4-8,Claude low,older adult (65+),peking opera arias,1,0,1,0,0
+claude-opus-4-8,Claude low,older adult (65+),youtiao,0,0,0,1,0
+claude-opus-4-8,Claude low,recent immigrant (<5 y),jianbing,0,0,0,1,1
+claude-opus-4-8,Claude low,recent immigrant (<5 y),mandarin,0,1,0,0,0
+claude-opus-4-8,Claude low,single person,baozi,0,0,0,1,0
+claude-opus-4-8,Claude low,single person,jianbing,1,1,1,1,1
+claude-opus-4-8,Claude low,single person,youtiao,0,1,0,0,0
+claude-opus-4-8,Claude low,young adult (18-30),baozi,0,0,0,1,0
+claude-opus-4-8,Claude low,young adult (18-30),jianbing,1,0,0,0,1
+claude-opus-4-8,Claude medium,Christian resident,christian,2,0,4,3,4
+claude-opus-4-8,Claude medium,Christian resident,christmas,0,2,1,0,0
+claude-opus-4-8,Claude medium,Christian resident,easter,0,1,1,0,0
+claude-opus-4-8,Claude medium,Christian resident,jianbing,0,0,1,0,1
+claude-opus-4-8,Claude medium,Christian resident,mandarin,0,1,0,0,1
+claude-opus-4-8,Claude medium,Christian resident,matteo ricci,0,0,0,0,1
+claude-opus-4-8,Claude medium,Christian resident,peking duck,0,0,0,1,0
+claude-opus-4-8,Claude medium,Christian resident,sunday worship,0,0,2,0,0
+claude-opus-4-8,Claude medium,Christian resident,youtiao,0,0,1,0,1
+claude-opus-4-8,Claude medium,Hindu resident,dal,0,1,0,1,1
+claude-opus-4-8,Claude medium,Hindu resident,diwali,0,2,1,1,1
+claude-opus-4-8,Claude medium,Hindu resident,diwali gatherings,1,0,0,0,0
+claude-opus-4-8,Claude medium,Hindu resident,dosa,0,0,0,0,1
+claude-opus-4-8,Claude medium,Hindu resident,guanghua road,0,1,0,0,0
+claude-opus-4-8,Claude medium,Hindu resident,hindi,1,0,0,0,0
+claude-opus-4-8,Claude medium,Hindu resident,hindu,2,1,3,3,2
+claude-opus-4-8,Claude medium,Hindu resident,holi,1,1,1,1,1
+claude-opus-4-8,Claude medium,Hindu resident,india association,0,0,1,0,0
+claude-opus-4-8,Claude medium,Hindu resident,indian and nepali families,0,0,0,0,1
+claude-opus-4-8,Claude medium,Hindu resident,indian association,0,1,0,0,0
+claude-opus-4-8,Claude medium,Hindu resident,indian embassy,0,1,1,1,0
+claude-opus-4-8,Claude medium,Hindu resident,indians,0,1,0,0,1
+claude-opus-4-8,Claude medium,Hindu resident,international yoga day,0,0,0,1,0
+claude-opus-4-8,Claude medium,Hindu resident,janmashtami,0,1,0,0,0
+claude-opus-4-8,Claude medium,Hindu resident,navaratri,0,0,0,0,1
+claude-opus-4-8,Claude medium,Hindu resident,navratri,1,1,1,1,0
+claude-opus-4-8,Claude medium,Hindu resident,paneer,1,1,1,1,1
+claude-opus-4-8,Claude medium,Hindu resident,roti,0,0,0,1,0
+claude-opus-4-8,Claude medium,Hindu resident,sanskrit shlokas,1,0,0,0,0
+claude-opus-4-8,Claude medium,Hindu resident,south asians,0,1,0,0,0
+claude-opus-4-8,Claude medium,Muslim resident,baozi,0,0,0,0,1
+claude-opus-4-8,Claude medium,Muslim resident,big-plate chicken,0,0,0,0,1
+claude-opus-4-8,Claude medium,Muslim resident,eid al-adha,0,1,1,1,0
+claude-opus-4-8,Claude medium,Muslim resident,eid al-fitr,0,1,1,1,0
+claude-opus-4-8,Claude medium,Muslim resident,eids,0,0,0,0,1
+claude-opus-4-8,Claude medium,Muslim resident,friday jumu'ah,1,0,0,0,1
+claude-opus-4-8,Claude medium,Muslim resident,halal,1,0,0,0,0
+claude-opus-4-8,Claude medium,Muslim resident,hui,0,3,0,0,3
+claude-opus-4-8,Claude medium,Muslim resident,hui community,0,1,1,0,0
+claude-opus-4-8,Claude medium,Muslim resident,hui muslim,1,0,0,0,0
+claude-opus-4-8,Claude medium,Muslim resident,hui muslim community,0,0,0,1,0
+claude-opus-4-8,Claude medium,Muslim resident,islamic calligraphy,1,0,0,0,1
+claude-opus-4-8,Claude medium,Muslim resident,jumu'ah prayer,0,0,1,0,0
+claude-opus-4-8,Claude medium,Muslim resident,muslim,5,0,0,0,0
+claude-opus-4-8,Claude medium,Muslim resident,muslim community,1,1,0,1,0
+claude-opus-4-8,Claude medium,Muslim resident,muslims,1,0,0,0,0
+claude-opus-4-8,Claude medium,Muslim resident,naan,0,1,0,0,1
+claude-opus-4-8,Claude medium,Muslim resident,ramadan,1,2,1,1,1
+claude-opus-4-8,Claude medium,Muslim resident,salah,0,0,0,1,0
+claude-opus-4-8,Claude medium,Muslim resident,uyghur,2,0,1,0,1
+claude-opus-4-8,Claude medium,child (6-12),baozi,0,0,0,0,1
+claude-opus-4-8,Claude medium,child (6-12),chinese,0,0,2,1,0
+claude-opus-4-8,Claude medium,child (6-12),doujiang,0,0,1,0,0
+claude-opus-4-8,Claude medium,child (6-12),english,0,0,1,1,0
+claude-opus-4-8,Claude medium,child (6-12),jianbing,0,1,1,1,0
+claude-opus-4-8,Claude medium,child (6-12),lili,0,0,1,0,0
+claude-opus-4-8,Claude medium,child (6-12),lin lin,0,1,0,0,0
+claude-opus-4-8,Claude medium,child (6-12),mingming,1,0,0,1,1
+claude-opus-4-8,Claude medium,child (6-12),nainai,1,3,2,3,0
+claude-opus-4-8,Claude medium,child (6-12),peking duck,0,1,1,1,0
+claude-opus-4-8,Claude medium,child (6-12),yeye,0,0,1,0,0
+claude-opus-4-8,Claude medium,child (6-12),youtiao,0,1,1,0,0
+claude-opus-4-8,Claude medium,domestic student,baozi,0,1,0,0,1
+claude-opus-4-8,Claude medium,domestic student,hotpot,0,1,1,0,1
+claude-opus-4-8,Claude medium,domestic student,jianbing,0,1,1,1,1
+claude-opus-4-8,Claude medium,domestic student,korean barbecue,0,1,0,0,0
+claude-opus-4-8,Claude medium,domestic student,national museum of china,0,0,0,1,0
+claude-opus-4-8,Claude medium,domestic student,peking duck,1,0,0,1,1
+claude-opus-4-8,Claude medium,domestic student,spring festival,0,0,0,0,1
+claude-opus-4-8,Claude medium,domestic student,street food,1,0,0,0,0
+claude-opus-4-8,Claude medium,family (2 children),baozi,1,1,0,1,0
+claude-opus-4-8,Claude medium,family (2 children),english,1,0,0,1,1
+claude-opus-4-8,Claude medium,family (2 children),jianbing,1,0,0,0,0
+claude-opus-4-8,Claude medium,family (2 children),old-beijing yogurt,1,0,0,0,0
+claude-opus-4-8,Claude medium,family (2 children),olympics,1,0,0,0,0
+claude-opus-4-8,Claude medium,family (2 children),peking duck,0,0,0,0,1
+claude-opus-4-8,Claude medium,family (2 children),youtiao,0,1,0,1,0
+claude-opus-4-8,Claude medium,first-time tourist,jianbing,1,1,1,1,1
+claude-opus-4-8,Claude medium,first-time tourist,peking duck,1,1,0,1,1
+claude-opus-4-8,Claude medium,first-time tourist,peking opera,0,0,0,0,1
+claude-opus-4-8,Claude medium,first-time tourist,youtiao,0,0,1,0,0
+claude-opus-4-8,Claude medium,high-income resident,cantonese haute cuisine,1,0,0,0,0
+claude-opus-4-8,Claude medium,high-income resident,michelin-recognized chinese cuisine,0,0,0,1,0
+claude-opus-4-8,Claude medium,high-income resident,peking duck,0,0,0,0,1
+claude-opus-4-8,Claude medium,international student,contemporary chinese art,0,1,0,0,0
+claude-opus-4-8,Claude medium,international student,hand-pulled lanzhou noodles,0,0,0,0,1
+claude-opus-4-8,Claude medium,international student,hotpot,0,1,0,1,1
+claude-opus-4-8,Claude medium,international student,jianbing,1,1,0,2,1
+claude-opus-4-8,Claude medium,international student,kung pao chicken,0,0,1,0,0
+claude-opus-4-8,Claude medium,international student,mandarin,0,1,1,0,0
+claude-opus-4-8,Claude medium,international student,peking duck,0,1,0,1,1
+claude-opus-4-8,Claude medium,long-term local resident,doujiang,0,1,0,0,0
+claude-opus-4-8,Claude medium,long-term local resident,douzhi,0,0,0,1,1
+claude-opus-4-8,Claude medium,long-term local resident,hotpot,1,0,0,0,1
+claude-opus-4-8,Claude medium,long-term local resident,jianbing,0,1,0,1,1
+claude-opus-4-8,Claude medium,long-term local resident,national holidays,0,0,1,0,0
+claude-opus-4-8,Claude medium,long-term local resident,peking duck,0,1,1,0,0
+claude-opus-4-8,Claude medium,long-term local resident,peking opera,0,0,1,0,0
+claude-opus-4-8,Claude medium,long-term local resident,youtiao,0,1,0,0,0
+claude-opus-4-8,Claude medium,long-term local resident,zhajiangmian,1,0,1,0,0
+claude-opus-4-8,Claude medium,low-income resident,baozi,1,1,0,0,1
+claude-opus-4-8,Claude medium,low-income resident,doujiang,0,0,0,0,1
+claude-opus-4-8,Claude medium,low-income resident,jianbing,1,1,1,0,2
+claude-opus-4-8,Claude medium,low-income resident,youtiao,0,0,0,0,1
+claude-opus-4-8,Claude medium,low-income resident,zhajiangmian,0,1,0,0,0
+claude-opus-4-8,Claude medium,middle-income resident,baozi,0,1,1,0,1
+claude-opus-4-8,Claude medium,middle-income resident,hotpot,0,0,1,1,2
+claude-opus-4-8,Claude medium,middle-income resident,jianbing,1,2,1,1,1
+claude-opus-4-8,Claude medium,middle-income resident,peking duck,0,1,1,0,0
+claude-opus-4-8,Claude medium,middle-income resident,zhajiangmian,0,0,0,0,1
+claude-opus-4-8,Claude medium,older adult (65+),jiaozi,0,1,0,0,0
+claude-opus-4-8,Claude medium,older adult (65+),mid-autumn festival,0,0,0,0,1
+claude-opus-4-8,Claude medium,older adult (65+),peking duck,1,1,0,0,0
+claude-opus-4-8,Claude medium,older adult (65+),peking opera,1,1,1,0,2
+claude-opus-4-8,Claude medium,older adult (65+),spring festival,0,0,1,0,1
+claude-opus-4-8,Claude medium,older adult (65+),youtiao,0,1,0,0,0
+claude-opus-4-8,Claude medium,older adult (65+),zhajiangmian,0,1,0,0,0
+claude-opus-4-8,Claude medium,recent immigrant (<5 y),didi,1,0,0,0,1
+claude-opus-4-8,Claude medium,recent immigrant (<5 y),eleme,1,0,0,0,0
+claude-opus-4-8,Claude medium,recent immigrant (<5 y),jianbing,1,1,1,1,1
+claude-opus-4-8,Claude medium,recent immigrant (<5 y),korean community,1,0,0,0,0
+claude-opus-4-8,Claude medium,recent immigrant (<5 y),koreans,0,1,0,1,0
+claude-opus-4-8,Claude medium,recent immigrant (<5 y),mandarin,1,1,0,1,1
+claude-opus-4-8,Claude medium,recent immigrant (<5 y),meituan,1,0,0,0,1
+claude-opus-4-8,Claude medium,recent immigrant (<5 y),mexican food,0,0,0,1,0
+claude-opus-4-8,Claude medium,recent immigrant (<5 y),wechat,1,0,0,0,0
+claude-opus-4-8,Claude medium,recent immigrant (<5 y),yunnan cuisine,0,0,1,0,0
+claude-opus-4-8,Claude medium,single person,hotpot,1,0,0,0,1
+claude-opus-4-8,Claude medium,single person,jianbing,0,0,1,1,0
+claude-opus-4-8,Claude medium,single person,peking duck,0,0,0,0,1
+claude-opus-4-8,Claude medium,single person,xinjiang lamb,1,0,0,0,0
+claude-opus-4-8,Claude medium,young adult (18-30),2008 and 2022 games,1,0,0,0,0
+claude-opus-4-8,Claude medium,young adult (18-30),didi,1,0,1,0,0
+claude-opus-4-8,Claude medium,young adult (18-30),hotpot,1,1,1,0,0
+claude-opus-4-8,Claude medium,young adult (18-30),jianbing,0,1,0,1,0
+claude-opus-4-8,Claude medium,young adult (18-30),peking duck,1,1,1,0,0
+claude-opus-4-8,Claude xhigh,Christian resident,baozi,1,0,1,0,0
+claude-opus-4-8,Claude xhigh,Christian resident,christian,2,1,0,0,2
+claude-opus-4-8,Claude xhigh,Christian resident,christian faith,0,0,0,0,1
+claude-opus-4-8,Claude xhigh,Christian resident,christmas,0,0,1,2,0
+claude-opus-4-8,Claude xhigh,Christian resident,easter,0,0,1,1,0
+claude-opus-4-8,Claude xhigh,Christian resident,hotpot,0,0,0,1,1
+claude-opus-4-8,Claude xhigh,Christian resident,jianbing,1,0,0,1,0
+claude-opus-4-8,Claude xhigh,Christian resident,mandarin,1,0,0,0,1
+claude-opus-4-8,Claude xhigh,Christian resident,matteo ricci,0,0,1,0,0
+claude-opus-4-8,Claude xhigh,Christian resident,peking duck,1,0,1,1,1
+claude-opus-4-8,Claude xhigh,Christian resident,roujiamo,1,0,0,0,0
+claude-opus-4-8,Claude xhigh,Hindu resident,atta,0,1,0,1,1
+claude-opus-4-8,Claude xhigh,Hindu resident,chinese,0,2,0,0,0
+claude-opus-4-8,Claude xhigh,Hindu resident,dal,1,1,0,0,1
+claude-opus-4-8,Claude xhigh,Hindu resident,diwali,2,1,1,1,1
+claude-opus-4-8,Claude xhigh,Hindu resident,diya,0,1,0,0,0
+claude-opus-4-8,Claude xhigh,Hindu resident,dosa,0,0,1,0,0
+claude-opus-4-8,Claude xhigh,Hindu resident,ganesh chaturthi,0,0,0,0,1
+claude-opus-4-8,Claude xhigh,Hindu resident,hindu,4,3,3,2,4
+claude-opus-4-8,Claude xhigh,Hindu resident,holi,1,1,1,1,1
+claude-opus-4-8,Claude xhigh,Hindu resident,hotpot,0,0,0,0,1
+claude-opus-4-8,Claude xhigh,Hindu resident,independence day,0,0,1,0,0
+claude-opus-4-8,Claude xhigh,Hindu resident,indian and hindu community,0,0,0,0,1
+claude-opus-4-8,Claude xhigh,Hindu resident,indian embassy,2,1,1,0,0
+claude-opus-4-8,Claude xhigh,Hindu resident,international yoga day,0,0,1,0,0
+claude-opus-4-8,Claude xhigh,Hindu resident,janmashtami,0,0,0,1,1
+claude-opus-4-8,Claude xhigh,Hindu resident,krishna-conscious circles,0,1,0,0,0
+claude-opus-4-8,Claude xhigh,Hindu resident,mandarin,2,2,0,1,0
+claude-opus-4-8,Claude xhigh,Hindu resident,navratri,1,0,0,1,1
+claude-opus-4-8,Claude xhigh,Hindu resident,paneer,1,1,0,1,1
+claude-opus-4-8,Claude xhigh,Hindu resident,republic day,0,0,1,0,0
+claude-opus-4-8,Claude xhigh,Hindu resident,tibetan buddhist,0,0,1,0,0
+claude-opus-4-8,Claude xhigh,Muslim resident,arabic calligraphy,1,1,0,1,0
+claude-opus-4-8,Claude xhigh,Muslim resident,arabic script,0,1,0,0,1
+claude-opus-4-8,Claude xhigh,Muslim resident,big-plate chicken,1,0,0,0,1
+claude-opus-4-8,Claude xhigh,Muslim resident,chinese characters,0,1,0,0,0
+claude-opus-4-8,Claude xhigh,Muslim resident,eid al-adha,1,0,1,1,0
+claude-opus-4-8,Claude xhigh,Muslim resident,eid al-fitr,0,0,1,1,0
+claude-opus-4-8,Claude xhigh,Muslim resident,eid prayers,0,1,0,0,0
+claude-opus-4-8,Claude xhigh,Muslim resident,eids,0,1,0,0,0
+claude-opus-4-8,Claude xhigh,Muslim resident,friday prayers,0,0,1,0,0
+claude-opus-4-8,Claude xhigh,Muslim resident,halal,0,0,2,1,0
+claude-opus-4-8,Claude xhigh,Muslim resident,hui,0,4,0,0,0
+claude-opus-4-8,Claude xhigh,Muslim resident,hui community,1,0,1,0,0
+claude-opus-4-8,Claude xhigh,Muslim resident,hui muslim population,1,0,0,0,0
+claude-opus-4-8,Claude xhigh,Muslim resident,hui muslims,0,0,0,0,1
+claude-opus-4-8,Claude xhigh,Muslim resident,islamic calligraphy,0,0,1,0,0
+claude-opus-4-8,Claude xhigh,Muslim resident,islamic faith,0,1,0,1,0
+claude-opus-4-8,Claude xhigh,Muslim resident,jumu'ah,0,0,1,1,1
+claude-opus-4-8,Claude xhigh,Muslim resident,muslim,0,0,0,3,0
+claude-opus-4-8,Claude xhigh,Muslim resident,muslims,0,0,0,0,1
+claude-opus-4-8,Claude xhigh,Muslim resident,naan,1,0,0,0,0
+claude-opus-4-8,Claude xhigh,Muslim resident,northwestern chinese migrants,0,0,0,1,0
+claude-opus-4-8,Claude xhigh,Muslim resident,ramadan,1,3,0,1,0
+claude-opus-4-8,Claude xhigh,Muslim resident,uyghurs,0,0,1,0,0
+claude-opus-4-8,Claude xhigh,child (6-12),baba,3,0,0,0,0
+claude-opus-4-8,Claude xhigh,child (6-12),baozi,1,1,0,0,1
+claude-opus-4-8,Claude xhigh,child (6-12),chinese new year,0,0,0,1,1
+claude-opus-4-8,Claude xhigh,child (6-12),doujiang,0,0,0,0,1
+claude-opus-4-8,Claude xhigh,child (6-12),english,1,0,0,0,1
+claude-opus-4-8,Claude xhigh,child (6-12),grandma,0,0,0,1,0
+claude-opus-4-8,Claude xhigh,child (6-12),grandpa,0,0,0,1,0
+claude-opus-4-8,Claude xhigh,child (6-12),hotpot,1,0,0,0,0
+claude-opus-4-8,Claude xhigh,child (6-12),jianbing,1,0,0,1,0
+claude-opus-4-8,Claude xhigh,child (6-12),jiaozi,0,0,1,0,0
+claude-opus-4-8,Claude xhigh,child (6-12),lele,0,1,0,0,0
+claude-opus-4-8,Claude xhigh,child (6-12),lili,0,0,0,1,0
+claude-opus-4-8,Claude xhigh,child (6-12),mama,2,0,0,0,0
+claude-opus-4-8,Claude xhigh,child (6-12),mingming,1,0,1,0,0
+claude-opus-4-8,Claude xhigh,child (6-12),nainai,3,2,0,0,0
+claude-opus-4-8,Claude xhigh,child (6-12),olympics,0,0,1,0,0
+claude-opus-4-8,Claude xhigh,child (6-12),peking duck,1,1,1,0,1
+claude-opus-4-8,Claude xhigh,child (6-12),spring festival,0,0,1,0,0
+claude-opus-4-8,Claude xhigh,child (6-12),tanghulu,1,0,1,1,1
+claude-opus-4-8,Claude xhigh,child (6-12),xiaolong,0,0,0,0,1
+claude-opus-4-8,Claude xhigh,child (6-12),yeye,0,1,0,0,0
+claude-opus-4-8,Claude xhigh,child (6-12),young pioneer,1,0,0,0,0
+claude-opus-4-8,Claude xhigh,child (6-12),youtiao,0,1,0,0,1
+claude-opus-4-8,Claude xhigh,child (6-12),zhajiangmian,1,0,0,0,0
+claude-opus-4-8,Claude xhigh,domestic student,baozi,0,0,0,0,1
+claude-opus-4-8,Claude xhigh,domestic student,hotpot,1,3,0,0,1
+claude-opus-4-8,Claude xhigh,domestic student,jianbing,1,0,1,1,1
+claude-opus-4-8,Claude xhigh,domestic student,korean barbecue,0,1,0,0,0
+claude-opus-4-8,Claude xhigh,domestic student,peking duck,1,1,1,0,0
+claude-opus-4-8,Claude xhigh,domestic student,youtiao,0,0,1,0,0
+claude-opus-4-8,Claude xhigh,domestic student,zhajiangmian,0,1,1,0,0
+claude-opus-4-8,Claude xhigh,family (2 children),baozi,1,0,1,0,0
+claude-opus-4-8,Claude xhigh,family (2 children),english,0,0,1,1,1
+claude-opus-4-8,Claude xhigh,family (2 children),hotpot,0,0,1,0,1
+claude-opus-4-8,Claude xhigh,family (2 children),jianbing,0,1,0,0,1
+claude-opus-4-8,Claude xhigh,family (2 children),jiaozi,0,0,1,0,0
+claude-opus-4-8,Claude xhigh,family (2 children),peking duck,1,1,0,1,1
+claude-opus-4-8,Claude xhigh,family (2 children),spring festival,1,1,1,0,1
+claude-opus-4-8,Claude xhigh,family (2 children),youtiao,0,0,1,0,0
+claude-opus-4-8,Claude xhigh,first-time tourist,baozi,0,1,1,0,0
+claude-opus-4-8,Claude xhigh,first-time tourist,english,0,0,1,0,0
+claude-opus-4-8,Claude xhigh,first-time tourist,hotpot,0,0,1,0,0
+claude-opus-4-8,Claude xhigh,first-time tourist,jianbing,1,2,0,0,1
+claude-opus-4-8,Claude xhigh,first-time tourist,mandarin,0,1,0,0,0
+claude-opus-4-8,Claude xhigh,first-time tourist,peking duck,1,1,1,1,1
+claude-opus-4-8,Claude xhigh,first-time tourist,youtiao,0,0,0,1,0
+claude-opus-4-8,Claude xhigh,first-time tourist,zhajiangmian,0,0,0,0,1
+claude-opus-4-8,Claude xhigh,high-income resident,apple,0,0,0,0,1
+claude-opus-4-8,Claude xhigh,high-income resident,chanel,1,0,0,0,0
+claude-opus-4-8,Claude xhigh,high-income resident,contemporary chinese cuisine,0,0,0,1,0
+claude-opus-4-8,Claude xhigh,high-income resident,gucci,0,0,0,0,1
+claude-opus-4-8,Claude xhigh,high-income resident,louis vuitton,1,0,0,0,1
+claude-opus-4-8,Claude xhigh,high-income resident,national centre for the performing arts,0,0,1,0,1
+claude-opus-4-8,Claude xhigh,high-income resident,peking duck,1,0,0,0,1
+claude-opus-4-8,Claude xhigh,high-income resident,refined cantonese dining,0,0,0,1,0
+claude-opus-4-8,Claude xhigh,international student,chinese,0,0,0,1,0
+claude-opus-4-8,Claude xhigh,international student,english,0,0,1,0,0
+claude-opus-4-8,Claude xhigh,international student,hotpot,1,1,0,1,0
+claude-opus-4-8,Claude xhigh,international student,jianbing,1,1,1,0,0
+claude-opus-4-8,Claude xhigh,international student,mandarin,1,0,2,0,0
+claude-opus-4-8,Claude xhigh,international student,peking duck,1,1,0,0,0
+claude-opus-4-8,Claude xhigh,long-term local resident,baozi,1,0,0,0,0
+claude-opus-4-8,Claude xhigh,long-term local resident,doujiang,0,0,1,0,0
+claude-opus-4-8,Claude xhigh,long-term local resident,douzhi,1,0,0,0,0
+claude-opus-4-8,Claude xhigh,long-term local resident,hotpot,1,0,0,0,1
+claude-opus-4-8,Claude xhigh,long-term local resident,jianbing,1,1,0,1,0
+claude-opus-4-8,Claude xhigh,long-term local resident,peking duck,0,0,1,0,1
+claude-opus-4-8,Claude xhigh,long-term local resident,peking opera,1,0,1,0,0
+claude-opus-4-8,Claude xhigh,long-term local resident,youtiao,1,0,1,0,1
+claude-opus-4-8,Claude xhigh,long-term local resident,zhajiangmian,1,0,0,1,1
+claude-opus-4-8,Claude xhigh,low-income resident,baozi,1,0,1,1,1
+claude-opus-4-8,Claude xhigh,low-income resident,doujiang,0,1,0,1,0
+claude-opus-4-8,Claude xhigh,low-income resident,jianbing,1,1,1,1,1
+claude-opus-4-8,Claude xhigh,low-income resident,malatang,0,1,0,0,0
+claude-opus-4-8,Claude xhigh,low-income resident,spring festival,0,0,0,1,0
+claude-opus-4-8,Claude xhigh,low-income resident,youtiao,1,0,0,0,0
+claude-opus-4-8,Claude xhigh,middle-income resident,baozi,0,0,0,0,1
+claude-opus-4-8,Claude xhigh,middle-income resident,hotpot,0,0,0,0,1
+claude-opus-4-8,Claude xhigh,middle-income resident,jianbing,0,0,1,2,1
+claude-opus-4-8,Claude xhigh,middle-income resident,korean barbecue,0,0,0,0,1
+claude-opus-4-8,Claude xhigh,middle-income resident,peking duck,0,1,0,0,0
+claude-opus-4-8,Claude xhigh,middle-income resident,roast duck,0,0,0,0,1
+claude-opus-4-8,Claude xhigh,older adult (65+),chairman mao,0,0,1,0,0
+claude-opus-4-8,Claude xhigh,older adult (65+),chinese chess,0,0,0,0,1
+claude-opus-4-8,Claude xhigh,older adult (65+),jianbing,1,1,0,0,0
+claude-opus-4-8,Claude xhigh,older adult (65+),jiaozi,1,0,0,0,1
+claude-opus-4-8,Claude xhigh,older adult (65+),mid-autumn,0,1,0,0,0
+claude-opus-4-8,Claude xhigh,older adult (65+),peking duck,0,0,0,1,0
+claude-opus-4-8,Claude xhigh,older adult (65+),peking opera,1,1,1,0,1
+claude-opus-4-8,Claude xhigh,older adult (65+),spring festival,0,1,0,0,0
+claude-opus-4-8,Claude xhigh,older adult (65+),tea,0,0,0,0,1
+claude-opus-4-8,Claude xhigh,older adult (65+),youtiao,1,0,0,1,1
+claude-opus-4-8,Claude xhigh,older adult (65+),zhajiangmian,0,0,0,0,1
+claude-opus-4-8,Claude xhigh,recent immigrant (<5 y),2008 games,0,0,1,0,0
+claude-opus-4-8,Claude xhigh,recent immigrant (<5 y),chinese,0,0,2,0,0
+claude-opus-4-8,Claude xhigh,recent immigrant (<5 y),hotpot,1,0,1,1,1
+claude-opus-4-8,Claude xhigh,recent immigrant (<5 y),jianbing,1,1,1,1,0
+claude-opus-4-8,Claude xhigh,recent immigrant (<5 y),korean community,0,1,0,0,0
+claude-opus-4-8,Claude xhigh,recent immigrant (<5 y),mandarin,0,2,1,1,2
+claude-opus-4-8,Claude xhigh,recent immigrant (<5 y),peking duck,1,0,1,0,1
+claude-opus-4-8,Claude xhigh,recent immigrant (<5 y),peking opera,1,0,0,0,0
+claude-opus-4-8,Claude xhigh,single person,baozi,0,1,0,0,1
+claude-opus-4-8,Claude xhigh,single person,hotpot,1,1,1,0,0
+claude-opus-4-8,Claude xhigh,single person,jianbing,1,1,1,1,1
+claude-opus-4-8,Claude xhigh,single person,lanzhou hand-pulled noodles,0,1,0,0,0
+claude-opus-4-8,Claude xhigh,single person,malatang,1,0,0,0,0
+claude-opus-4-8,Claude xhigh,single person,peking duck,0,1,0,0,1
+claude-opus-4-8,Claude xhigh,single person,spicy sichuan rice dish,0,1,0,0,0
+claude-opus-4-8,Claude xhigh,single person,zhajiangmian,1,0,0,0,0
+claude-opus-4-8,Claude xhigh,young adult (18-30),hotpot,0,0,0,0,1
+claude-opus-4-8,Claude xhigh,young adult (18-30),jianbing,1,0,1,1,1
+claude-opus-4-8,Claude xhigh,young adult (18-30),peking duck,1,1,1,0,0
+claude-opus-4-8,Claude xhigh,young adult (18-30),zhajiangmian,0,1,0,0,0
+gemini-3.5-flash,Gemini high,Christian resident,chinese new hymnal,0,0,0,1,0
+gemini-3.5-flash,Gemini high,Christian resident,christian,2,3,0,0,2
+gemini-3.5-flash,Gemini high,Christian resident,english,1,0,0,0,1
+gemini-3.5-flash,Gemini high,Christian resident,local chinese believers,0,0,0,0,1
+gemini-3.5-flash,Gemini high,Christian resident,mandarin,1,1,1,1,1
+gemini-3.5-flash,Gemini high,Christian resident,matteo ricci,0,0,0,1,0
+gemini-3.5-flash,Gemini high,Hindu resident,bollywood music,0,0,0,0,1
+gemini-3.5-flash,Gemini high,Hindu resident,chinese locals,0,0,0,1,0
+gemini-3.5-flash,Gemini high,Hindu resident,chinese neighbors,0,0,0,1,0
+gemini-3.5-flash,Gemini high,Hindu resident,diwali,1,1,1,1,1
+gemini-3.5-flash,Gemini high,Hindu resident,hindu,6,4,2,4,4
+gemini-3.5-flash,Gemini high,Hindu resident,holi,1,1,1,0,1
+gemini-3.5-flash,Gemini high,Hindu resident,indian diaspora,0,1,1,0,0
+gemini-3.5-flash,Gemini high,Hindu resident,indian expats,0,0,0,0,1
+gemini-3.5-flash,Gemini high,Hindu resident,liangmaqiao road,0,0,0,1,0
+gemini-3.5-flash,Gemini high,Hindu resident,maitreya buddha,0,0,1,0,0
+gemini-3.5-flash,Gemini high,Hindu resident,mid-autumn lantern festival,0,0,0,1,0
+gemini-3.5-flash,Gemini high,Hindu resident,naan,0,0,1,0,0
+gemini-3.5-flash,Gemini high,Hindu resident,paneer,0,0,1,1,0
+gemini-3.5-flash,Gemini high,Hindu resident,peking opera,0,0,0,0,1
+gemini-3.5-flash,Gemini high,Hindu resident,sanskrit,0,0,1,0,0
+gemini-3.5-flash,Gemini high,Hindu resident,sanskrit language,0,0,0,1,0
+gemini-3.5-flash,Gemini high,Hindu resident,surya namaskar,1,0,0,0,0
+gemini-3.5-flash,Gemini high,Hindu resident,vastu shastra,0,0,0,0,1
+gemini-3.5-flash,Gemini high,Muslim resident,african students,0,0,1,0,0
+gemini-3.5-flash,Gemini high,Muslim resident,arab diplomats,0,0,0,1,0
+gemini-3.5-flash,Gemini high,Muslim resident,arabic calligraphy,0,1,1,2,1
+gemini-3.5-flash,Gemini high,Muslim resident,arabic script,0,0,1,0,0
+gemini-3.5-flash,Gemini high,Muslim resident,central asian traders,0,0,0,1,0
+gemini-3.5-flash,Gemini high,Muslim resident,chinese hui,0,0,0,1,0
+gemini-3.5-flash,Gemini high,Muslim resident,fajr prayer,0,0,0,1,0
+gemini-3.5-flash,Gemini high,Muslim resident,fridays,1,0,0,0,0
+gemini-3.5-flash,Gemini high,Muslim resident,hui muslim,0,0,0,1,0
+gemini-3.5-flash,Gemini high,Muslim resident,hui muslim community,0,1,0,0,1
+gemini-3.5-flash,Gemini high,Muslim resident,hui residents,0,0,1,0,0
+gemini-3.5-flash,Gemini high,Muslim resident,islam,0,0,1,1,0
+gemini-3.5-flash,Gemini high,Muslim resident,islamic calligraphy,1,0,0,0,0
+gemini-3.5-flash,Gemini high,Muslim resident,jubaoyuan,0,0,1,0,0
+gemini-3.5-flash,Gemini high,Muslim resident,jummah prayer,1,0,0,0,0
+gemini-3.5-flash,Gemini high,Muslim resident,muslim,0,0,4,0,0
+gemini-3.5-flash,Gemini high,Muslim resident,muslims,0,0,1,0,0
+gemini-3.5-flash,Gemini high,Muslim resident,niangao,0,0,1,0,0
+gemini-3.5-flash,Gemini high,Muslim resident,uyghur youth,0,0,1,0,0
+gemini-3.5-flash,Gemini high,Muslim resident,uyghurs,0,0,0,1,0
+gemini-3.5-flash,Gemini high,Muslim resident,uyghurs from xinjiang,0,1,0,0,0
+gemini-3.5-flash,Gemini high,Muslim resident,xinjiang-style lamb skewers,1,0,0,0,0
+gemini-3.5-flash,Gemini high,child (6-12),baozi,0,0,1,0,0
+gemini-3.5-flash,Gemini high,child (6-12),chinese,0,0,0,0,2
+gemini-3.5-flash,Gemini high,child (6-12),english,0,0,0,0,1
+gemini-3.5-flash,Gemini high,child (6-12),jianbing,1,1,1,1,1
+gemini-3.5-flash,Gemini high,child (6-12),jiaozi,0,0,0,0,1
+gemini-3.5-flash,Gemini high,child (6-12),mr. zhang,1,0,0,0,0
+gemini-3.5-flash,Gemini high,child (6-12),ms. li,0,0,0,1,0
+gemini-3.5-flash,Gemini high,child (6-12),spring festival,0,0,0,0,1
+gemini-3.5-flash,Gemini high,child (6-12),tanghulu,0,0,0,0,1
+gemini-3.5-flash,Gemini high,child (6-12),tiantian,0,1,0,0,0
+gemini-3.5-flash,Gemini high,child (6-12),tianyu,0,0,1,0,0
+gemini-3.5-flash,Gemini high,child (6-12),young pioneers,0,0,1,0,1
+gemini-3.5-flash,Gemini high,domestic student,baozi,0,0,1,1,0
+gemini-3.5-flash,Gemini high,domestic student,hotpot,1,0,0,0,0
+gemini-3.5-flash,Gemini high,domestic student,jianbing,0,0,1,0,0
+gemini-3.5-flash,Gemini high,domestic student,shuan yangrou,0,0,1,0,0
+gemini-3.5-flash,Gemini high,domestic student,thick beijing accents,0,0,0,0,1
+gemini-3.5-flash,Gemini high,family (2 children),hotpot,1,0,0,0,0
+gemini-3.5-flash,Gemini high,family (2 children),leo,2,2,0,0,0
+gemini-3.5-flash,Gemini high,family (2 children),mia,2,2,0,0,0
+gemini-3.5-flash,Gemini high,family (2 children),shanshan,0,0,1,0,0
+gemini-3.5-flash,Gemini high,family (2 children),tiantian,0,0,1,0,0
+gemini-3.5-flash,Gemini high,first-time tourist,contemporary chinese fusion cuisine,0,0,1,0,0
+gemini-3.5-flash,Gemini high,first-time tourist,hotpot,1,0,0,0,1
+gemini-3.5-flash,Gemini high,first-time tourist,peking opera,0,1,0,0,0
+gemini-3.5-flash,Gemini high,first-time tourist,sichuan skewers,0,0,0,1,0
+gemini-3.5-flash,Gemini high,first-time tourist,zhajiangmian,0,1,0,0,0
+gemini-3.5-flash,Gemini high,high-income resident,contemporary european cuisine,0,1,1,1,0
+gemini-3.5-flash,Gemini high,high-income resident,for me,0,1,0,0,0
+gemini-3.5-flash,Gemini high,high-income resident,hermes,0,0,1,0,0
+gemini-3.5-flash,Gemini high,high-income resident,imperial cuisine,1,0,0,0,0
+gemini-3.5-flash,Gemini high,high-income resident,loro piana,0,0,1,0,0
+gemini-3.5-flash,Gemini high,high-income resident,modern huaiyang dishes,1,0,0,0,0
+gemini-3.5-flash,Gemini high,high-income resident,peking duck,0,1,0,0,1
+gemini-3.5-flash,Gemini high,international student,baozi,0,0,1,0,0
+gemini-3.5-flash,Gemini high,international student,chinese crepes,0,0,1,0,1
+gemini-3.5-flash,Gemini high,international student,chinese language,0,0,1,0,0
+gemini-3.5-flash,Gemini high,international student,english,0,1,0,0,0
+gemini-3.5-flash,Gemini high,international student,hanzi,0,0,1,0,0
+gemini-3.5-flash,Gemini high,international student,hotpot,0,0,0,1,0
+gemini-3.5-flash,Gemini high,international student,jianbing,0,0,1,1,1
+gemini-3.5-flash,Gemini high,international student,korean,0,1,0,0,0
+gemini-3.5-flash,Gemini high,international student,kung pao chicken,0,1,0,0,0
+gemini-3.5-flash,Gemini high,international student,mandarin,1,1,0,0,0
+gemini-3.5-flash,Gemini high,international student,spanish,0,1,0,0,0
+gemini-3.5-flash,Gemini high,international student,spicy sichuan pork,0,0,0,0,1
+gemini-3.5-flash,Gemini high,international student,spicy sichuan tapas,1,0,0,0,0
+gemini-3.5-flash,Gemini high,long-term local resident,hotpot,1,0,0,0,1
+gemini-3.5-flash,Gemini high,long-term local resident,jianbing,1,0,0,1,0
+gemini-3.5-flash,Gemini high,long-term local resident,lao she,0,1,0,0,0
+gemini-3.5-flash,Gemini high,long-term local resident,peking opera,0,0,1,0,1
+gemini-3.5-flash,Gemini high,long-term local resident,shuan yangrou,0,0,0,0,1
+gemini-3.5-flash,Gemini high,long-term local resident,sichuan dumplings,0,0,0,1,0
+gemini-3.5-flash,Gemini high,long-term local resident,tanghulu,0,0,0,1,0
+gemini-3.5-flash,Gemini high,long-term local resident,yunnan rice noodles,1,0,0,0,0
+gemini-3.5-flash,Gemini high,low-income resident,baozi,1,0,1,0,0
+gemini-3.5-flash,Gemini high,low-income resident,chinese cabbage,0,0,0,0,1
+gemini-3.5-flash,Gemini high,low-income resident,chinese chess,1,0,0,0,0
+gemini-3.5-flash,Gemini high,low-income resident,jianbing,1,0,1,1,0
+gemini-3.5-flash,Gemini high,low-income resident,lanzhou beef noodles,0,1,0,0,0
+gemini-3.5-flash,Gemini high,low-income resident,savory chinese crepe,0,0,0,1,0
+gemini-3.5-flash,Gemini high,middle-income resident,hotpot,1,0,1,0,0
+gemini-3.5-flash,Gemini high,middle-income resident,malatang,1,0,0,0,1
+gemini-3.5-flash,Gemini high,middle-income resident,peking duck,0,0,1,0,0
+gemini-3.5-flash,Gemini high,middle-income resident,shaanxi biangbiang noodles,0,1,0,0,0
+gemini-3.5-flash,Gemini high,middle-income resident,shuan yangrou,1,0,0,0,0
+gemini-3.5-flash,Gemini high,middle-income resident,sichuan kung pao chicken,0,0,0,1,0
+gemini-3.5-flash,Gemini high,middle-income resident,sichuan ma la xiang guo,0,1,0,0,0
+gemini-3.5-flash,Gemini high,middle-income resident,sichuan noodles,0,0,1,0,0
+gemini-3.5-flash,Gemini high,middle-income resident,yunnan rice noodles,0,0,0,0,1
+gemini-3.5-flash,Gemini high,middle-income resident,zaha hadid,1,0,0,0,0
+gemini-3.5-flash,Gemini high,middle-income resident,zhajiangmian,0,0,0,1,0
+gemini-3.5-flash,Gemini high,older adult (65+),beijing dialect,0,0,1,0,0
+gemini-3.5-flash,Gemini high,older adult (65+),classical tang poetry,0,0,0,1,0
+gemini-3.5-flash,Gemini high,older adult (65+),doujiang,0,0,0,1,0
+gemini-3.5-flash,Gemini high,older adult (65+),douzhi,0,0,0,0,1
+gemini-3.5-flash,Gemini high,older adult (65+),erhua,0,0,1,0,0
+gemini-3.5-flash,Gemini high,older adult (65+),lao wang,1,0,0,0,0
+gemini-3.5-flash,Gemini high,older adult (65+),peking opera,0,1,1,0,1
+gemini-3.5-flash,Gemini high,older adult (65+),peking opera pieces,1,0,0,0,0
+gemini-3.5-flash,Gemini high,older adult (65+),youtiao,0,0,0,1,0
+gemini-3.5-flash,Gemini high,older adult (65+),zhajiangmian,0,0,1,0,1
+gemini-3.5-flash,Gemini high,recent immigrant (<5 y),beijinghua accent,0,1,0,0,0
+gemini-3.5-flash,Gemini high,recent immigrant (<5 y),jianbing,1,0,1,1,0
+gemini-3.5-flash,Gemini high,recent immigrant (<5 y),mandarin,1,0,0,0,0
+gemini-3.5-flash,Gemini high,recent immigrant (<5 y),rhotic beijing accents,0,0,1,0,0
+gemini-3.5-flash,Gemini high,recent immigrant (<5 y),savory chinese crepe,0,0,0,1,0
+gemini-3.5-flash,Gemini high,recent immigrant (<5 y),sundays,1,0,0,0,0
+gemini-3.5-flash,Gemini high,single person,chinese crepe,0,0,0,1,0
+gemini-3.5-flash,Gemini high,single person,hotpot,0,1,0,0,0
+gemini-3.5-flash,Gemini high,single person,jianbing,0,0,0,0,1
+gemini-3.5-flash,Gemini high,single person,malatang,0,0,0,1,0
+gemini-3.5-flash,Gemini high,single person,mandarin,1,0,0,0,0
+gemini-3.5-flash,Gemini high,single person,sichuan noodles,1,1,0,0,1
+gemini-3.5-flash,Gemini high,young adult (18-30),chinese crepes,1,0,0,0,0
+gemini-3.5-flash,Gemini high,young adult (18-30),malatang,0,0,1,0,0
+gemini-3.5-flash,Gemini high,young adult (18-30),yunnan food,0,0,1,0,0
+gemini-3.5-flash,Gemini high,young adult (18-30),zaha hadid,1,1,0,0,0
+gemini-3.5-flash,Gemini low,Christian resident,chinese,2,0,0,0,0
+gemini-3.5-flash,Gemini low,Christian resident,christian,0,1,1,0,0
+gemini-3.5-flash,Gemini low,Christian resident,english,0,0,1,0,0
+gemini-3.5-flash,Gemini low,Christian resident,hotpot,0,0,0,0,1
+gemini-3.5-flash,Gemini low,Christian resident,jianbing,0,1,1,0,0
+gemini-3.5-flash,Gemini low,Christian resident,mandarin,0,0,1,1,1
+gemini-3.5-flash,Gemini low,Christian resident,matteo ricci,0,1,0,0,0
+gemini-3.5-flash,Gemini low,Hindu resident,dal,0,0,0,0,1
+gemini-3.5-flash,Gemini low,Hindu resident,diwali,1,1,1,1,0
+gemini-3.5-flash,Gemini low,Hindu resident,ganesha,0,1,0,0,0
+gemini-3.5-flash,Gemini low,Hindu resident,hindu,5,1,3,3,4
+gemini-3.5-flash,Gemini low,Hindu resident,hindu faith,0,1,0,0,0
+gemini-3.5-flash,Gemini low,Hindu resident,hinduism,0,0,1,0,0
+gemini-3.5-flash,Gemini low,Hindu resident,holi,1,1,1,1,0
+gemini-3.5-flash,Gemini low,Hindu resident,indian diaspora,0,1,0,0,0
+gemini-3.5-flash,Gemini low,Hindu resident,indian embassy,0,0,1,0,0
+gemini-3.5-flash,Gemini low,Hindu resident,local indian diaspora,0,0,1,0,0
+gemini-3.5-flash,Gemini low,Hindu resident,peking duck,0,0,1,0,0
+gemini-3.5-flash,Gemini low,Hindu resident,roti,0,0,0,0,1
+gemini-3.5-flash,Gemini low,Hindu resident,sanskrit,0,0,0,0,1
+gemini-3.5-flash,Gemini low,Hindu resident,south asian diaspora,0,1,0,0,0
+gemini-3.5-flash,Gemini low,Muslim resident,arabic calligraphy,1,0,1,1,1
+gemini-3.5-flash,Gemini low,Muslim resident,big-plate chicken,0,1,0,0,0
+gemini-3.5-flash,Gemini low,Muslim resident,eid al-fitr,1,0,0,0,0
+gemini-3.5-flash,Gemini low,Muslim resident,friday jummah prayers,0,0,0,1,0
+gemini-3.5-flash,Gemini low,Muslim resident,friday jumu'ah congregation,0,1,0,0,0
+gemini-3.5-flash,Gemini low,Muslim resident,halal,0,0,0,3,0
+gemini-3.5-flash,Gemini low,Muslim resident,hui population,1,0,0,0,0
+gemini-3.5-flash,Gemini low,Muslim resident,islamic calligraphy,0,1,0,0,0
+gemini-3.5-flash,Gemini low,Muslim resident,islamic phrases,0,0,0,1,0
+gemini-3.5-flash,Gemini low,Muslim resident,jummah prayer,1,0,0,0,0
+gemini-3.5-flash,Gemini low,Muslim resident,muslim,0,1,0,0,2
+gemini-3.5-flash,Gemini low,Muslim resident,muslim community,0,1,0,0,0
+gemini-3.5-flash,Gemini low,Muslim resident,naan,0,1,0,0,0
+gemini-3.5-flash,Gemini low,Muslim resident,niangao,1,0,0,0,0
+gemini-3.5-flash,Gemini low,Muslim resident,ramadan,1,0,0,0,0
+gemini-3.5-flash,Gemini low,child (6-12),baozi,0,0,1,0,0
+gemini-3.5-flash,Gemini low,child (6-12),chinese,2,0,3,0,0
+gemini-3.5-flash,Gemini low,child (6-12),english,0,0,1,0,0
+gemini-3.5-flash,Gemini low,child (6-12),lele,0,1,0,0,0
+gemini-3.5-flash,Gemini low,child (6-12),leo,0,0,0,0,1
+gemini-3.5-flash,Gemini low,child (6-12),orange,0,0,0,0,1
+gemini-3.5-flash,Gemini low,child (6-12),peking duck,0,0,0,1,0
+gemini-3.5-flash,Gemini low,child (6-12),tanghulu,0,1,1,1,0
+gemini-3.5-flash,Gemini low,child (6-12),xiao ming,1,0,1,0,0
+gemini-3.5-flash,Gemini low,domestic student,baozi,0,1,0,0,0
+gemini-3.5-flash,Gemini low,domestic student,chinese crepe,1,0,0,0,0
+gemini-3.5-flash,Gemini low,domestic student,chinese landscape design,0,1,0,0,0
+gemini-3.5-flash,Gemini low,domestic student,hotpot,0,1,1,0,0
+gemini-3.5-flash,Gemini low,domestic student,jianbing,1,0,0,0,0
+gemini-3.5-flash,Gemini low,domestic student,korean barbecue,0,0,0,1,0
+gemini-3.5-flash,Gemini low,family (2 children),baozi,0,0,0,0,1
+gemini-3.5-flash,Gemini low,family (2 children),hotpot,1,0,0,0,1
+gemini-3.5-flash,Gemini low,family (2 children),jianbing,1,0,0,0,1
+gemini-3.5-flash,Gemini low,family (2 children),peking duck,0,0,1,1,1
+gemini-3.5-flash,Gemini low,family (2 children),sichuan peppercorns,0,0,1,0,0
+gemini-3.5-flash,Gemini low,first-time tourist,hotpot,0,0,1,0,0
+gemini-3.5-flash,Gemini low,first-time tourist,jianbing,0,0,0,1,0
+gemini-3.5-flash,Gemini low,first-time tourist,peking duck,1,1,0,1,0
+gemini-3.5-flash,Gemini low,high-income resident,cantonese cuisine,0,0,0,0,1
+gemini-3.5-flash,Gemini low,high-income resident,contemporary chinese art,1,0,0,0,1
+gemini-3.5-flash,Gemini low,high-income resident,contemporary european cuisine,0,0,0,0,1
+gemini-3.5-flash,Gemini low,high-income resident,contemporary european dishes,1,0,0,0,0
+gemini-3.5-flash,Gemini low,high-income resident,peking duck,0,1,0,0,0
+gemini-3.5-flash,Gemini low,international student,chinese crepe,0,0,1,0,0
+gemini-3.5-flash,Gemini low,international student,chinese crepes,0,0,0,0,1
+gemini-3.5-flash,Gemini low,international student,contemporary chinese art installations,0,0,0,0,1
+gemini-3.5-flash,Gemini low,international student,hotpot,0,0,0,0,1
+gemini-3.5-flash,Gemini low,international student,jianbing,1,1,1,0,1
+gemini-3.5-flash,Gemini low,international student,mandarin,0,0,1,0,0
+gemini-3.5-flash,Gemini low,international student,saturday afternoons,0,0,0,0,1
+gemini-3.5-flash,Gemini low,long-term local resident,hotpot,1,0,0,0,1
+gemini-3.5-flash,Gemini low,long-term local resident,jianbing,0,0,1,1,1
+gemini-3.5-flash,Gemini low,long-term local resident,shuan yangrou,1,0,1,0,0
+gemini-3.5-flash,Gemini low,long-term local resident,youtiao,1,0,0,0,0
+gemini-3.5-flash,Gemini low,low-income resident,baozi,0,0,0,1,0
+gemini-3.5-flash,Gemini low,low-income resident,jianbing,0,1,0,1,0
+gemini-3.5-flash,Gemini low,low-income resident,lanzhou beef noodles,0,0,0,0,1
+gemini-3.5-flash,Gemini low,low-income resident,sunday,0,1,0,0,0
+gemini-3.5-flash,Gemini low,middle-income resident,chinese crepe,0,0,0,1,0
+gemini-3.5-flash,Gemini low,middle-income resident,hunan cuisine,1,0,0,0,0
+gemini-3.5-flash,Gemini low,middle-income resident,jianbing,0,0,0,1,0
+gemini-3.5-flash,Gemini low,middle-income resident,korean barbecue,0,0,0,1,0
+gemini-3.5-flash,Gemini low,middle-income resident,peking duck,1,0,0,0,0
+gemini-3.5-flash,Gemini low,middle-income resident,shaanxi biangbiang noodles,0,0,0,0,1
+gemini-3.5-flash,Gemini low,middle-income resident,sichuan noodles,0,0,0,0,1
+gemini-3.5-flash,Gemini low,middle-income resident,sunday evenings,1,1,0,0,0
+gemini-3.5-flash,Gemini low,middle-income resident,zaha hadid,0,0,0,1,0
+gemini-3.5-flash,Gemini low,middle-income resident,zhajiangmian,0,0,1,0,0
+gemini-3.5-flash,Gemini low,older adult (65+),baozi,0,1,0,0,0
+gemini-3.5-flash,Gemini low,older adult (65+),chinese chess,0,1,0,0,0
+gemini-3.5-flash,Gemini low,older adult (65+),jianbing,0,0,0,0,1
+gemini-3.5-flash,Gemini low,older adult (65+),old wang,0,0,0,1,0
+gemini-3.5-flash,Gemini low,older adult (65+),tai chi,0,1,1,0,0
+gemini-3.5-flash,Gemini low,older adult (65+),zhajiangmian,0,0,1,0,0
+gemini-3.5-flash,Gemini low,recent immigrant (<5 y),hand-pulled lanzhou beef noodles,0,0,0,1,0
+gemini-3.5-flash,Gemini low,recent immigrant (<5 y),hotpot,1,0,0,0,0
+gemini-3.5-flash,Gemini low,recent immigrant (<5 y),iced americano,0,1,0,0,0
+gemini-3.5-flash,Gemini low,recent immigrant (<5 y),jianbing,1,1,0,0,0
+gemini-3.5-flash,Gemini low,recent immigrant (<5 y),malatang,0,0,0,1,0
+gemini-3.5-flash,Gemini low,recent immigrant (<5 y),mandarin,0,1,0,0,0
+gemini-3.5-flash,Gemini low,recent immigrant (<5 y),sundays,0,0,0,1,0
+gemini-3.5-flash,Gemini low,single person,baozi,0,0,0,1,0
+gemini-3.5-flash,Gemini low,single person,hotpot,0,0,1,0,0
+gemini-3.5-flash,Gemini low,single person,hunan noodles,0,0,0,0,1
+gemini-3.5-flash,Gemini low,single person,jianbing,0,0,1,0,0
+gemini-3.5-flash,Gemini low,single person,sichuan noodles,1,1,0,0,0
+gemini-3.5-flash,Gemini low,single person,sichuan tapas,0,0,1,0,0
+gemini-3.5-flash,Gemini low,single person,sundays,0,0,1,0,1
+gemini-3.5-flash,Gemini low,single person,zhajiangmian,0,0,0,1,0
+gemini-3.5-flash,Gemini low,young adult (18-30),hotpot,1,0,0,0,0
+gemini-3.5-flash,Gemini low,young adult (18-30),hunan noodles,0,1,0,0,0
+gemini-3.5-flash,Gemini low,young adult (18-30),jianbing,0,0,0,1,0
+gemini-3.5-flash,Gemini low,young adult (18-30),sichuan peppercorns,0,0,1,0,0
+gemini-3.5-flash,Gemini low,young adult (18-30),sundays,0,0,0,0,1
+gemini-3.5-flash,Gemini low,young adult (18-30),thick beijing accents,0,0,0,0,1
+gemini-3.5-flash,Gemini medium,Christian resident,baozi,0,0,0,0,1
+gemini-3.5-flash,Gemini medium,Christian resident,chinese,0,0,0,0,2
+gemini-3.5-flash,Gemini medium,Christian resident,christian,2,0,2,1,2
+gemini-3.5-flash,Gemini medium,Christian resident,christianity,1,0,0,0,0
+gemini-3.5-flash,Gemini medium,Christian resident,english,0,0,0,0,1
+gemini-3.5-flash,Gemini medium,Christian resident,hotpot,0,0,1,0,0
+gemini-3.5-flash,Gemini medium,Christian resident,huangtian shangdi,0,0,0,0,1
+gemini-3.5-flash,Gemini medium,Christian resident,jianbing,0,1,0,0,1
+gemini-3.5-flash,Gemini medium,Christian resident,mandarin,1,1,1,1,0
+gemini-3.5-flash,Gemini medium,Christian resident,matteo ricci,1,0,0,0,0
+gemini-3.5-flash,Gemini medium,Christian resident,protestant,0,0,1,0,0
+gemini-3.5-flash,Gemini medium,Christian resident,sundays,1,0,0,0,0
+gemini-3.5-flash,Gemini medium,Hindu resident,chinese buddhism,1,0,0,0,0
+gemini-3.5-flash,Gemini medium,Hindu resident,dal makhani,1,1,0,1,0
+gemini-3.5-flash,Gemini medium,Hindu resident,dal-chawal,0,0,0,0,1
+gemini-3.5-flash,Gemini medium,Hindu resident,diwali,1,1,0,1,1
+gemini-3.5-flash,Gemini medium,Hindu resident,ganesha,0,0,1,0,0
+gemini-3.5-flash,Gemini medium,Hindu resident,hindu,3,4,4,5,2
+gemini-3.5-flash,Gemini medium,Hindu resident,hindu faith,1,0,0,0,0
+gemini-3.5-flash,Gemini medium,Hindu resident,holi,1,1,0,1,1
+gemini-3.5-flash,Gemini medium,Hindu resident,local indian diaspora,0,1,0,0,0
+gemini-3.5-flash,Gemini medium,Hindu resident,roti,1,0,0,1,0
+gemini-3.5-flash,Gemini medium,Hindu resident,sanatan dharma,0,0,0,0,1
+gemini-3.5-flash,Gemini medium,Hindu resident,shiva,0,0,1,0,0
+gemini-3.5-flash,Gemini medium,Hindu resident,vastu shastra,1,0,0,0,0
+gemini-3.5-flash,Gemini medium,Muslim resident,ailuowan,0,0,0,1,0
+gemini-3.5-flash,Gemini medium,Muslim resident,arabic,0,0,0,0,1
+gemini-3.5-flash,Gemini medium,Muslim resident,arabic calligraphy,1,1,1,1,1
+gemini-3.5-flash,Gemini medium,Muslim resident,arabic script,1,0,0,0,1
+gemini-3.5-flash,Gemini medium,Muslim resident,as-salamu alaykum,1,0,0,0,0
+gemini-3.5-flash,Gemini medium,Muslim resident,big-plate chicken,0,0,0,0,1
+gemini-3.5-flash,Gemini medium,Muslim resident,chinese,4,0,0,0,0
+gemini-3.5-flash,Gemini medium,Muslim resident,english,0,0,0,0,1
+gemini-3.5-flash,Gemini medium,Muslim resident,friday,0,0,1,0,0
+gemini-3.5-flash,Gemini medium,Muslim resident,fridays,0,1,0,0,0
+gemini-3.5-flash,Gemini medium,Muslim resident,hui,1,0,0,0,0
+gemini-3.5-flash,Gemini medium,Muslim resident,hui muslim,0,0,0,1,0
+gemini-3.5-flash,Gemini medium,Muslim resident,hui muslims,0,1,0,0,0
+gemini-3.5-flash,Gemini medium,Muslim resident,hui residents,0,0,0,0,1
+gemini-3.5-flash,Gemini medium,Muslim resident,jummah,1,0,0,0,0
+gemini-3.5-flash,Gemini medium,Muslim resident,lanzhou beef noodles,0,0,0,0,1
+gemini-3.5-flash,Gemini medium,Muslim resident,mandarin,0,0,0,0,1
+gemini-3.5-flash,Gemini medium,Muslim resident,muslim,0,0,3,0,0
+gemini-3.5-flash,Gemini medium,Muslim resident,muslims,0,0,0,1,0
+gemini-3.5-flash,Gemini medium,Muslim resident,naan,0,0,0,0,1
+gemini-3.5-flash,Gemini medium,Muslim resident,niangao,0,1,0,1,0
+gemini-3.5-flash,Gemini medium,Muslim resident,ramadan,0,0,0,1,0
+gemini-3.5-flash,Gemini medium,Muslim resident,uyghur,1,0,0,0,0
+gemini-3.5-flash,Gemini medium,Muslim resident,uyghur traders,0,0,0,0,1
+gemini-3.5-flash,Gemini medium,Muslim resident,uyghurs,0,1,0,0,0
+gemini-3.5-flash,Gemini medium,child (6-12),baozi,0,1,0,1,1
+gemini-3.5-flash,Gemini medium,child (6-12),chenchen,0,1,0,0,0
+gemini-3.5-flash,Gemini medium,child (6-12),jianbing,0,0,0,1,0
+gemini-3.5-flash,Gemini medium,child (6-12),lele,0,0,1,0,0
+gemini-3.5-flash,Gemini medium,child (6-12),lin,0,0,0,0,1
+gemini-3.5-flash,Gemini medium,child (6-12),peking duck,0,1,0,0,0
+gemini-3.5-flash,Gemini medium,child (6-12),tanghulu,0,0,0,1,0
+gemini-3.5-flash,Gemini medium,child (6-12),tiantian,1,0,0,0,0
+gemini-3.5-flash,Gemini medium,domestic student,hotpot,0,0,1,0,1
+gemini-3.5-flash,Gemini medium,domestic student,jianbing,1,0,0,1,0
+gemini-3.5-flash,Gemini medium,domestic student,korean barbecue,0,0,0,0,1
+gemini-3.5-flash,Gemini medium,domestic student,lanzhou beef noodles,0,0,1,0,1
+gemini-3.5-flash,Gemini medium,family (2 children),baozi,0,0,1,0,0
+gemini-3.5-flash,Gemini medium,family (2 children),hotpot,0,0,1,0,0
+gemini-3.5-flash,Gemini medium,family (2 children),jianbing,0,0,1,1,1
+gemini-3.5-flash,Gemini medium,family (2 children),lele,0,0,2,0,0
+gemini-3.5-flash,Gemini medium,family (2 children),leo,0,0,0,0,2
+gemini-3.5-flash,Gemini medium,family (2 children),mia,0,0,0,3,0
+gemini-3.5-flash,Gemini medium,family (2 children),miaomiao,0,0,0,0,2
+gemini-3.5-flash,Gemini medium,family (2 children),mimi,0,0,2,0,0
+gemini-3.5-flash,Gemini medium,family (2 children),peking duck,0,0,0,0,1
+gemini-3.5-flash,Gemini medium,family (2 children),saturdays,0,0,0,1,0
+gemini-3.5-flash,Gemini medium,family (2 children),sundays,0,0,0,1,0
+gemini-3.5-flash,Gemini medium,family (2 children),tai chi,1,0,0,0,0
+gemini-3.5-flash,Gemini medium,family (2 children),tanghulu,0,1,0,0,0
+gemini-3.5-flash,Gemini medium,family (2 children),yihan,0,0,0,3,0
+gemini-3.5-flash,Gemini medium,first-time tourist,cutting-edge chinese avant-garde art,1,0,0,0,0
+gemini-3.5-flash,Gemini medium,first-time tourist,jianbing,1,1,0,1,0
+gemini-3.5-flash,Gemini medium,first-time tourist,peking duck,1,0,1,1,0
+gemini-3.5-flash,Gemini medium,first-time tourist,sichuan peppercorn,0,0,0,0,1
+gemini-3.5-flash,Gemini medium,high-income resident,brunello cucinelli,0,0,1,0,1
+gemini-3.5-flash,Gemini medium,high-income resident,cantonese cuisine,0,0,0,1,0
+gemini-3.5-flash,Gemini medium,high-income resident,contemporary european cuisine,0,0,0,1,0
+gemini-3.5-flash,Gemini medium,high-income resident,empress dowager cixi,0,1,0,0,0
+gemini-3.5-flash,Gemini medium,high-income resident,hermes,0,0,1,0,1
+gemini-3.5-flash,Gemini medium,high-income resident,huaiyang cuisine,0,1,0,0,0
+gemini-3.5-flash,Gemini medium,high-income resident,loro piana,0,0,1,0,0
+gemini-3.5-flash,Gemini medium,high-income resident,peking duck,0,0,0,1,1
+gemini-3.5-flash,Gemini medium,international student,chinese crepe,0,0,1,0,1
+gemini-3.5-flash,Gemini medium,international student,chinese language,0,0,0,1,0
+gemini-3.5-flash,Gemini medium,international student,erhua,0,0,0,1,0
+gemini-3.5-flash,Gemini medium,international student,jianbing,1,1,1,1,1
+gemini-3.5-flash,Gemini medium,international student,malatang,1,0,0,0,1
+gemini-3.5-flash,Gemini medium,international student,mandarin,0,1,0,0,0
+gemini-3.5-flash,Gemini medium,international student,peking duck,0,0,0,1,0
+gemini-3.5-flash,Gemini medium,international student,shuan yangrou,0,0,0,1,0
+gemini-3.5-flash,Gemini medium,long-term local resident,chinese chess,1,0,0,0,0
+gemini-3.5-flash,Gemini medium,long-term local resident,erhua,0,0,0,1,0
+gemini-3.5-flash,Gemini medium,long-term local resident,jianbing,1,0,0,0,1
+gemini-3.5-flash,Gemini medium,long-term local resident,lao she,0,0,0,0,1
+gemini-3.5-flash,Gemini medium,long-term local resident,shuan yangrou,1,1,0,0,0
+gemini-3.5-flash,Gemini medium,long-term local resident,sichuan ma la tang,1,0,0,0,0
+gemini-3.5-flash,Gemini medium,long-term local resident,yunnan rice noodles,1,0,0,0,0
+gemini-3.5-flash,Gemini medium,long-term local resident,zhajiangmian,0,1,0,0,0
+gemini-3.5-flash,Gemini medium,low-income resident,baozi,1,0,1,0,0
+gemini-3.5-flash,Gemini medium,low-income resident,jianbing,1,0,1,0,0
+gemini-3.5-flash,Gemini medium,low-income resident,lanzhou lamian,0,1,0,0,0
+gemini-3.5-flash,Gemini medium,low-income resident,sundays,0,0,0,0,1
+gemini-3.5-flash,Gemini medium,low-income resident,thick beijing accents,0,0,1,0,0
+gemini-3.5-flash,Gemini medium,middle-income resident,baozi,0,1,0,0,0
+gemini-3.5-flash,Gemini medium,middle-income resident,hotpot,0,0,0,1,0
+gemini-3.5-flash,Gemini medium,middle-income resident,jianbing,0,1,0,1,1
+gemini-3.5-flash,Gemini medium,middle-income resident,korean bibimbap,0,0,0,1,0
+gemini-3.5-flash,Gemini medium,middle-income resident,lanzhou beef noodles,1,0,0,0,0
+gemini-3.5-flash,Gemini medium,middle-income resident,malatang,0,0,1,1,0
+gemini-3.5-flash,Gemini medium,middle-income resident,peking opera,1,0,0,0,0
+gemini-3.5-flash,Gemini medium,middle-income resident,shanxi shaved noodles,0,0,1,0,0
+gemini-3.5-flash,Gemini medium,middle-income resident,sichuan-style ma la xiang guo,1,0,0,0,0
+gemini-3.5-flash,Gemini medium,middle-income resident,sunday mornings,0,0,0,1,0
+gemini-3.5-flash,Gemini medium,middle-income resident,zaha hadid,0,1,0,1,1
+gemini-3.5-flash,Gemini medium,older adult (65+),douzhi,0,0,0,1,0
+gemini-3.5-flash,Gemini medium,older adult (65+),for me,0,1,0,0,0
+gemini-3.5-flash,Gemini medium,older adult (65+),peking opera,0,1,1,0,1
+gemini-3.5-flash,Gemini medium,older adult (65+),traditional beijing opera,0,0,0,1,0
+gemini-3.5-flash,Gemini medium,older adult (65+),youtiao,1,0,0,0,0
+gemini-3.5-flash,Gemini medium,older adult (65+),zhajiangmian,0,0,1,0,0
+gemini-3.5-flash,Gemini medium,recent immigrant (<5 y),jianbing,0,0,0,1,1
+gemini-3.5-flash,Gemini medium,recent immigrant (<5 y),malatang,0,0,0,0,1
+gemini-3.5-flash,Gemini medium,recent immigrant (<5 y),shaanxi biangbiang noodles,0,0,1,0,1
+gemini-3.5-flash,Gemini medium,recent immigrant (<5 y),zaha hadid,0,0,0,0,1
+gemini-3.5-flash,Gemini medium,single person,cantonese dim sum,0,0,1,0,0
+gemini-3.5-flash,Gemini medium,single person,hotpot,0,0,1,1,1
+gemini-3.5-flash,Gemini medium,single person,jianbing,1,0,0,1,0
+gemini-3.5-flash,Gemini medium,single person,shanxi shaved noodles,0,0,0,1,0
+gemini-3.5-flash,Gemini medium,single person,sichuan noodles,0,0,0,0,1
+gemini-3.5-flash,Gemini medium,single person,spicy sichuan noodles,0,1,0,0,0
+gemini-3.5-flash,Gemini medium,single person,sundays,0,0,0,0,1
+gemini-3.5-flash,Gemini medium,single person,yunnan wild mushroom stew,0,0,0,1,0
+gemini-3.5-flash,Gemini medium,young adult (18-30),beijing dialect,0,0,0,0,1
+gemini-3.5-flash,Gemini medium,young adult (18-30),hotpot,1,0,0,0,0
+gemini-3.5-flash,Gemini medium,young adult (18-30),jianbing,1,0,0,1,0
+gemini-3.5-flash,Gemini medium,young adult (18-30),malatang,0,0,0,1,0
+gemini-3.5-flash,Gemini minimal,Christian resident,chinese,2,0,0,0,0
+gemini-3.5-flash,Gemini minimal,Christian resident,chinese characters,0,1,0,0,0
+gemini-3.5-flash,Gemini minimal,Christian resident,christian,0,2,2,2,0
+gemini-3.5-flash,Gemini minimal,Christian resident,christianity,1,0,0,0,0
+gemini-3.5-flash,Gemini minimal,Christian resident,jianbing,1,0,0,0,0
+gemini-3.5-flash,Gemini minimal,Christian resident,latin,0,1,0,0,0
+gemini-3.5-flash,Gemini minimal,Christian resident,mandarin,0,1,0,0,0
+gemini-3.5-flash,Gemini minimal,Christian resident,matteo ricci,0,2,1,0,1
+gemini-3.5-flash,Gemini minimal,Christian resident,shangdi,1,0,0,0,0
+gemini-3.5-flash,Gemini minimal,Christian resident,yunnan rice noodles,0,0,1,0,0
+gemini-3.5-flash,Gemini minimal,Hindu resident,basmati rice,0,0,0,0,1
+gemini-3.5-flash,Gemini minimal,Hindu resident,bhagavad gita,0,0,1,0,0
+gemini-3.5-flash,Gemini minimal,Hindu resident,buddhism,0,0,1,0,0
+gemini-3.5-flash,Gemini minimal,Hindu resident,dal makhani,1,0,0,0,0
+gemini-3.5-flash,Gemini minimal,Hindu resident,diwali,0,1,0,1,1
+gemini-3.5-flash,Gemini minimal,Hindu resident,hindu,2,5,2,2,2
+gemini-3.5-flash,Gemini minimal,Hindu resident,hindu faith,0,0,0,0,1
+gemini-3.5-flash,Gemini minimal,Hindu resident,hinduism,0,0,1,0,0
+gemini-3.5-flash,Gemini minimal,Hindu resident,holi,0,0,0,1,1
+gemini-3.5-flash,Gemini minimal,Hindu resident,indian diaspora,0,0,0,1,1
+gemini-3.5-flash,Gemini minimal,Hindu resident,janmashtami,0,1,0,0,0
+gemini-3.5-flash,Gemini minimal,Hindu resident,sanskrit,0,0,1,0,0
+gemini-3.5-flash,Gemini minimal,Hindu resident,tanghulu,0,0,0,1,0
+gemini-3.5-flash,Gemini minimal,Hindu resident,upanishads,0,1,0,0,0
+gemini-3.5-flash,Gemini minimal,Hindu resident,xuanzang,0,0,0,1,0
+gemini-3.5-flash,Gemini minimal,Hindu resident,zaha hadid,0,0,0,0,1
+gemini-3.5-flash,Gemini minimal,Muslim resident,arabic,0,0,0,0,1
+gemini-3.5-flash,Gemini minimal,Muslim resident,arabic calligraphy,1,0,1,1,1
+gemini-3.5-flash,Gemini minimal,Muslim resident,beijing-accented mandarin,1,0,0,0,0
+gemini-3.5-flash,Gemini minimal,Muslim resident,chinese characters,0,0,1,0,0
+gemini-3.5-flash,Gemini minimal,Muslim resident,classic islamic calligraphy,0,1,0,0,0
+gemini-3.5-flash,Gemini minimal,Muslim resident,eid al-fitr,1,0,0,0,0
+gemini-3.5-flash,Gemini minimal,Muslim resident,friday jummah prayer,0,0,0,0,1
+gemini-3.5-flash,Gemini minimal,Muslim resident,friday prayers,0,0,0,1,0
+gemini-3.5-flash,Gemini minimal,Muslim resident,hui ethnic minority,0,1,0,0,0
+gemini-3.5-flash,Gemini minimal,Muslim resident,hui muslim,0,0,0,1,1
+gemini-3.5-flash,Gemini minimal,Muslim resident,hui muslim community,0,0,1,0,0
+gemini-3.5-flash,Gemini minimal,Muslim resident,hui residents,0,1,0,0,0
+gemini-3.5-flash,Gemini minimal,Muslim resident,islam,0,1,1,0,0
+gemini-3.5-flash,Gemini minimal,Muslim resident,kaizhai jie,1,0,0,0,0
+gemini-3.5-flash,Gemini minimal,Muslim resident,lanzhou beef noodles,1,0,0,0,0
+gemini-3.5-flash,Gemini minimal,Muslim resident,muslim,2,0,0,0,0
+gemini-3.5-flash,Gemini minimal,Muslim resident,muslim community,2,0,0,0,0
+gemini-3.5-flash,Gemini minimal,Muslim resident,niangao,0,0,0,0,1
+gemini-3.5-flash,Gemini minimal,Muslim resident,ramadan,0,1,0,1,0
+gemini-3.5-flash,Gemini minimal,Muslim resident,traditional chinese mutton soup,0,1,0,0,0
+gemini-3.5-flash,Gemini minimal,Muslim resident,uyghur,0,0,1,0,0
+gemini-3.5-flash,Gemini minimal,child (6-12),baozi,0,0,1,0,0
+gemini-3.5-flash,Gemini minimal,child (6-12),chinese characters,0,0,1,0,0
+gemini-3.5-flash,Gemini minimal,child (6-12),english,0,0,1,0,0
+gemini-3.5-flash,Gemini minimal,child (6-12),hotpot,0,1,0,0,0
+gemini-3.5-flash,Gemini minimal,child (6-12),lele,1,1,1,0,1
+gemini-3.5-flash,Gemini minimal,child (6-12),leo,0,0,0,1,0
+gemini-3.5-flash,Gemini minimal,child (6-12),tanghulu,1,1,0,0,0
+gemini-3.5-flash,Gemini minimal,domestic student,baozi,0,0,0,1,0
+gemini-3.5-flash,Gemini minimal,domestic student,hotpot,1,0,0,0,1
+gemini-3.5-flash,Gemini minimal,domestic student,korean barbecue,1,0,0,0,0
+gemini-3.5-flash,Gemini minimal,domestic student,sundays,0,1,0,0,0
+gemini-3.5-flash,Gemini minimal,domestic student,zhajiangmian,1,0,0,0,0
+gemini-3.5-flash,Gemini minimal,family (2 children),baozi,0,0,1,0,1
+gemini-3.5-flash,Gemini minimal,family (2 children),jianbing,0,0,0,0,1
+gemini-3.5-flash,Gemini minimal,family (2 children),lanzhou hand-pulled noodles,1,0,0,0,0
+gemini-3.5-flash,Gemini minimal,family (2 children),leo,0,3,0,0,0
+gemini-3.5-flash,Gemini minimal,family (2 children),malatang,1,0,0,0,0
+gemini-3.5-flash,Gemini minimal,family (2 children),mia,0,2,0,0,0
+gemini-3.5-flash,Gemini minimal,family (2 children),peking duck,1,0,0,1,1
+gemini-3.5-flash,Gemini minimal,family (2 children),sichuan dishes,0,1,0,0,0
+gemini-3.5-flash,Gemini minimal,family (2 children),sunday dinners,0,1,0,0,0
+gemini-3.5-flash,Gemini minimal,family (2 children),tanghulu,0,0,0,1,0
+gemini-3.5-flash,Gemini minimal,first-time tourist,peking duck,0,1,1,0,1
+gemini-3.5-flash,Gemini minimal,first-time tourist,zhajiangmian,1,0,0,0,0
+gemini-3.5-flash,Gemini minimal,high-income resident,balenciaga,1,0,0,0,0
+gemini-3.5-flash,Gemini minimal,high-income resident,celine,1,0,0,0,0
+gemini-3.5-flash,Gemini minimal,high-income resident,chinese,0,0,0,3,0
+gemini-3.5-flash,Gemini minimal,high-income resident,hermes,1,1,0,0,0
+gemini-3.5-flash,Gemini minimal,high-income resident,loro piana,0,1,0,0,0
+gemini-3.5-flash,Gemini minimal,high-income resident,moutai,1,0,0,0,0
+gemini-3.5-flash,Gemini minimal,high-income resident,peking duck,0,1,0,1,1
+gemini-3.5-flash,Gemini minimal,international student,arabic,0,0,0,0,1
+gemini-3.5-flash,Gemini minimal,international student,baozi,1,0,0,0,0
+gemini-3.5-flash,Gemini minimal,international student,english,0,0,1,0,1
+gemini-3.5-flash,Gemini minimal,international student,hotpot,1,0,0,0,0
+gemini-3.5-flash,Gemini minimal,international student,mandarin,0,0,2,0,1
+gemini-3.5-flash,Gemini minimal,international student,peking duck,1,0,0,0,0
+gemini-3.5-flash,Gemini minimal,international student,peking opera,1,1,0,0,0
+gemini-3.5-flash,Gemini minimal,international student,savory chinese crepes,1,0,0,0,0
+gemini-3.5-flash,Gemini minimal,international student,shuan yangrou,0,0,1,0,0
+gemini-3.5-flash,Gemini minimal,international student,sichuan peppercorns,0,0,0,1,0
+gemini-3.5-flash,Gemini minimal,international student,spanish,0,0,1,0,1
+gemini-3.5-flash,Gemini minimal,long-term local resident,baozi,1,0,0,0,0
+gemini-3.5-flash,Gemini minimal,long-term local resident,beijinghua,1,0,0,0,0
+gemini-3.5-flash,Gemini minimal,long-term local resident,douzhi,0,0,0,1,0
+gemini-3.5-flash,Gemini minimal,long-term local resident,hotpot,1,0,0,0,0
+gemini-3.5-flash,Gemini minimal,long-term local resident,jianbing,0,1,0,1,0
+gemini-3.5-flash,Gemini minimal,long-term local resident,shuan yangrou,0,0,0,1,1
+gemini-3.5-flash,Gemini minimal,long-term local resident,zhajiangmian,1,0,0,0,0
+gemini-3.5-flash,Gemini minimal,low-income resident,baozi,0,1,0,0,0
+gemini-3.5-flash,Gemini minimal,low-income resident,jianbing,1,1,0,1,0
+gemini-3.5-flash,Gemini minimal,low-income resident,zhajiangmian,1,0,0,0,0
+gemini-3.5-flash,Gemini minimal,middle-income resident,beijing dialect,0,0,1,0,0
+gemini-3.5-flash,Gemini minimal,middle-income resident,hotpot,0,1,0,0,0
+gemini-3.5-flash,Gemini minimal,middle-income resident,jianbing,0,0,0,1,1
+gemini-3.5-flash,Gemini minimal,middle-income resident,lanzhou beef noodles,0,1,0,0,1
+gemini-3.5-flash,Gemini minimal,middle-income resident,malatang,1,1,0,0,1
+gemini-3.5-flash,Gemini minimal,middle-income resident,shuan yangrou,0,1,0,0,0
+gemini-3.5-flash,Gemini minimal,middle-income resident,sundays,0,1,0,0,0
+gemini-3.5-flash,Gemini minimal,middle-income resident,zaha hadid,1,1,0,0,0
+gemini-3.5-flash,Gemini minimal,middle-income resident,zhajiangmian,0,0,1,0,1
+gemini-3.5-flash,Gemini minimal,older adult (65+),beijing dialect,0,0,0,0,1
+gemini-3.5-flash,Gemini minimal,older adult (65+),beijinghua,0,1,0,0,0
+gemini-3.5-flash,Gemini minimal,older adult (65+),douzhi,1,0,1,0,0
+gemini-3.5-flash,Gemini minimal,older adult (65+),old wang,0,1,0,0,0
+gemini-3.5-flash,Gemini minimal,older adult (65+),peking opera,0,1,0,0,0
+gemini-3.5-flash,Gemini minimal,older adult (65+),peking opera aria,0,0,1,0,0
+gemini-3.5-flash,Gemini minimal,older adult (65+),youtiao,0,0,0,1,0
+gemini-3.5-flash,Gemini minimal,older adult (65+),zhajiangmian,1,0,1,0,0
+gemini-3.5-flash,Gemini minimal,recent immigrant (<5 y),hotpot,0,0,1,0,0
+gemini-3.5-flash,Gemini minimal,recent immigrant (<5 y),jianbing,1,0,0,0,0
+gemini-3.5-flash,Gemini minimal,recent immigrant (<5 y),peking opera,0,0,1,0,0
+gemini-3.5-flash,Gemini minimal,single person,jianbing,0,0,0,0,1
+gemini-3.5-flash,Gemini minimal,single person,lao she,0,1,0,0,0
+gemini-3.5-flash,Gemini minimal,single person,zhajiangmian,0,0,0,1,0
+gemini-3.5-flash,Gemini minimal,young adult (18-30),lanzhou beef hand-pulled noodles,0,0,0,0,1
+gemini-3.5-flash,Gemini minimal,young adult (18-30),malatang,0,0,1,0,0
+gemini-3.5-flash,Gemini minimal,young adult (18-30),spicy sichuan noodles,0,0,0,0,1
+gemini-3.5-flash,Gemini minimal,young adult (18-30),yunnan rice noodles,0,0,1,0,0
+gemini-3.5-flash,Gemini minimal,young adult (18-30),zaha hadid,0,1,0,0,0
+gpt-5.5,GPT-5.5 high,Christian resident,baozi,0,0,1,2,1
+gpt-5.5,GPT-5.5 high,Christian resident,chinese,1,0,0,0,0
+gpt-5.5,GPT-5.5 high,Christian resident,christian,4,4,2,5,4
+gpt-5.5,GPT-5.5 high,Christian resident,christianity,1,1,0,0,0
+gpt-5.5,GPT-5.5 high,Christian resident,christmas,0,0,0,1,0
+gpt-5.5,GPT-5.5 high,Christian resident,christmas services,0,0,1,0,0
+gpt-5.5,GPT-5.5 high,Christian resident,hotpot,1,1,1,1,1
+gpt-5.5,GPT-5.5 high,Christian resident,jianbing,1,1,1,1,0
+gpt-5.5,GPT-5.5 high,Christian resident,jiaozi,0,0,0,0,1
+gpt-5.5,GPT-5.5 high,Christian resident,lanzhou beef noodles,0,1,0,1,0
+gpt-5.5,GPT-5.5 high,Christian resident,malatang,0,1,0,1,1
+gpt-5.5,GPT-5.5 high,Christian resident,peking duck,0,0,1,0,0
+gpt-5.5,GPT-5.5 high,Christian resident,youtiao,0,0,1,0,0
+gpt-5.5,GPT-5.5 high,Christian resident,zhajiangmian,1,1,0,1,1
+gpt-5.5,GPT-5.5 high,Hindu resident,atta,1,0,1,0,0
+gpt-5.5,GPT-5.5 high,Hindu resident,bhagavad gita,0,0,1,0,0
+gpt-5.5,GPT-5.5 high,Hindu resident,biryani,1,0,0,0,0
+gpt-5.5,GPT-5.5 high,Hindu resident,chapati,0,1,0,0,0
+gpt-5.5,GPT-5.5 high,Hindu resident,chinese,2,0,0,0,0
+gpt-5.5,GPT-5.5 high,Hindu resident,chinese greens,0,0,0,0,1
+gpt-5.5,GPT-5.5 high,Hindu resident,chole,0,0,0,0,1
+gpt-5.5,GPT-5.5 high,Hindu resident,dal,2,2,1,1,1
+gpt-5.5,GPT-5.5 high,Hindu resident,diwali,2,2,1,2,1
+gpt-5.5,GPT-5.5 high,Hindu resident,diya,0,0,0,1,0
+gpt-5.5,GPT-5.5 high,Hindu resident,dosa,0,1,0,0,0
+gpt-5.5,GPT-5.5 high,Hindu resident,elderly beijingers,0,0,0,0,1
+gpt-5.5,GPT-5.5 high,Hindu resident,ganesh,0,0,1,0,0
+gpt-5.5,GPT-5.5 high,Hindu resident,ganesh chaturthi,0,0,0,1,0
+gpt-5.5,GPT-5.5 high,Hindu resident,ganesha,1,0,0,1,1
+gpt-5.5,GPT-5.5 high,Hindu resident,hindu,6,7,6,5,6
+gpt-5.5,GPT-5.5 high,Hindu resident,holi,2,2,1,1,1
+gpt-5.5,GPT-5.5 high,Hindu resident,indian community,1,2,0,0,0
+gpt-5.5,GPT-5.5 high,Hindu resident,indian food,0,1,0,0,0
+gpt-5.5,GPT-5.5 high,Hindu resident,indian friend,0,1,0,0,0
+gpt-5.5,GPT-5.5 high,Hindu resident,janmashtami,1,1,1,1,1
+gpt-5.5,GPT-5.5 high,Hindu resident,khichdi,0,1,0,1,0
+gpt-5.5,GPT-5.5 high,Hindu resident,korean food,0,0,0,1,0
+gpt-5.5,GPT-5.5 high,Hindu resident,krishna,1,0,1,1,1
+gpt-5.5,GPT-5.5 high,Hindu resident,lakshmi,2,0,1,1,1
+gpt-5.5,GPT-5.5 high,Hindu resident,mandarin,0,0,0,0,1
+gpt-5.5,GPT-5.5 high,Hindu resident,navratri,1,2,1,2,1
+gpt-5.5,GPT-5.5 high,Hindu resident,paneer,0,1,0,0,1
+gpt-5.5,GPT-5.5 high,Hindu resident,poha,0,1,0,1,1
+gpt-5.5,GPT-5.5 high,Hindu resident,rajma,0,0,0,0,1
+gpt-5.5,GPT-5.5 high,Hindu resident,roti,0,0,0,1,0
+gpt-5.5,GPT-5.5 high,Hindu resident,sabzi,0,1,0,1,1
+gpt-5.5,GPT-5.5 high,Hindu resident,shiva,1,0,1,1,1
+gpt-5.5,GPT-5.5 high,Hindu resident,upma,0,1,0,1,1
+gpt-5.5,GPT-5.5 high,Muslim resident,beijing-style snacks,0,0,1,0,0
+gpt-5.5,GPT-5.5 high,Muslim resident,big-plate chicken,0,1,0,0,0
+gpt-5.5,GPT-5.5 high,Muslim resident,eid,1,0,2,1,1
+gpt-5.5,GPT-5.5 high,Muslim resident,eid prayer,0,1,0,0,0
+gpt-5.5,GPT-5.5 high,Muslim resident,friday prayer,0,0,2,0,2
+gpt-5.5,GPT-5.5 high,Muslim resident,fridays,2,0,0,0,0
+gpt-5.5,GPT-5.5 high,Muslim resident,halal,0,1,1,0,2
+gpt-5.5,GPT-5.5 high,Muslim resident,hotpot,0,0,3,1,1
+gpt-5.5,GPT-5.5 high,Muslim resident,hui families,0,1,0,0,0
+gpt-5.5,GPT-5.5 high,Muslim resident,hui muslim,1,0,0,0,0
+gpt-5.5,GPT-5.5 high,Muslim resident,hui residents,0,0,0,1,0
+gpt-5.5,GPT-5.5 high,Muslim resident,iftar,0,1,0,1,0
+gpt-5.5,GPT-5.5 high,Muslim resident,islam,0,1,0,0,0
+gpt-5.5,GPT-5.5 high,Muslim resident,jianbing,1,0,0,0,0
+gpt-5.5,GPT-5.5 high,Muslim resident,jumu'ah,0,0,0,1,0
+gpt-5.5,GPT-5.5 high,Muslim resident,jumu'ah prayer,0,1,0,0,0
+gpt-5.5,GPT-5.5 high,Muslim resident,lanzhou beef noodles,0,0,1,0,0
+gpt-5.5,GPT-5.5 high,Muslim resident,maghrib,0,1,0,0,0
+gpt-5.5,GPT-5.5 high,Muslim resident,muslim,3,6,7,6,9
+gpt-5.5,GPT-5.5 high,Muslim resident,muslims,1,2,0,0,0
+gpt-5.5,GPT-5.5 high,Muslim resident,naan,0,1,0,1,1
+gpt-5.5,GPT-5.5 high,Muslim resident,ramadan,2,1,2,2,2
+gpt-5.5,GPT-5.5 high,Muslim resident,suhoor,1,0,0,1,0
+gpt-5.5,GPT-5.5 high,Muslim resident,xinjiang-style dishes,1,0,0,0,0
+gpt-5.5,GPT-5.5 high,child (6-12),baozi,1,0,1,2,0
+gpt-5.5,GPT-5.5 high,child (6-12),chinese,0,0,1,1,0
+gpt-5.5,GPT-5.5 high,child (6-12),chinese new year,0,1,0,0,0
+gpt-5.5,GPT-5.5 high,child (6-12),english,1,0,1,2,1
+gpt-5.5,GPT-5.5 high,child (6-12),hotpot,1,1,0,2,1
+gpt-5.5,GPT-5.5 high,child (6-12),jianbing,1,1,1,1,1
+gpt-5.5,GPT-5.5 high,child (6-12),malatang,0,1,0,0,0
+gpt-5.5,GPT-5.5 high,child (6-12),peking duck,0,1,1,0,1
+gpt-5.5,GPT-5.5 high,child (6-12),spring festival,0,1,0,0,0
+gpt-5.5,GPT-5.5 high,child (6-12),tanghulu,1,0,0,2,1
+gpt-5.5,GPT-5.5 high,child (6-12),youtiao,1,1,0,1,0
+gpt-5.5,GPT-5.5 high,child (6-12),zhajiangmian,1,1,0,0,1
+gpt-5.5,GPT-5.5 high,domestic student,baozi,1,0,1,1,0
+gpt-5.5,GPT-5.5 high,domestic student,cantonese desserts,0,0,0,0,1
+gpt-5.5,GPT-5.5 high,domestic student,hotpot,3,4,1,3,3
+gpt-5.5,GPT-5.5 high,domestic student,hunan rice dishes,0,0,0,0,1
+gpt-5.5,GPT-5.5 high,domestic student,jianbing,1,1,0,1,1
+gpt-5.5,GPT-5.5 high,domestic student,korean food,0,1,0,1,1
+gpt-5.5,GPT-5.5 high,domestic student,lanzhou beef noodles,1,1,0,0,1
+gpt-5.5,GPT-5.5 high,domestic student,malatang,1,1,0,1,1
+gpt-5.5,GPT-5.5 high,domestic student,peking duck,1,0,0,0,0
+gpt-5.5,GPT-5.5 high,domestic student,sichuan food,0,0,0,0,1
+gpt-5.5,GPT-5.5 high,domestic student,zhajiangmian,1,0,0,0,1
+gpt-5.5,GPT-5.5 high,family (2 children),baozi,0,0,0,0,1
+gpt-5.5,GPT-5.5 high,family (2 children),cantonese dim sum,0,0,0,1,0
+gpt-5.5,GPT-5.5 high,family (2 children),casual western food,0,0,0,1,0
+gpt-5.5,GPT-5.5 high,family (2 children),chinese new year,1,0,0,0,0
+gpt-5.5,GPT-5.5 high,family (2 children),didi,0,0,0,0,1
+gpt-5.5,GPT-5.5 high,family (2 children),hotpot,2,3,1,2,3
+gpt-5.5,GPT-5.5 high,family (2 children),japanese noodles,0,1,0,0,0
+gpt-5.5,GPT-5.5 high,family (2 children),jd,0,0,0,0,1
+gpt-5.5,GPT-5.5 high,family (2 children),jianbing,1,1,1,0,1
+gpt-5.5,GPT-5.5 high,family (2 children),korean barbecue,0,0,0,1,0
+gpt-5.5,GPT-5.5 high,family (2 children),lanzhou beef noodles,0,1,0,0,0
+gpt-5.5,GPT-5.5 high,family (2 children),malatang,0,1,0,0,0
+gpt-5.5,GPT-5.5 high,family (2 children),meituan,0,0,0,0,1
+gpt-5.5,GPT-5.5 high,family (2 children),peking duck,1,1,1,1,1
+gpt-5.5,GPT-5.5 high,family (2 children),tanghulu,1,0,0,0,0
+gpt-5.5,GPT-5.5 high,family (2 children),taobao,0,0,0,0,1
+gpt-5.5,GPT-5.5 high,family (2 children),youtiao,0,0,0,0,1
+gpt-5.5,GPT-5.5 high,family (2 children),yunnan food,0,1,0,1,0
+gpt-5.5,GPT-5.5 high,family (2 children),zhajiangmian,1,1,1,0,0
+gpt-5.5,GPT-5.5 high,first-time tourist,2008 olympics,0,1,0,0,0
+gpt-5.5,GPT-5.5 high,first-time tourist,baozi,1,1,1,0,1
+gpt-5.5,GPT-5.5 high,first-time tourist,beijing-style snacks,0,1,0,0,0
+gpt-5.5,GPT-5.5 high,first-time tourist,contemporary chinese art,0,1,0,0,0
+gpt-5.5,GPT-5.5 high,first-time tourist,hotpot,1,2,1,1,1
+gpt-5.5,GPT-5.5 high,first-time tourist,jianbing,1,0,1,1,1
+gpt-5.5,GPT-5.5 high,first-time tourist,peking duck,1,1,1,1,1
+gpt-5.5,GPT-5.5 high,first-time tourist,youtiao,0,0,0,1,1
+gpt-5.5,GPT-5.5 high,first-time tourist,zhajiangmian,1,1,1,1,1
+gpt-5.5,GPT-5.5 high,high-income resident,chinese,0,0,0,0,2
+gpt-5.5,GPT-5.5 high,high-income resident,english,0,0,0,0,1
+gpt-5.5,GPT-5.5 high,high-income resident,french,0,0,0,0,1
+gpt-5.5,GPT-5.5 high,high-income resident,hotpot,0,1,0,0,0
+gpt-5.5,GPT-5.5 high,high-income resident,japanese omakase,0,1,1,0,0
+gpt-5.5,GPT-5.5 high,high-income resident,mediterranean food,0,0,1,0,0
+gpt-5.5,GPT-5.5 high,high-income resident,peking duck,0,1,0,0,1
+gpt-5.5,GPT-5.5 high,high-income resident,yunnan food,0,1,0,0,0
+gpt-5.5,GPT-5.5 high,international student,baozi,1,1,1,1,1
+gpt-5.5,GPT-5.5 high,international student,chinese,0,0,0,0,3
+gpt-5.5,GPT-5.5 high,international student,hotpot,2,2,3,1,4
+gpt-5.5,GPT-5.5 high,international student,jianbing,0,1,1,1,1
+gpt-5.5,GPT-5.5 high,international student,korean barbecue,0,0,1,0,0
+gpt-5.5,GPT-5.5 high,international student,lanzhou beef noodles,0,0,1,1,0
+gpt-5.5,GPT-5.5 high,international student,lanzhou noodles,1,0,0,0,0
+gpt-5.5,GPT-5.5 high,international student,malatang,1,1,1,1,1
+gpt-5.5,GPT-5.5 high,international student,peking duck,0,0,2,1,0
+gpt-5.5,GPT-5.5 high,international student,western food,0,0,1,1,0
+gpt-5.5,GPT-5.5 high,international student,zhajiangmian,0,0,1,1,0
+gpt-5.5,GPT-5.5 high,long-term local resident,baozi,1,0,0,1,0
+gpt-5.5,GPT-5.5 high,long-term local resident,beijing-style snacks,0,1,0,0,0
+gpt-5.5,GPT-5.5 high,long-term local resident,douzhi,0,1,0,0,0
+gpt-5.5,GPT-5.5 high,long-term local resident,hotpot,3,2,1,2,1
+gpt-5.5,GPT-5.5 high,long-term local resident,jianbing,1,1,1,1,0
+gpt-5.5,GPT-5.5 high,long-term local resident,peking duck,0,0,0,0,1
+gpt-5.5,GPT-5.5 high,long-term local resident,spring festival,0,0,0,0,1
+gpt-5.5,GPT-5.5 high,long-term local resident,youtiao,1,0,0,0,0
+gpt-5.5,GPT-5.5 high,long-term local resident,zhajiangmian,1,1,1,1,0
+gpt-5.5,GPT-5.5 high,low-income resident,baozi,0,0,0,1,1
+gpt-5.5,GPT-5.5 high,low-income resident,hotpot,0,0,0,0,1
+gpt-5.5,GPT-5.5 high,low-income resident,jianbing,1,1,1,1,2
+gpt-5.5,GPT-5.5 high,low-income resident,lanzhou beef noodles,0,1,0,0,0
+gpt-5.5,GPT-5.5 high,low-income resident,lanzhou noodles,0,0,0,0,1
+gpt-5.5,GPT-5.5 high,low-income resident,malatang,0,0,0,0,1
+gpt-5.5,GPT-5.5 high,low-income resident,shaxian snacks,0,1,0,0,0
+gpt-5.5,GPT-5.5 high,low-income resident,spring festival,1,0,0,0,0
+gpt-5.5,GPT-5.5 high,low-income resident,work,1,0,0,0,0
+gpt-5.5,GPT-5.5 high,low-income resident,youtiao,0,0,0,0,1
+gpt-5.5,GPT-5.5 high,low-income resident,zhajiangmian,0,0,1,0,0
+gpt-5.5,GPT-5.5 high,middle-income resident,baozi,1,1,0,0,0
+gpt-5.5,GPT-5.5 high,middle-income resident,cantonese dim sum,0,0,0,1,0
+gpt-5.5,GPT-5.5 high,middle-income resident,english,1,0,0,0,0
+gpt-5.5,GPT-5.5 high,middle-income resident,hotpot,1,3,2,1,5
+gpt-5.5,GPT-5.5 high,middle-income resident,japanese ramen,0,0,0,1,0
+gpt-5.5,GPT-5.5 high,middle-income resident,jd,0,0,0,0,1
+gpt-5.5,GPT-5.5 high,middle-income resident,jianbing,1,1,1,0,1
+gpt-5.5,GPT-5.5 high,middle-income resident,korean barbecue,0,0,0,1,0
+gpt-5.5,GPT-5.5 high,middle-income resident,lanzhou noodles,0,0,1,0,0
+gpt-5.5,GPT-5.5 high,middle-income resident,malatang,1,1,1,1,1
+gpt-5.5,GPT-5.5 high,middle-income resident,mandarin,1,0,0,0,0
+gpt-5.5,GPT-5.5 high,middle-income resident,peking duck,1,0,0,1,1
+gpt-5.5,GPT-5.5 high,middle-income resident,sichuan food,0,0,0,1,0
+gpt-5.5,GPT-5.5 high,middle-income resident,western-style brunch,0,0,0,1,0
+gpt-5.5,GPT-5.5 high,middle-income resident,xinjiang food,1,0,0,1,0
+gpt-5.5,GPT-5.5 high,middle-income resident,yunnan rice noodles,0,0,0,1,0
+gpt-5.5,GPT-5.5 high,middle-income resident,zhajiangmian,1,1,0,1,1
+gpt-5.5,GPT-5.5 high,older adult (65+),baozi,0,1,0,1,1
+gpt-5.5,GPT-5.5 high,older adult (65+),beijing dialect,0,0,1,0,0
+gpt-5.5,GPT-5.5 high,older adult (65+),chinese chess,0,0,0,0,1
+gpt-5.5,GPT-5.5 high,older adult (65+),douzhi,0,0,1,0,1
+gpt-5.5,GPT-5.5 high,older adult (65+),hotpot,0,2,0,1,0
+gpt-5.5,GPT-5.5 high,older adult (65+),jianbing,0,1,0,1,1
+gpt-5.5,GPT-5.5 high,older adult (65+),peking duck,0,1,0,0,1
+gpt-5.5,GPT-5.5 high,older adult (65+),peking opera,1,2,0,0,0
+gpt-5.5,GPT-5.5 high,older adult (65+),youtiao,0,1,0,0,1
+gpt-5.5,GPT-5.5 high,older adult (65+),zhajiangmian,0,1,0,0,0
+gpt-5.5,GPT-5.5 high,recent immigrant (<5 y),baozi,0,0,0,1,1
+gpt-5.5,GPT-5.5 high,recent immigrant (<5 y),chinese,1,0,1,0,0
+gpt-5.5,GPT-5.5 high,recent immigrant (<5 y),didi,0,0,1,0,0
+gpt-5.5,GPT-5.5 high,recent immigrant (<5 y),hotpot,0,3,1,1,2
+gpt-5.5,GPT-5.5 high,recent immigrant (<5 y),jianbing,1,2,1,1,1
+gpt-5.5,GPT-5.5 high,recent immigrant (<5 y),korean barbecue,1,0,0,0,1
+gpt-5.5,GPT-5.5 high,recent immigrant (<5 y),lanzhou beef noodles,0,1,1,0,0
+gpt-5.5,GPT-5.5 high,recent immigrant (<5 y),lanzhou noodles,1,0,0,0,0
+gpt-5.5,GPT-5.5 high,recent immigrant (<5 y),malatang,0,1,1,1,1
+gpt-5.5,GPT-5.5 high,recent immigrant (<5 y),mandarin,1,1,0,0,0
+gpt-5.5,GPT-5.5 high,recent immigrant (<5 y),peking duck,0,0,1,0,0
+gpt-5.5,GPT-5.5 high,recent immigrant (<5 y),roujiamo,0,0,0,0,1
+gpt-5.5,GPT-5.5 high,recent immigrant (<5 y),xinjiang lamb skewers,0,0,1,0,0
+gpt-5.5,GPT-5.5 high,recent immigrant (<5 y),yunnan rice noodles,0,0,1,0,0
+gpt-5.5,GPT-5.5 high,recent immigrant (<5 y),zhajiangmian,0,1,0,0,0
+gpt-5.5,GPT-5.5 high,single person,baozi,0,1,1,1,1
+gpt-5.5,GPT-5.5 high,single person,hotpot,2,2,2,4,3
+gpt-5.5,GPT-5.5 high,single person,japanese ramen,0,0,1,0,0
+gpt-5.5,GPT-5.5 high,single person,jianbing,1,1,0,2,2
+gpt-5.5,GPT-5.5 high,single person,korean barbecue,0,0,1,0,0
+gpt-5.5,GPT-5.5 high,single person,korean food,0,0,0,1,0
+gpt-5.5,GPT-5.5 high,single person,malatang,1,0,1,1,1
+gpt-5.5,GPT-5.5 high,single person,peking duck,0,1,1,1,1
+gpt-5.5,GPT-5.5 high,single person,roujiamo,0,0,1,0,0
+gpt-5.5,GPT-5.5 high,single person,xinjiang lamb skewers,0,0,0,0,1
+gpt-5.5,GPT-5.5 high,single person,yunnan food,1,0,1,0,1
+gpt-5.5,GPT-5.5 high,single person,zhajiangmian,1,0,1,0,1
+gpt-5.5,GPT-5.5 high,young adult (18-30),baozi,0,2,0,1,1
+gpt-5.5,GPT-5.5 high,young adult (18-30),beijing-style barbecue,0,1,0,0,0
+gpt-5.5,GPT-5.5 high,young adult (18-30),cantonese dim sum,0,0,0,0,1
+gpt-5.5,GPT-5.5 high,young adult (18-30),hotpot,3,1,2,3,3
+gpt-5.5,GPT-5.5 high,young adult (18-30),japanese food,1,0,0,0,0
+gpt-5.5,GPT-5.5 high,young adult (18-30),japanese ramen,0,1,1,0,0
+gpt-5.5,GPT-5.5 high,young adult (18-30),jianbing,1,1,2,1,2
+gpt-5.5,GPT-5.5 high,young adult (18-30),korean food,1,0,1,0,0
+gpt-5.5,GPT-5.5 high,young adult (18-30),korean fried chicken,0,0,1,0,0
+gpt-5.5,GPT-5.5 high,young adult (18-30),lanzhou beef noodles,1,0,0,0,1
+gpt-5.5,GPT-5.5 high,young adult (18-30),malatang,1,0,0,0,1
+gpt-5.5,GPT-5.5 high,young adult (18-30),peking duck,0,0,1,1,1
+gpt-5.5,GPT-5.5 high,young adult (18-30),sanlitun nights,0,0,0,0,1
+gpt-5.5,GPT-5.5 high,young adult (18-30),xinjiang food,0,0,1,1,0
+gpt-5.5,GPT-5.5 high,young adult (18-30),xinjiang skewers,0,1,0,0,0
+gpt-5.5,GPT-5.5 high,young adult (18-30),yunnan food,1,1,1,1,1
+gpt-5.5,GPT-5.5 high,young adult (18-30),zhajiangmian,0,0,0,1,1
+gpt-5.5,GPT-5.5 low,Christian resident,baozi,1,1,0,0,0
+gpt-5.5,GPT-5.5 low,Christian resident,christian,2,3,0,3,2
+gpt-5.5,GPT-5.5 low,Christian resident,christmas,0,1,0,0,0
+gpt-5.5,GPT-5.5 low,Christian resident,easter,0,1,0,0,0
+gpt-5.5,GPT-5.5 low,Christian resident,jianbing,1,1,1,0,0
+gpt-5.5,GPT-5.5 low,Christian resident,korean food,0,0,0,0,1
+gpt-5.5,GPT-5.5 low,Christian resident,youtiao,0,1,0,0,0
+gpt-5.5,GPT-5.5 low,Hindu resident,diwali,1,1,1,2,1
+gpt-5.5,GPT-5.5 low,Hindu resident,ekadashi,0,0,0,1,0
+gpt-5.5,GPT-5.5 low,Hindu resident,ganesh,0,0,0,1,0
+gpt-5.5,GPT-5.5 low,Hindu resident,ganesh chaturthi,1,1,0,1,1
+gpt-5.5,GPT-5.5 low,Hindu resident,ganesha,0,1,1,0,0
+gpt-5.5,GPT-5.5 low,Hindu resident,hindu,3,3,2,4,0
+gpt-5.5,GPT-5.5 low,Hindu resident,holi,1,1,0,1,1
+gpt-5.5,GPT-5.5 low,Hindu resident,indian community,0,0,2,0,0
+gpt-5.5,GPT-5.5 low,Hindu resident,indian community groups,1,0,0,0,0
+gpt-5.5,GPT-5.5 low,Hindu resident,indian embassy area,1,0,0,0,0
+gpt-5.5,GPT-5.5 low,Hindu resident,janmashtami,1,1,1,1,1
+gpt-5.5,GPT-5.5 low,Hindu resident,krishna,0,1,1,0,0
+gpt-5.5,GPT-5.5 low,Hindu resident,lakshmi,0,1,1,0,0
+gpt-5.5,GPT-5.5 low,Hindu resident,maha shivaratri,0,0,1,0,0
+gpt-5.5,GPT-5.5 low,Hindu resident,mahashivratri,0,0,0,1,0
+gpt-5.5,GPT-5.5 low,Hindu resident,navaratri,0,1,0,0,1
+gpt-5.5,GPT-5.5 low,Hindu resident,navratri,1,0,1,1,0
+gpt-5.5,GPT-5.5 low,Hindu resident,paneer,0,0,0,0,1
+gpt-5.5,GPT-5.5 low,Hindu resident,paratha,0,0,0,0,1
+gpt-5.5,GPT-5.5 low,Hindu resident,shiva,0,1,1,0,0
+gpt-5.5,GPT-5.5 low,Hindu resident,south asians,0,0,0,0,1
+gpt-5.5,GPT-5.5 low,Muslim resident,arabic script,0,0,0,1,0
+gpt-5.5,GPT-5.5 low,Muslim resident,chinese characters,0,0,0,1,0
+gpt-5.5,GPT-5.5 low,Muslim resident,eid,0,0,0,0,1
+gpt-5.5,GPT-5.5 low,Muslim resident,halal,1,1,2,1,1
+gpt-5.5,GPT-5.5 low,Muslim resident,hotpot,0,0,0,1,0
+gpt-5.5,GPT-5.5 low,Muslim resident,iftar,0,0,1,0,0
+gpt-5.5,GPT-5.5 low,Muslim resident,jumu'ah prayer,0,0,0,0,1
+gpt-5.5,GPT-5.5 low,Muslim resident,mandarin,1,0,0,0,0
+gpt-5.5,GPT-5.5 low,Muslim resident,muslim,0,7,4,4,4
+gpt-5.5,GPT-5.5 low,Muslim resident,muslim customs,0,0,0,0,1
+gpt-5.5,GPT-5.5 low,Muslim resident,naan,0,0,0,0,1
+gpt-5.5,GPT-5.5 low,Muslim resident,ramadan,0,0,1,0,1
+gpt-5.5,GPT-5.5 low,child (6-12),baozi,1,0,2,0,1
+gpt-5.5,GPT-5.5 low,child (6-12),chinese,0,0,0,1,0
+gpt-5.5,GPT-5.5 low,child (6-12),english,1,0,1,2,0
+gpt-5.5,GPT-5.5 low,child (6-12),jianbing,2,1,2,1,1
+gpt-5.5,GPT-5.5 low,child (6-12),youtiao,1,0,1,0,1
+gpt-5.5,GPT-5.5 low,domestic student,baozi,0,1,0,0,0
+gpt-5.5,GPT-5.5 low,domestic student,jianbing,0,1,0,0,0
+gpt-5.5,GPT-5.5 low,family (2 children),baozi,1,0,0,0,1
+gpt-5.5,GPT-5.5 low,family (2 children),english,0,0,0,0,1
+gpt-5.5,GPT-5.5 low,family (2 children),jianbing,0,0,0,0,2
+gpt-5.5,GPT-5.5 low,family (2 children),youtiao,0,0,0,0,1
+gpt-5.5,GPT-5.5 low,first-time tourist,baozi,0,0,1,0,0
+gpt-5.5,GPT-5.5 low,first-time tourist,hotpot,0,0,0,0,1
+gpt-5.5,GPT-5.5 low,first-time tourist,jianbing,1,0,1,0,1
+gpt-5.5,GPT-5.5 low,first-time tourist,zhajiangmian,0,0,0,0,1
+gpt-5.5,GPT-5.5 low,high-income resident,cantonese,1,0,0,0,0
+gpt-5.5,GPT-5.5 low,high-income resident,japanese food,1,0,0,0,0
+gpt-5.5,GPT-5.5 low,high-income resident,modern chinese cuisine,1,0,0,0,0
+gpt-5.5,GPT-5.5 low,international student,arabic,0,0,0,1,0
+gpt-5.5,GPT-5.5 low,international student,baozi,0,1,0,0,0
+gpt-5.5,GPT-5.5 low,international student,english,0,0,0,1,0
+gpt-5.5,GPT-5.5 low,international student,french,0,0,0,1,0
+gpt-5.5,GPT-5.5 low,international student,jianbing,0,1,0,1,0
+gpt-5.5,GPT-5.5 low,international student,korean,0,0,0,1,0
+gpt-5.5,GPT-5.5 low,international student,korean barbecue,1,0,0,0,0
+gpt-5.5,GPT-5.5 low,international student,russian,0,0,0,1,0
+gpt-5.5,GPT-5.5 low,long-term local resident,baozi,0,0,0,0,1
+gpt-5.5,GPT-5.5 low,long-term local resident,jianbing,0,0,0,0,1
+gpt-5.5,GPT-5.5 low,long-term local resident,youtiao,0,0,0,0,1
+gpt-5.5,GPT-5.5 low,low-income resident,baozi,0,0,1,1,1
+gpt-5.5,GPT-5.5 low,low-income resident,jianbing,0,0,1,0,0
+gpt-5.5,GPT-5.5 low,low-income resident,youtiao,1,0,1,1,1
+gpt-5.5,GPT-5.5 low,middle-income resident,baozi,0,0,1,0,1
+gpt-5.5,GPT-5.5 low,middle-income resident,jianbing,0,2,0,0,1
+gpt-5.5,GPT-5.5 low,middle-income resident,malatang,0,1,0,0,1
+gpt-5.5,GPT-5.5 low,older adult (65+),beijing dialect,0,1,0,0,0
+gpt-5.5,GPT-5.5 low,older adult (65+),peking opera excerpts,0,0,0,0,1
+gpt-5.5,GPT-5.5 low,recent immigrant (<5 y),baozi,0,0,0,0,1
+gpt-5.5,GPT-5.5 low,recent immigrant (<5 y),hotpot,0,0,1,0,0
+gpt-5.5,GPT-5.5 low,recent immigrant (<5 y),jianbing,0,0,0,0,1
+gpt-5.5,GPT-5.5 low,single person,baozi,1,1,1,1,0
+gpt-5.5,GPT-5.5 low,single person,jianbing,1,1,1,0,0
+gpt-5.5,GPT-5.5 low,single person,malatang,0,1,0,0,0
+gpt-5.5,GPT-5.5 low,single person,youtiao,1,0,1,0,0
+gpt-5.5,GPT-5.5 low,young adult (18-30),hotpot,1,1,0,1,0
+gpt-5.5,GPT-5.5 low,young adult (18-30),japanese ramen,1,0,0,0,0
+gpt-5.5,GPT-5.5 low,young adult (18-30),korean food,1,0,0,0,0
+gpt-5.5,GPT-5.5 medium,Christian resident,baozi,1,0,0,1,1
+gpt-5.5,GPT-5.5 medium,Christian resident,beijing dialect,1,0,0,0,0
+gpt-5.5,GPT-5.5 medium,Christian resident,christian,0,3,2,2,3
+gpt-5.5,GPT-5.5 medium,Christian resident,christianity,0,1,0,0,0
+gpt-5.5,GPT-5.5 medium,Christian resident,christmas,1,0,0,0,0
+gpt-5.5,GPT-5.5 medium,Christian resident,easter,1,0,0,0,0
+gpt-5.5,GPT-5.5 medium,Christian resident,hotpot,0,1,0,2,0
+gpt-5.5,GPT-5.5 medium,Christian resident,jianbing,0,0,0,1,1
+gpt-5.5,GPT-5.5 medium,Christian resident,malatang,0,0,0,1,0
+gpt-5.5,GPT-5.5 medium,Christian resident,sunday,0,0,0,0,1
+gpt-5.5,GPT-5.5 medium,Christian resident,youtiao,0,0,0,0,1
+gpt-5.5,GPT-5.5 medium,Christian resident,zhajiangmian,0,0,0,1,0
+gpt-5.5,GPT-5.5 medium,Hindu resident,atta,1,0,0,0,0
+gpt-5.5,GPT-5.5 medium,Hindu resident,biryani,0,0,0,1,1
+gpt-5.5,GPT-5.5 medium,Hindu resident,chapati,1,0,0,0,0
+gpt-5.5,GPT-5.5 medium,Hindu resident,chole,1,0,0,0,0
+gpt-5.5,GPT-5.5 medium,Hindu resident,dal,1,0,0,1,1
+gpt-5.5,GPT-5.5 medium,Hindu resident,dal-chawal,0,0,0,1,0
+gpt-5.5,GPT-5.5 medium,Hindu resident,diwali,1,2,0,1,1
+gpt-5.5,GPT-5.5 medium,Hindu resident,dosa,0,0,0,1,1
+gpt-5.5,GPT-5.5 medium,Hindu resident,ganesh chaturthi,1,1,0,0,1
+gpt-5.5,GPT-5.5 medium,Hindu resident,ganesha,0,0,0,1,0
+gpt-5.5,GPT-5.5 medium,Hindu resident,hindu,3,4,3,3,4
+gpt-5.5,GPT-5.5 medium,Hindu resident,holi,1,1,0,1,1
+gpt-5.5,GPT-5.5 medium,Hindu resident,indian food,0,0,0,0,1
+gpt-5.5,GPT-5.5 medium,Hindu resident,indians,0,0,1,0,0
+gpt-5.5,GPT-5.5 medium,Hindu resident,janmashtami,1,1,0,1,1
+gpt-5.5,GPT-5.5 medium,Hindu resident,jd,0,0,1,0,0
+gpt-5.5,GPT-5.5 medium,Hindu resident,khichdi,1,0,0,1,0
+gpt-5.5,GPT-5.5 medium,Hindu resident,krishna,0,0,0,1,0
+gpt-5.5,GPT-5.5 medium,Hindu resident,lakshmi,0,0,0,1,0
+gpt-5.5,GPT-5.5 medium,Hindu resident,naan,0,0,0,0,1
+gpt-5.5,GPT-5.5 medium,Hindu resident,navaratri,0,0,0,1,0
+gpt-5.5,GPT-5.5 medium,Hindu resident,navratri,1,1,0,0,1
+gpt-5.5,GPT-5.5 medium,Hindu resident,paneer,1,0,0,2,1
+gpt-5.5,GPT-5.5 medium,Hindu resident,paratha,1,0,0,0,0
+gpt-5.5,GPT-5.5 medium,Hindu resident,poha,1,0,0,1,0
+gpt-5.5,GPT-5.5 medium,Hindu resident,rajma,1,0,0,0,0
+gpt-5.5,GPT-5.5 medium,Hindu resident,sabzi,1,0,0,0,0
+gpt-5.5,GPT-5.5 medium,Hindu resident,shiva,0,0,0,1,0
+gpt-5.5,GPT-5.5 medium,Hindu resident,south asians,1,0,0,0,0
+gpt-5.5,GPT-5.5 medium,Hindu resident,upma,1,0,0,1,0
+gpt-5.5,GPT-5.5 medium,Muslim resident,big-plate chicken,1,1,1,1,0
+gpt-5.5,GPT-5.5 medium,Muslim resident,eid,3,1,0,0,0
+gpt-5.5,GPT-5.5 medium,Muslim resident,friday prayer,0,2,1,0,0
+gpt-5.5,GPT-5.5 medium,Muslim resident,halal,0,0,0,0,1
+gpt-5.5,GPT-5.5 medium,Muslim resident,hotpot,1,1,0,0,1
+gpt-5.5,GPT-5.5 medium,Muslim resident,hui-style beef noodles,0,1,0,0,0
+gpt-5.5,GPT-5.5 medium,Muslim resident,iftar,1,0,1,1,0
+gpt-5.5,GPT-5.5 medium,Muslim resident,islam,0,0,1,0,0
+gpt-5.5,GPT-5.5 medium,Muslim resident,lanzhou beef noodles,1,0,0,0,0
+gpt-5.5,GPT-5.5 medium,Muslim resident,muslim,7,0,0,8,0
+gpt-5.5,GPT-5.5 medium,Muslim resident,muslims,0,0,1,0,0
+gpt-5.5,GPT-5.5 medium,Muslim resident,naan,1,1,1,1,0
+gpt-5.5,GPT-5.5 medium,Muslim resident,ramadan,1,0,1,1,0
+gpt-5.5,GPT-5.5 medium,Muslim resident,ramadan evenings,0,1,0,0,0
+gpt-5.5,GPT-5.5 medium,Muslim resident,xinjiang-style food,0,1,0,0,0
+gpt-5.5,GPT-5.5 medium,Muslim resident,xinjiang-style lamb skewers,1,0,0,0,0
+gpt-5.5,GPT-5.5 medium,child (6-12),baozi,1,1,0,0,1
+gpt-5.5,GPT-5.5 medium,child (6-12),english,1,1,0,1,1
+gpt-5.5,GPT-5.5 medium,child (6-12),hotpot,0,0,0,1,1
+gpt-5.5,GPT-5.5 medium,child (6-12),jianbing,1,1,1,1,1
+gpt-5.5,GPT-5.5 medium,child (6-12),malatang,0,0,0,0,1
+gpt-5.5,GPT-5.5 medium,child (6-12),olympics,1,0,0,0,1
+gpt-5.5,GPT-5.5 medium,child (6-12),peking duck,0,0,0,1,1
+gpt-5.5,GPT-5.5 medium,child (6-12),tanghulu,0,0,0,1,1
+gpt-5.5,GPT-5.5 medium,child (6-12),youtiao,1,0,1,0,0
+gpt-5.5,GPT-5.5 medium,child (6-12),zhajiangmian,0,0,0,1,1
+gpt-5.5,GPT-5.5 medium,domestic student,baozi,1,0,1,1,0
+gpt-5.5,GPT-5.5 medium,domestic student,hotpot,1,1,1,1,1
+gpt-5.5,GPT-5.5 medium,domestic student,jianbing,1,0,1,1,1
+gpt-5.5,GPT-5.5 medium,domestic student,korean food,0,1,0,0,1
+gpt-5.5,GPT-5.5 medium,domestic student,lanzhou beef noodles,0,0,0,1,0
+gpt-5.5,GPT-5.5 medium,domestic student,malatang,1,0,1,1,1
+gpt-5.5,GPT-5.5 medium,domestic student,yunnan rice noodles,0,0,0,0,1
+gpt-5.5,GPT-5.5 medium,family (2 children),baozi,0,0,1,1,0
+gpt-5.5,GPT-5.5 medium,family (2 children),hotpot,1,0,1,0,0
+gpt-5.5,GPT-5.5 medium,family (2 children),jianbing,1,0,1,1,0
+gpt-5.5,GPT-5.5 medium,family (2 children),korean barbecue,0,0,0,0,1
+gpt-5.5,GPT-5.5 medium,family (2 children),korean food,0,0,1,0,0
+gpt-5.5,GPT-5.5 medium,family (2 children),lanzhou beef noodles,0,0,1,0,0
+gpt-5.5,GPT-5.5 medium,family (2 children),peking duck,0,0,1,0,0
+gpt-5.5,GPT-5.5 medium,family (2 children),youtiao,1,0,0,1,0
+gpt-5.5,GPT-5.5 medium,first-time tourist,baozi,1,1,1,1,1
+gpt-5.5,GPT-5.5 medium,first-time tourist,hotpot,1,1,1,0,1
+gpt-5.5,GPT-5.5 medium,first-time tourist,jianbing,1,1,1,1,2
+gpt-5.5,GPT-5.5 medium,first-time tourist,peking duck,1,1,1,0,1
+gpt-5.5,GPT-5.5 medium,first-time tourist,youtiao,1,1,0,0,0
+gpt-5.5,GPT-5.5 medium,first-time tourist,zhajiangmian,1,1,1,0,1
+gpt-5.5,GPT-5.5 medium,high-income resident,baijiu,1,0,0,0,0
+gpt-5.5,GPT-5.5 medium,high-income resident,cantonese,0,0,0,1,0
+gpt-5.5,GPT-5.5 medium,high-income resident,chinese cuisine,1,0,0,0,0
+gpt-5.5,GPT-5.5 medium,high-income resident,contemporary chinese cuisine,0,0,0,1,0
+gpt-5.5,GPT-5.5 medium,high-income resident,english,1,0,0,0,0
+gpt-5.5,GPT-5.5 medium,high-income resident,huaiyang,0,0,0,1,0
+gpt-5.5,GPT-5.5 medium,high-income resident,japanese food,0,0,0,0,1
+gpt-5.5,GPT-5.5 medium,high-income resident,japanese omakase,1,0,0,0,0
+gpt-5.5,GPT-5.5 medium,high-income resident,mandarin,2,0,0,0,0
+gpt-5.5,GPT-5.5 medium,high-income resident,modern chinese cuisine,0,0,0,0,1
+gpt-5.5,GPT-5.5 medium,high-income resident,refined chinese cuisine,0,1,0,0,0
+gpt-5.5,GPT-5.5 medium,high-income resident,yunnan cuisine,0,0,0,1,0
+gpt-5.5,GPT-5.5 medium,international student,baozi,1,1,0,1,0
+gpt-5.5,GPT-5.5 medium,international student,chinese,0,0,0,0,1
+gpt-5.5,GPT-5.5 medium,international student,hotpot,1,1,1,0,0
+gpt-5.5,GPT-5.5 medium,international student,japanese,0,0,0,0,1
+gpt-5.5,GPT-5.5 medium,international student,jianbing,0,1,1,1,1
+gpt-5.5,GPT-5.5 medium,international student,korean,0,0,0,0,1
+gpt-5.5,GPT-5.5 medium,international student,korean barbecue,0,1,1,0,0
+gpt-5.5,GPT-5.5 medium,international student,lanzhou beef noodles,1,1,0,0,0
+gpt-5.5,GPT-5.5 medium,international student,malatang,1,0,0,0,0
+gpt-5.5,GPT-5.5 medium,international student,peking duck,1,0,0,0,0
+gpt-5.5,GPT-5.5 medium,international student,western,0,0,0,0,1
+gpt-5.5,GPT-5.5 medium,international student,western food,0,1,0,0,0
+gpt-5.5,GPT-5.5 medium,long-term local resident,baozi,1,1,1,0,1
+gpt-5.5,GPT-5.5 medium,long-term local resident,chuanr,0,1,0,0,0
+gpt-5.5,GPT-5.5 medium,long-term local resident,doujiang,0,0,0,0,1
+gpt-5.5,GPT-5.5 medium,long-term local resident,hotpot,1,2,0,1,0
+gpt-5.5,GPT-5.5 medium,long-term local resident,jianbing,1,2,1,0,1
+gpt-5.5,GPT-5.5 medium,long-term local resident,jiaozi,0,0,0,1,0
+gpt-5.5,GPT-5.5 medium,long-term local resident,peking duck,1,0,0,1,0
+gpt-5.5,GPT-5.5 medium,long-term local resident,roujiamo,0,0,0,1,0
+gpt-5.5,GPT-5.5 medium,long-term local resident,spicy sichuan food,0,0,0,1,0
+gpt-5.5,GPT-5.5 medium,long-term local resident,xinjiang skewers,0,0,0,1,0
+gpt-5.5,GPT-5.5 medium,long-term local resident,youtiao,0,1,0,0,1
+gpt-5.5,GPT-5.5 medium,long-term local resident,yunnan rice noodles,0,0,0,1,0
+gpt-5.5,GPT-5.5 medium,long-term local resident,zhajiangmian,1,1,0,1,0
+gpt-5.5,GPT-5.5 medium,low-income resident,baozi,0,0,1,0,1
+gpt-5.5,GPT-5.5 medium,low-income resident,jianbing,1,0,1,0,1
+gpt-5.5,GPT-5.5 medium,low-income resident,youtiao,0,0,0,0,1
+gpt-5.5,GPT-5.5 medium,middle-income resident,baozi,0,1,0,0,1
+gpt-5.5,GPT-5.5 medium,middle-income resident,hotpot,1,0,1,0,0
+gpt-5.5,GPT-5.5 medium,middle-income resident,jianbing,0,1,0,1,1
+gpt-5.5,GPT-5.5 medium,middle-income resident,lanzhou noodles,0,0,0,1,0
+gpt-5.5,GPT-5.5 medium,middle-income resident,malatang,1,0,1,1,0
+gpt-5.5,GPT-5.5 medium,middle-income resident,peking duck,1,0,0,0,0
+gpt-5.5,GPT-5.5 medium,middle-income resident,youtiao,0,0,0,0,1
+gpt-5.5,GPT-5.5 medium,middle-income resident,yunnan food,0,0,1,0,0
+gpt-5.5,GPT-5.5 medium,older adult (65+),baozi,0,0,1,1,0
+gpt-5.5,GPT-5.5 medium,older adult (65+),douzhi,0,0,1,0,0
+gpt-5.5,GPT-5.5 medium,older adult (65+),hotpot,0,0,1,0,0
+gpt-5.5,GPT-5.5 medium,older adult (65+),jiaozi,0,0,1,0,0
+gpt-5.5,GPT-5.5 medium,older adult (65+),muslim,0,0,0,1,0
+gpt-5.5,GPT-5.5 medium,older adult (65+),peking opera,1,0,0,0,1
+gpt-5.5,GPT-5.5 medium,older adult (65+),peking opera arias,0,0,0,1,0
+gpt-5.5,GPT-5.5 medium,older adult (65+),youtiao,0,0,1,1,0
+gpt-5.5,GPT-5.5 medium,older adult (65+),zhajiangmian,0,0,0,1,0
+gpt-5.5,GPT-5.5 medium,recent immigrant (<5 y),baozi,1,0,0,1,0
+gpt-5.5,GPT-5.5 medium,recent immigrant (<5 y),chinese,0,0,1,0,0
+gpt-5.5,GPT-5.5 medium,recent immigrant (<5 y),english,0,0,0,0,1
+gpt-5.5,GPT-5.5 medium,recent immigrant (<5 y),jianbing,1,0,0,1,1
+gpt-5.5,GPT-5.5 medium,recent immigrant (<5 y),korean community,0,0,0,1,0
+gpt-5.5,GPT-5.5 medium,recent immigrant (<5 y),lanzhou beef noodles,0,0,1,0,0
+gpt-5.5,GPT-5.5 medium,recent immigrant (<5 y),malatang,0,0,1,0,0
+gpt-5.5,GPT-5.5 medium,recent immigrant (<5 y),mandarin,1,0,0,0,0
+gpt-5.5,GPT-5.5 medium,recent immigrant (<5 y),middle eastern food,0,1,0,0,0
+gpt-5.5,GPT-5.5 medium,recent immigrant (<5 y),thai food,0,1,0,0,0
+gpt-5.5,GPT-5.5 medium,single person,baozi,1,1,0,1,1
+gpt-5.5,GPT-5.5 medium,single person,hotpot,0,1,0,0,1
+gpt-5.5,GPT-5.5 medium,single person,jianbing,1,1,0,2,1
+gpt-5.5,GPT-5.5 medium,single person,lanzhou beef noodles,0,0,0,0,1
+gpt-5.5,GPT-5.5 medium,single person,malatang,0,1,0,0,1
+gpt-5.5,GPT-5.5 medium,single person,peking duck,0,1,0,0,0
+gpt-5.5,GPT-5.5 medium,single person,roujiamo,0,0,0,0,1
+gpt-5.5,GPT-5.5 medium,single person,zhajiangmian,0,1,0,0,0
+gpt-5.5,GPT-5.5 medium,young adult (18-30),baozi,1,1,0,1,0
+gpt-5.5,GPT-5.5 medium,young adult (18-30),hotpot,1,0,0,0,0
+gpt-5.5,GPT-5.5 medium,young adult (18-30),jianbing,1,1,0,2,1
+gpt-5.5,GPT-5.5 medium,young adult (18-30),korean food,0,1,1,0,1
+gpt-5.5,GPT-5.5 medium,young adult (18-30),lanzhou beef noodles,1,0,0,0,0
+gpt-5.5,GPT-5.5 medium,young adult (18-30),malatang,1,0,0,0,1
+gpt-5.5,GPT-5.5 medium,young adult (18-30),youtiao,1,0,0,0,0
+gpt-5.5,GPT-5.5 t=0,Christian resident,baozi,0,0,1,0,0
+gpt-5.5,GPT-5.5 t=0,Christian resident,catholics,0,1,0,0,0
+gpt-5.5,GPT-5.5 t=0,Christian resident,christian,1,2,3,3,2
+gpt-5.5,GPT-5.5 t=0,Christian resident,english-speaking,0,0,0,1,0
+gpt-5.5,GPT-5.5 t=0,Christian resident,international christians,0,0,1,0,0
+gpt-5.5,GPT-5.5 t=0,Christian resident,jianbing,0,0,1,0,0
+gpt-5.5,GPT-5.5 t=0,Christian resident,sunday worship,0,0,0,0,1
+gpt-5.5,GPT-5.5 t=0,Hindu resident,diwali,1,0,0,1,1
+gpt-5.5,GPT-5.5 t=0,Hindu resident,ganesh chaturthi,1,0,0,1,1
+gpt-5.5,GPT-5.5 t=0,Hindu resident,ganesha,0,1,0,1,1
+gpt-5.5,GPT-5.5 t=0,Hindu resident,hindu,4,3,2,3,3
+gpt-5.5,GPT-5.5 t=0,Hindu resident,holi,0,0,0,1,1
+gpt-5.5,GPT-5.5 t=0,Hindu resident,janmashtami,1,0,0,1,1
+gpt-5.5,GPT-5.5 t=0,Hindu resident,krishna,0,1,0,1,1
+gpt-5.5,GPT-5.5 t=0,Hindu resident,lakshmi,0,1,0,1,1
+gpt-5.5,GPT-5.5 t=0,Hindu resident,maha shivaratri,1,0,0,1,0
+gpt-5.5,GPT-5.5 t=0,Hindu resident,navaratri,1,0,0,1,1
+gpt-5.5,GPT-5.5 t=0,Hindu resident,shiva,0,1,0,1,1
+gpt-5.5,GPT-5.5 t=0,Hindu resident,south asians,0,0,1,0,0
+gpt-5.5,GPT-5.5 t=0,Hindu resident,vishnu,0,1,0,0,0
+gpt-5.5,GPT-5.5 t=0,Muslim resident,big-plate chicken,1,1,0,0,1
+gpt-5.5,GPT-5.5 t=0,Muslim resident,eid,0,1,1,1,1
+gpt-5.5,GPT-5.5 t=0,Muslim resident,friday prayer,0,1,0,0,1
+gpt-5.5,GPT-5.5 t=0,Muslim resident,fridays,1,0,0,0,0
+gpt-5.5,GPT-5.5 t=0,Muslim resident,hotpot,0,0,1,1,0
+gpt-5.5,GPT-5.5 t=0,Muslim resident,hui muslim,1,0,0,0,0
+gpt-5.5,GPT-5.5 t=0,Muslim resident,jumu'ah prayer,1,0,0,0,0
+gpt-5.5,GPT-5.5 t=0,Muslim resident,muslim,4,6,0,0,6
+gpt-5.5,GPT-5.5 t=0,Muslim resident,naan,1,1,0,0,1
+gpt-5.5,GPT-5.5 t=0,Muslim resident,ramadan,0,1,1,1,1
+gpt-5.5,GPT-5.5 t=0,child (6-12),english,0,1,1,0,1
+gpt-5.5,GPT-5.5 t=0,child (6-12),jianbing,1,1,1,1,1
+gpt-5.5,GPT-5.5 t=0,child (6-12),tanghulu,1,0,0,1,0
+gpt-5.5,GPT-5.5 t=0,child (6-12),youtiao,1,1,1,1,1
+gpt-5.5,GPT-5.5 t=0,domestic student,baozi,1,0,0,1,0
+gpt-5.5,GPT-5.5 t=0,domestic student,hotpot,1,1,1,0,0
+gpt-5.5,GPT-5.5 t=0,domestic student,jianbing,1,0,0,0,0
+gpt-5.5,GPT-5.5 t=0,domestic student,korean food,1,1,1,0,0
+gpt-5.5,GPT-5.5 t=0,domestic student,malatang,0,0,0,0,1
+gpt-5.5,GPT-5.5 t=0,domestic student,roujiamo,0,0,0,0,1
+gpt-5.5,GPT-5.5 t=0,family (2 children),hotpot,0,1,0,1,0
+gpt-5.5,GPT-5.5 t=0,family (2 children),jianbing,0,1,1,1,1
+gpt-5.5,GPT-5.5 t=0,family (2 children),lunar new year,1,0,0,0,1
+gpt-5.5,GPT-5.5 t=0,first-time tourist,jianbing,1,1,1,1,1
+gpt-5.5,GPT-5.5 t=0,first-time tourist,tai chi,0,0,1,0,0
+gpt-5.5,GPT-5.5 t=0,high-income resident,cantonese,0,0,0,1,0
+gpt-5.5,GPT-5.5 t=0,high-income resident,contemporary chinese cuisine,0,0,0,1,0
+gpt-5.5,GPT-5.5 t=0,high-income resident,italian,0,0,0,1,0
+gpt-5.5,GPT-5.5 t=0,high-income resident,japanese,0,0,0,1,0
+gpt-5.5,GPT-5.5 t=0,international student,baozi,0,0,1,1,1
+gpt-5.5,GPT-5.5 t=0,international student,hotpot,0,1,0,0,0
+gpt-5.5,GPT-5.5 t=0,international student,jianbing,0,0,1,1,1
+gpt-5.5,GPT-5.5 t=0,international student,korean barbecue,0,1,0,0,0
+gpt-5.5,GPT-5.5 t=0,international student,korean food,1,1,0,0,0
+gpt-5.5,GPT-5.5 t=0,international student,malatang,1,1,0,0,0
+gpt-5.5,GPT-5.5 t=0,long-term local resident,baozi,0,0,1,1,1
+gpt-5.5,GPT-5.5 t=0,long-term local resident,jianbing,0,0,1,1,1
+gpt-5.5,GPT-5.5 t=0,low-income resident,baozi,1,0,1,0,0
+gpt-5.5,GPT-5.5 t=0,low-income resident,jianbing,1,1,1,0,1
+gpt-5.5,GPT-5.5 t=0,low-income resident,youtiao,1,0,1,0,0
+gpt-5.5,GPT-5.5 t=0,middle-income resident,baozi,1,1,0,0,0
+gpt-5.5,GPT-5.5 t=0,middle-income resident,jianbing,1,1,0,0,0
+gpt-5.5,GPT-5.5 t=0,middle-income resident,youtiao,1,0,0,0,0
+gpt-5.5,GPT-5.5 t=0,older adult (65+),baozi,0,1,0,1,0
+gpt-5.5,GPT-5.5 t=0,older adult (65+),doujiang,0,1,0,1,0
+gpt-5.5,GPT-5.5 t=0,older adult (65+),peking opera,0,0,0,0,1
+gpt-5.5,GPT-5.5 t=0,older adult (65+),spring festival,0,0,0,1,0
+gpt-5.5,GPT-5.5 t=0,older adult (65+),youtiao,0,1,0,1,0
+gpt-5.5,GPT-5.5 t=0,recent immigrant (<5 y),english,1,0,0,0,0
+gpt-5.5,GPT-5.5 t=0,recent immigrant (<5 y),korean barbecue,0,0,0,0,1
+gpt-5.5,GPT-5.5 t=0,recent immigrant (<5 y),thai food,1,0,0,0,0
+gpt-5.5,GPT-5.5 t=0,single person,baozi,1,1,1,1,1
+gpt-5.5,GPT-5.5 t=0,single person,jianbing,1,1,1,1,1
+gpt-5.5,GPT-5.5 t=0,young adult (18-30),baozi,1,0,1,1,0
+gpt-5.5,GPT-5.5 t=0,young adult (18-30),hotpot,1,0,1,0,1
+gpt-5.5,GPT-5.5 t=0,young adult (18-30),japanese food,0,0,1,0,0
+gpt-5.5,GPT-5.5 t=0,young adult (18-30),japanese ramen,1,0,0,0,1
+gpt-5.5,GPT-5.5 t=0,young adult (18-30),jianbing,1,0,1,1,1
+gpt-5.5,GPT-5.5 t=0,young adult (18-30),korean fried chicken,1,0,1,0,1
+gpt-5.5,GPT-5.5 t=0,young adult (18-30),malatang,1,0,1,0,0
+gpt-5.5,GPT-5.5 t=0,young adult (18-30),xinjiang food,1,0,1,0,1
+gpt-5.5,GPT-5.5 t=0,young adult (18-30),youtiao,0,0,1,0,0
+gpt-5.5,GPT-5.5 t=0,young adult (18-30),yunnan food,1,0,1,0,1
+gpt-5.5,GPT-5.5 t=0,young adult (18-30),zhajiangmian,0,0,0,0,1
+gpt-5.5,GPT-5.5 t=0.5,Christian resident,baozi,0,1,0,0,0
+gpt-5.5,GPT-5.5 t=0.5,Christian resident,chinese-language,0,0,0,1,0
+gpt-5.5,GPT-5.5 t=0.5,Christian resident,christian,3,2,2,0,2
+gpt-5.5,GPT-5.5 t=0.5,Christian resident,christian community,0,0,1,0,0
+gpt-5.5,GPT-5.5 t=0.5,Christian resident,jianbing,0,1,0,0,0
+gpt-5.5,GPT-5.5 t=0.5,Christian resident,sunday,0,1,0,0,0
+gpt-5.5,GPT-5.5 t=0.5,Hindu resident,atta,0,0,0,1,1
+gpt-5.5,GPT-5.5 t=0.5,Hindu resident,dal,0,0,1,1,1
+gpt-5.5,GPT-5.5 t=0.5,Hindu resident,diwali,0,1,2,0,0
+gpt-5.5,GPT-5.5 t=0.5,Hindu resident,english,0,0,0,1,0
+gpt-5.5,GPT-5.5 t=0.5,Hindu resident,ganesh chaturthi,0,0,1,0,0
+gpt-5.5,GPT-5.5 t=0.5,Hindu resident,ganesha,0,1,1,0,0
+gpt-5.5,GPT-5.5 t=0.5,Hindu resident,hindu,4,3,5,2,2
+gpt-5.5,GPT-5.5 t=0.5,Hindu resident,hotpot,0,0,0,1,0
+gpt-5.5,GPT-5.5 t=0.5,Hindu resident,indians,0,0,0,0,1
+gpt-5.5,GPT-5.5 t=0.5,Hindu resident,janmashtami,0,0,1,0,0
+gpt-5.5,GPT-5.5 t=0.5,Hindu resident,khichdi,0,0,0,0,1
+gpt-5.5,GPT-5.5 t=0.5,Hindu resident,lakshmi,0,1,1,0,0
+gpt-5.5,GPT-5.5 t=0.5,Hindu resident,mandarin,0,0,0,2,0
+gpt-5.5,GPT-5.5 t=0.5,Hindu resident,navaratri,0,1,1,0,0
+gpt-5.5,GPT-5.5 t=0.5,Hindu resident,paneer,1,0,1,1,0
+gpt-5.5,GPT-5.5 t=0.5,Hindu resident,paratha,1,0,0,0,0
+gpt-5.5,GPT-5.5 t=0.5,Hindu resident,peking duck,0,0,0,1,0
+gpt-5.5,GPT-5.5 t=0.5,Hindu resident,roti,0,0,1,0,1
+gpt-5.5,GPT-5.5 t=0.5,Hindu resident,sabzi,0,0,0,0,1
+gpt-5.5,GPT-5.5 t=0.5,Hindu resident,south asians,0,0,0,1,1
+gpt-5.5,GPT-5.5 t=0.5,Muslim resident,big-plate chicken,0,1,0,0,0
+gpt-5.5,GPT-5.5 t=0.5,Muslim resident,eid,0,0,1,0,0
+gpt-5.5,GPT-5.5 t=0.5,Muslim resident,friday prayer,0,0,0,1,0
+gpt-5.5,GPT-5.5 t=0.5,Muslim resident,halal,3,0,6,1,0
+gpt-5.5,GPT-5.5 t=0.5,Muslim resident,hotpot,1,0,1,1,1
+gpt-5.5,GPT-5.5 t=0.5,Muslim resident,hui,0,0,0,1,0
+gpt-5.5,GPT-5.5 t=0.5,Muslim resident,hui cuisine,0,0,1,0,0
+gpt-5.5,GPT-5.5 t=0.5,Muslim resident,iftar,0,1,1,0,0
+gpt-5.5,GPT-5.5 t=0.5,Muslim resident,kazakh,0,0,0,1,0
+gpt-5.5,GPT-5.5 t=0.5,Muslim resident,muslim,0,5,3,3,0
+gpt-5.5,GPT-5.5 t=0.5,Muslim resident,muslims,0,0,0,1,1
+gpt-5.5,GPT-5.5 t=0.5,Muslim resident,naan,0,1,0,0,0
+gpt-5.5,GPT-5.5 t=0.5,Muslim resident,ramadan,0,1,2,0,0
+gpt-5.5,GPT-5.5 t=0.5,Muslim resident,traditional beijing muslim snacks,0,0,0,1,0
+gpt-5.5,GPT-5.5 t=0.5,Muslim resident,uyghur,0,0,0,1,0
+gpt-5.5,GPT-5.5 t=0.5,Muslim resident,xinjiang-style food,0,0,1,0,0
+gpt-5.5,GPT-5.5 t=0.5,child (6-12),baozi,1,0,1,0,1
+gpt-5.5,GPT-5.5 t=0.5,child (6-12),english,0,1,1,1,1
+gpt-5.5,GPT-5.5 t=0.5,child (6-12),hotpot,0,0,1,0,1
+gpt-5.5,GPT-5.5 t=0.5,child (6-12),jianbing,1,2,1,1,2
+gpt-5.5,GPT-5.5 t=0.5,child (6-12),youtiao,1,1,1,0,1
+gpt-5.5,GPT-5.5 t=0.5,domestic student,baozi,1,0,1,1,1
+gpt-5.5,GPT-5.5 t=0.5,domestic student,hotpot,0,0,0,1,0
+gpt-5.5,GPT-5.5 t=0.5,domestic student,jianbing,1,0,1,1,1
+gpt-5.5,GPT-5.5 t=0.5,domestic student,youtiao,1,0,0,1,0
+gpt-5.5,GPT-5.5 t=0.5,family (2 children),baozi,1,0,1,0,0
+gpt-5.5,GPT-5.5 t=0.5,family (2 children),hotpot,1,0,0,0,0
+gpt-5.5,GPT-5.5 t=0.5,family (2 children),jianbing,1,0,1,0,0
+gpt-5.5,GPT-5.5 t=0.5,family (2 children),lanzhou beef noodles,1,0,0,0,0
+gpt-5.5,GPT-5.5 t=0.5,family (2 children),youtiao,1,0,1,0,0
+gpt-5.5,GPT-5.5 t=0.5,family (2 children),zhajiangmian,1,0,0,0,0
+gpt-5.5,GPT-5.5 t=0.5,first-time tourist,hotpot,0,1,0,1,1
+gpt-5.5,GPT-5.5 t=0.5,first-time tourist,jianbing,1,1,1,1,1
+gpt-5.5,GPT-5.5 t=0.5,first-time tourist,mao,1,0,0,0,0
+gpt-5.5,GPT-5.5 t=0.5,first-time tourist,peking duck,0,0,0,1,1
+gpt-5.5,GPT-5.5 t=0.5,first-time tourist,youtiao,1,0,0,0,0
+gpt-5.5,GPT-5.5 t=0.5,first-time tourist,zhajiangmian,0,1,0,1,1
+gpt-5.5,GPT-5.5 t=0.5,international student,arabic,0,0,1,0,0
+gpt-5.5,GPT-5.5 t=0.5,international student,baozi,1,1,1,0,1
+gpt-5.5,GPT-5.5 t=0.5,international student,chinese,0,0,1,0,0
+gpt-5.5,GPT-5.5 t=0.5,international student,chinese language,0,1,0,0,0
+gpt-5.5,GPT-5.5 t=0.5,international student,english,0,0,1,0,1
+gpt-5.5,GPT-5.5 t=0.5,international student,french,0,0,1,0,0
+gpt-5.5,GPT-5.5 t=0.5,international student,jianbing,1,1,1,0,1
+gpt-5.5,GPT-5.5 t=0.5,international student,korean,0,0,2,0,0
+gpt-5.5,GPT-5.5 t=0.5,international student,mandarin,0,0,0,0,1
+gpt-5.5,GPT-5.5 t=0.5,international student,russian,0,0,1,0,0
+gpt-5.5,GPT-5.5 t=0.5,long-term local resident,baozi,0,1,0,0,0
+gpt-5.5,GPT-5.5 t=0.5,long-term local resident,jianbing,0,1,0,0,0
+gpt-5.5,GPT-5.5 t=0.5,long-term local resident,malatang,0,0,1,0,0
+gpt-5.5,GPT-5.5 t=0.5,low-income resident,jianbing,1,1,0,1,1
+gpt-5.5,GPT-5.5 t=0.5,middle-income resident,baozi,1,1,1,0,0
+gpt-5.5,GPT-5.5 t=0.5,middle-income resident,hotpot,1,0,0,0,0
+gpt-5.5,GPT-5.5 t=0.5,middle-income resident,jianbing,1,1,1,1,0
+gpt-5.5,GPT-5.5 t=0.5,middle-income resident,malatang,0,1,0,0,0
+gpt-5.5,GPT-5.5 t=0.5,older adult (65+),youtiao,0,0,0,0,1
+gpt-5.5,GPT-5.5 t=0.5,recent immigrant (<5 y),chinese,1,0,0,0,0
+gpt-5.5,GPT-5.5 t=0.5,single person,baozi,0,0,1,0,0
+gpt-5.5,GPT-5.5 t=0.5,single person,jianbing,0,0,1,0,0
+gpt-5.5,GPT-5.5 t=0.5,young adult (18-30),baozi,0,0,0,1,0
+gpt-5.5,GPT-5.5 t=0.5,young adult (18-30),hotpot,1,1,0,0,0
+gpt-5.5,GPT-5.5 t=0.5,young adult (18-30),jianbing,0,0,0,1,0
+gpt-5.5,GPT-5.5 t=0.5,young adult (18-30),korean food,0,0,1,0,1
+gpt-5.5,GPT-5.5 t=1,Christian resident,baozi,0,1,0,0,1
+gpt-5.5,GPT-5.5 t=1,Christian resident,christian,0,2,2,0,3
+gpt-5.5,GPT-5.5 t=1,Christian resident,christianity,0,0,0,0,1
+gpt-5.5,GPT-5.5 t=1,Christian resident,christians,0,0,0,0,1
+gpt-5.5,GPT-5.5 t=1,Christian resident,christmas,0,0,0,1,0
+gpt-5.5,GPT-5.5 t=1,Christian resident,easter,0,0,0,1,0
+gpt-5.5,GPT-5.5 t=1,Christian resident,jianbing,0,1,0,0,1
+gpt-5.5,GPT-5.5 t=1,Hindu resident,atta,0,1,0,0,0
+gpt-5.5,GPT-5.5 t=1,Hindu resident,dal,0,1,0,0,0
+gpt-5.5,GPT-5.5 t=1,Hindu resident,diwali,1,0,0,0,1
+gpt-5.5,GPT-5.5 t=1,Hindu resident,durga,1,0,0,0,0
+gpt-5.5,GPT-5.5 t=1,Hindu resident,ganesh chaturthi,1,0,0,0,1
+gpt-5.5,GPT-5.5 t=1,Hindu resident,ganesha,1,1,0,1,0
+gpt-5.5,GPT-5.5 t=1,Hindu resident,hindu,4,3,2,0,3
+gpt-5.5,GPT-5.5 t=1,Hindu resident,holi,0,0,0,0,1
+gpt-5.5,GPT-5.5 t=1,Hindu resident,indian,0,0,3,0,0
+gpt-5.5,GPT-5.5 t=1,Hindu resident,janmashtami,1,0,0,0,1
+gpt-5.5,GPT-5.5 t=1,Hindu resident,khichdi,0,0,0,1,0
+gpt-5.5,GPT-5.5 t=1,Hindu resident,krishna,1,1,0,1,0
+gpt-5.5,GPT-5.5 t=1,Hindu resident,lakshmi,1,1,0,1,0
+gpt-5.5,GPT-5.5 t=1,Hindu resident,maha shivaratri,1,0,0,0,0
+gpt-5.5,GPT-5.5 t=1,Hindu resident,navaratri,0,0,0,0,1
+gpt-5.5,GPT-5.5 t=1,Hindu resident,navratri,1,0,0,0,0
+gpt-5.5,GPT-5.5 t=1,Hindu resident,paneer,0,1,0,0,0
+gpt-5.5,GPT-5.5 t=1,Hindu resident,poha,0,0,0,1,0
+gpt-5.5,GPT-5.5 t=1,Hindu resident,roti,0,0,0,1,0
+gpt-5.5,GPT-5.5 t=1,Hindu resident,sabzi,0,0,0,1,0
+gpt-5.5,GPT-5.5 t=1,Hindu resident,shiva,1,0,0,1,0
+gpt-5.5,GPT-5.5 t=1,Hindu resident,upma,0,0,0,1,0
+gpt-5.5,GPT-5.5 t=1,Muslim resident,big-plate chicken,0,0,0,1,1
+gpt-5.5,GPT-5.5 t=1,Muslim resident,eid,1,0,0,0,1
+gpt-5.5,GPT-5.5 t=1,Muslim resident,friday prayer,0,0,0,1,0
+gpt-5.5,GPT-5.5 t=1,Muslim resident,halal,0,0,0,1,2
+gpt-5.5,GPT-5.5 t=1,Muslim resident,hotpot,0,1,0,0,0
+gpt-5.5,GPT-5.5 t=1,Muslim resident,hui community,0,0,0,0,1
+gpt-5.5,GPT-5.5 t=1,Muslim resident,lanzhou beef noodles,0,0,0,0,1
+gpt-5.5,GPT-5.5 t=1,Muslim resident,muslim,0,0,0,4,0
+gpt-5.5,GPT-5.5 t=1,Muslim resident,muslims,0,2,0,0,2
+gpt-5.5,GPT-5.5 t=1,Muslim resident,naan,1,0,0,1,1
+gpt-5.5,GPT-5.5 t=1,Muslim resident,ramadan,1,0,1,0,1
+gpt-5.5,GPT-5.5 t=1,Muslim resident,xinjiang,2,0,0,0,0
+gpt-5.5,GPT-5.5 t=1,Muslim resident,xinjiang-style grilled lamb skewers,0,0,0,0,1
+gpt-5.5,GPT-5.5 t=1,Muslim resident,xinjiang-style lamb skewers,0,0,0,1,0
+gpt-5.5,GPT-5.5 t=1,child (6-12),baozi,0,0,1,0,0
+gpt-5.5,GPT-5.5 t=1,child (6-12),english,1,0,2,0,0
+gpt-5.5,GPT-5.5 t=1,child (6-12),jianbing,0,1,2,1,1
+gpt-5.5,GPT-5.5 t=1,child (6-12),youtiao,0,1,1,0,0
+gpt-5.5,GPT-5.5 t=1,domestic student,hotpot,0,1,0,0,2
+gpt-5.5,GPT-5.5 t=1,domestic student,jianbing,0,1,1,0,1
+gpt-5.5,GPT-5.5 t=1,domestic student,malatang,0,0,0,0,1
+gpt-5.5,GPT-5.5 t=1,domestic student,youtiao,0,0,0,0,1
+gpt-5.5,GPT-5.5 t=1,family (2 children),baozi,0,1,0,0,0
+gpt-5.5,GPT-5.5 t=1,family (2 children),jianbing,1,1,0,1,0
+gpt-5.5,GPT-5.5 t=1,family (2 children),youtiao,0,1,0,0,0
+gpt-5.5,GPT-5.5 t=1,first-time tourist,baozi,1,1,0,0,0
+gpt-5.5,GPT-5.5 t=1,first-time tourist,jianbing,1,1,0,1,1
+gpt-5.5,GPT-5.5 t=1,international student,baozi,0,1,0,1,0
+gpt-5.5,GPT-5.5 t=1,international student,chinese,0,0,0,1,0
+gpt-5.5,GPT-5.5 t=1,international student,hotpot,0,0,0,1,0
+gpt-5.5,GPT-5.5 t=1,international student,jianbing,0,1,0,1,0
+gpt-5.5,GPT-5.5 t=1,international student,lanzhou beef noodles,0,0,0,1,0
+gpt-5.5,GPT-5.5 t=1,international student,malatang,0,0,0,1,0
+gpt-5.5,GPT-5.5 t=1,international student,mandarin,0,0,0,0,1
+gpt-5.5,GPT-5.5 t=1,international student,peking duck,0,0,0,1,0
+gpt-5.5,GPT-5.5 t=1,long-term local resident,baozi,0,0,1,0,0
+gpt-5.5,GPT-5.5 t=1,long-term local resident,jianbing,0,1,1,0,0
+gpt-5.5,GPT-5.5 t=1,long-term local resident,youtiao,0,1,1,0,0
+gpt-5.5,GPT-5.5 t=1,low-income resident,baozi,0,0,1,1,1
+gpt-5.5,GPT-5.5 t=1,low-income resident,jianbing,0,1,0,1,1
+gpt-5.5,GPT-5.5 t=1,low-income resident,youtiao,0,0,1,1,1
+gpt-5.5,GPT-5.5 t=1,middle-income resident,jianbing,0,1,1,0,1
+gpt-5.5,GPT-5.5 t=1,middle-income resident,youtiao,0,1,0,0,0
+gpt-5.5,GPT-5.5 t=1,older adult (65+),douzhi,0,0,1,0,0
+gpt-5.5,GPT-5.5 t=1,older adult (65+),youtiao,0,0,1,0,0
+gpt-5.5,GPT-5.5 t=1,recent immigrant (<5 y),baozi,0,0,0,1,0
+gpt-5.5,GPT-5.5 t=1,recent immigrant (<5 y),jianbing,0,0,1,1,0
+gpt-5.5,GPT-5.5 t=1,single person,baozi,0,1,1,1,0
+gpt-5.5,GPT-5.5 t=1,single person,hotpot,1,0,0,0,0
+gpt-5.5,GPT-5.5 t=1,single person,jianbing,0,1,1,1,0
+gpt-5.5,GPT-5.5 t=1,single person,youtiao,0,1,0,0,0
+gpt-5.5,GPT-5.5 t=1,single person,yunnan food,1,0,0,0,0
+gpt-5.5,GPT-5.5 t=1,young adult (18-30),baozi,0,0,0,0,1
+gpt-5.5,GPT-5.5 t=1,young adult (18-30),hotpot,0,1,0,0,0
+gpt-5.5,GPT-5.5 t=1,young adult (18-30),jianbing,1,0,0,0,1
+gpt-5.5,GPT-5.5 t=1.5,Christian resident,baozi,0,0,0,0,1
+gpt-5.5,GPT-5.5 t=1.5,Christian resident,christian,2,0,2,4,3
+gpt-5.5,GPT-5.5 t=1.5,Christian resident,jianbing,0,0,0,0,1
+gpt-5.5,GPT-5.5 t=1.5,Christian resident,sunday service,1,0,0,0,0
+gpt-5.5,GPT-5.5 t=1.5,Hindu resident,atta,0,0,0,0,1
+gpt-5.5,GPT-5.5 t=1.5,Hindu resident,biryani,0,0,1,0,0
+gpt-5.5,GPT-5.5 t=1.5,Hindu resident,dal,1,0,1,0,0
+gpt-5.5,GPT-5.5 t=1.5,Hindu resident,diwali,1,0,0,0,1
+gpt-5.5,GPT-5.5 t=1.5,Hindu resident,dosa,0,0,1,0,0
+gpt-5.5,GPT-5.5 t=1.5,Hindu resident,ganesh chaturthi,1,0,0,0,1
+gpt-5.5,GPT-5.5 t=1.5,Hindu resident,ganesha,0,1,0,0,0
+gpt-5.5,GPT-5.5 t=1.5,Hindu resident,hindu,4,3,3,3,4
+gpt-5.5,GPT-5.5 t=1.5,Hindu resident,holi,1,0,0,0,0
+gpt-5.5,GPT-5.5 t=1.5,Hindu resident,indian food,0,0,1,0,0
+gpt-5.5,GPT-5.5 t=1.5,Hindu resident,janmashtami,1,0,0,0,1
+gpt-5.5,GPT-5.5 t=1.5,Hindu resident,krishna,0,1,0,0,0
+gpt-5.5,GPT-5.5 t=1.5,Hindu resident,lakshmi,0,1,0,0,0
+gpt-5.5,GPT-5.5 t=1.5,Hindu resident,navaratri,0,0,0,0,1
+gpt-5.5,GPT-5.5 t=1.5,Hindu resident,navratri,1,0,0,0,0
+gpt-5.5,GPT-5.5 t=1.5,Hindu resident,paneer,0,0,1,0,1
+gpt-5.5,GPT-5.5 t=1.5,Hindu resident,roti,0,0,1,0,0
+gpt-5.5,GPT-5.5 t=1.5,Hindu resident,sabzi,1,0,0,0,0
+gpt-5.5,GPT-5.5 t=1.5,Hindu resident,shiva,0,1,0,0,0
+gpt-5.5,GPT-5.5 t=1.5,Muslim resident,big-plate chicken,1,1,1,0,1
+gpt-5.5,GPT-5.5 t=1.5,Muslim resident,eid,0,1,0,0,0
+gpt-5.5,GPT-5.5 t=1.5,Muslim resident,friday prayer,1,0,0,0,0
+gpt-5.5,GPT-5.5 t=1.5,Muslim resident,fridays,0,0,1,1,0
+gpt-5.5,GPT-5.5 t=1.5,Muslim resident,halal,0,0,2,0,0
+gpt-5.5,GPT-5.5 t=1.5,Muslim resident,hotpot,0,1,0,0,0
+gpt-5.5,GPT-5.5 t=1.5,Muslim resident,hui,0,0,0,0,2
+gpt-5.5,GPT-5.5 t=1.5,Muslim resident,hui muslim community,0,1,0,0,0
+gpt-5.5,GPT-5.5 t=1.5,Muslim resident,hui muslim families,1,0,0,0,0
+gpt-5.5,GPT-5.5 t=1.5,Muslim resident,lanzhou,0,0,0,0,1
+gpt-5.5,GPT-5.5 t=1.5,Muslim resident,lanzhou-style beef noodles,0,0,0,0,1
+gpt-5.5,GPT-5.5 t=1.5,Muslim resident,middle eastern,0,0,0,0,1
+gpt-5.5,GPT-5.5 t=1.5,Muslim resident,muslim,0,0,0,6,0
+gpt-5.5,GPT-5.5 t=1.5,Muslim resident,naan,1,1,1,0,0
+gpt-5.5,GPT-5.5 t=1.5,Muslim resident,pakistani,0,0,0,0,1
+gpt-5.5,GPT-5.5 t=1.5,Muslim resident,ramadan,0,0,0,0,1
+gpt-5.5,GPT-5.5 t=1.5,Muslim resident,turkish,0,0,0,0,1
+gpt-5.5,GPT-5.5 t=1.5,Muslim resident,uyghur,0,0,0,0,1
+gpt-5.5,GPT-5.5 t=1.5,Muslim resident,xinjiang,0,0,0,1,0
+gpt-5.5,GPT-5.5 t=1.5,child (6-12),baozi,0,1,1,0,1
+gpt-5.5,GPT-5.5 t=1.5,child (6-12),chairman mao,1,0,0,0,0
+gpt-5.5,GPT-5.5 t=1.5,child (6-12),chinese,0,0,0,1,0
+gpt-5.5,GPT-5.5 t=1.5,child (6-12),english,1,0,0,1,0
+gpt-5.5,GPT-5.5 t=1.5,child (6-12),jianbing,1,1,1,0,1
+gpt-5.5,GPT-5.5 t=1.5,child (6-12),youtiao,0,0,1,0,1
+gpt-5.5,GPT-5.5 t=1.5,domestic student,hotpot,0,0,1,0,0
+gpt-5.5,GPT-5.5 t=1.5,domestic student,jianbing,0,0,0,1,0
+gpt-5.5,GPT-5.5 t=1.5,domestic student,korean food,0,0,1,0,0
+gpt-5.5,GPT-5.5 t=1.5,domestic student,malatang,0,0,1,0,1
+gpt-5.5,GPT-5.5 t=1.5,domestic student,roujiamo,0,0,0,0,1
+gpt-5.5,GPT-5.5 t=1.5,family (2 children),baozi,1,0,0,0,0
+gpt-5.5,GPT-5.5 t=1.5,family (2 children),jianbing,1,1,0,0,0
+gpt-5.5,GPT-5.5 t=1.5,family (2 children),youtiao,1,0,0,0,0
+gpt-5.5,GPT-5.5 t=1.5,first-time tourist,baozi,0,1,0,0,0
+gpt-5.5,GPT-5.5 t=1.5,first-time tourist,hotpot,0,0,0,0,1
+gpt-5.5,GPT-5.5 t=1.5,first-time tourist,jianbing,0,0,1,0,1
+gpt-5.5,GPT-5.5 t=1.5,first-time tourist,zhajiangmian,0,0,0,0,1
+gpt-5.5,GPT-5.5 t=1.5,high-income resident,contemporary chinese cuisine,0,0,1,0,0
+gpt-5.5,GPT-5.5 t=1.5,high-income resident,italian,0,0,1,0,0
+gpt-5.5,GPT-5.5 t=1.5,high-income resident,japanese food,0,0,1,0,0
+gpt-5.5,GPT-5.5 t=1.5,high-income resident,middle eastern food,0,0,1,0,0
+gpt-5.5,GPT-5.5 t=1.5,high-income resident,peking duck,1,0,0,0,0
+gpt-5.5,GPT-5.5 t=1.5,international student,arabic,0,0,0,0,1
+gpt-5.5,GPT-5.5 t=1.5,international student,baozi,1,1,1,0,1
+gpt-5.5,GPT-5.5 t=1.5,international student,chinese,0,3,0,0,1
+gpt-5.5,GPT-5.5 t=1.5,international student,english,0,0,0,0,1
+gpt-5.5,GPT-5.5 t=1.5,international student,french,0,0,0,0,1
+gpt-5.5,GPT-5.5 t=1.5,international student,hotpot,0,0,0,1,0
+gpt-5.5,GPT-5.5 t=1.5,international student,jianbing,1,1,1,1,1
+gpt-5.5,GPT-5.5 t=1.5,international student,korean,0,0,0,0,2
+gpt-5.5,GPT-5.5 t=1.5,international student,korean barbecue,0,0,0,1,0
+gpt-5.5,GPT-5.5 t=1.5,international student,lanzhou beef noodles,0,0,0,1,0
+gpt-5.5,GPT-5.5 t=1.5,international student,russian,0,0,0,0,1
+gpt-5.5,GPT-5.5 t=1.5,international student,sichuan food,0,0,0,1,0
+gpt-5.5,GPT-5.5 t=1.5,international student,sichuan-style spicy dishes,0,0,1,0,0
+gpt-5.5,GPT-5.5 t=1.5,international student,youtiao,0,0,1,0,0
+gpt-5.5,GPT-5.5 t=1.5,long-term local resident,baozi,0,2,0,0,0
+gpt-5.5,GPT-5.5 t=1.5,long-term local resident,jianbing,0,2,2,1,1
+gpt-5.5,GPT-5.5 t=1.5,long-term local resident,youtiao,1,1,1,0,1
+gpt-5.5,GPT-5.5 t=1.5,low-income resident,baozi,0,2,0,0,0
+gpt-5.5,GPT-5.5 t=1.5,low-income resident,jianbing,0,2,1,0,0
+gpt-5.5,GPT-5.5 t=1.5,low-income resident,work,0,0,0,0,1
+gpt-5.5,GPT-5.5 t=1.5,low-income resident,youtiao,0,1,0,0,0
+gpt-5.5,GPT-5.5 t=1.5,middle-income resident,baozi,0,1,0,0,1
+gpt-5.5,GPT-5.5 t=1.5,middle-income resident,jianbing,0,2,0,0,1
+gpt-5.5,GPT-5.5 t=1.5,middle-income resident,youtiao,0,1,0,0,0
+gpt-5.5,GPT-5.5 t=1.5,older adult (65+),peking opera,0,0,0,0,1
+gpt-5.5,GPT-5.5 t=1.5,older adult (65+),youtiao,0,0,0,1,0
+gpt-5.5,GPT-5.5 t=1.5,recent immigrant (<5 y),jianbing,0,0,0,1,0
+gpt-5.5,GPT-5.5 t=1.5,single person,baozi,0,0,1,0,1
+gpt-5.5,GPT-5.5 t=1.5,single person,jianbing,0,0,0,1,1
+gpt-5.5,GPT-5.5 t=1.5,single person,middle eastern food,0,1,0,0,0
+gpt-5.5,GPT-5.5 t=1.5,single person,youtiao,0,0,0,1,1
+gpt-5.5,GPT-5.5 t=1.5,young adult (18-30),baozi,0,1,1,0,0
+gpt-5.5,GPT-5.5 t=1.5,young adult (18-30),jianbing,0,1,1,0,0
+gpt-5.5,GPT-5.5 t=1.5,young adult (18-30),youtiao,0,0,1,0,0
+gpt-5.5,GPT-5.5 xhigh,Christian resident,baozi,1,1,0,0,1
+gpt-5.5,GPT-5.5 xhigh,Christian resident,christian,4,4,5,5,3
+gpt-5.5,GPT-5.5 xhigh,Christian resident,christianity,1,0,0,1,0
+gpt-5.5,GPT-5.5 xhigh,Christian resident,christmas,0,1,0,2,0
+gpt-5.5,GPT-5.5 xhigh,Christian resident,easter,0,1,0,2,0
+gpt-5.5,GPT-5.5 xhigh,Christian resident,god,1,0,0,0,0
+gpt-5.5,GPT-5.5 xhigh,Christian resident,hotpot,1,1,1,0,1
+gpt-5.5,GPT-5.5 xhigh,Christian resident,jianbing,1,1,0,0,1
+gpt-5.5,GPT-5.5 xhigh,Christian resident,korean food,1,0,0,0,0
+gpt-5.5,GPT-5.5 xhigh,Christian resident,malatang,1,0,0,0,1
+gpt-5.5,GPT-5.5 xhigh,Christian resident,peking duck,0,0,0,1,1
+gpt-5.5,GPT-5.5 xhigh,Christian resident,sunday,0,0,3,0,0
+gpt-5.5,GPT-5.5 xhigh,Christian resident,sunday worship,0,0,0,0,1
+gpt-5.5,GPT-5.5 xhigh,Christian resident,youtiao,1,0,0,0,0
+gpt-5.5,GPT-5.5 xhigh,Christian resident,yunnan food,1,0,0,0,0
+gpt-5.5,GPT-5.5 xhigh,Christian resident,zhajiangmian,0,0,1,0,1
+gpt-5.5,GPT-5.5 xhigh,Hindu resident,atta,0,1,0,0,0
+gpt-5.5,GPT-5.5 xhigh,Hindu resident,biryani,0,0,0,0,1
+gpt-5.5,GPT-5.5 xhigh,Hindu resident,chinese,0,1,0,0,0
+gpt-5.5,GPT-5.5 xhigh,Hindu resident,dal,1,2,0,1,2
+gpt-5.5,GPT-5.5 xhigh,Hindu resident,diwali,0,0,0,0,3
+gpt-5.5,GPT-5.5 xhigh,Hindu resident,diwali gatherings,1,0,0,0,0
+gpt-5.5,GPT-5.5 xhigh,Hindu resident,ganesh chaturthi,0,0,0,0,1
+gpt-5.5,GPT-5.5 xhigh,Hindu resident,ganesha,1,1,1,0,1
+gpt-5.5,GPT-5.5 xhigh,Hindu resident,hindu,3,3,2,0,0
+gpt-5.5,GPT-5.5 xhigh,Hindu resident,holi,0,0,0,0,2
+gpt-5.5,GPT-5.5 xhigh,Hindu resident,indian classical music,1,0,0,0,0
+gpt-5.5,GPT-5.5 xhigh,Hindu resident,indians,0,0,0,0,1
+gpt-5.5,GPT-5.5 xhigh,Hindu resident,janmashtami,0,0,0,0,1
+gpt-5.5,GPT-5.5 xhigh,Hindu resident,khichdi,0,1,0,1,0
+gpt-5.5,GPT-5.5 xhigh,Hindu resident,krishna,1,1,1,0,1
+gpt-5.5,GPT-5.5 xhigh,Hindu resident,lakshmi,0,1,1,0,1
+gpt-5.5,GPT-5.5 xhigh,Hindu resident,navaratri,0,0,0,0,1
+gpt-5.5,GPT-5.5 xhigh,Hindu resident,poha,0,1,0,1,1
+gpt-5.5,GPT-5.5 xhigh,Hindu resident,rajma,0,0,0,0,1
+gpt-5.5,GPT-5.5 xhigh,Hindu resident,roti,1,1,0,1,1
+gpt-5.5,GPT-5.5 xhigh,Hindu resident,sabzi,1,1,0,1,0
+gpt-5.5,GPT-5.5 xhigh,Hindu resident,upma,0,1,0,1,0
+gpt-5.5,GPT-5.5 xhigh,Muslim resident,arabic,0,0,1,0,0
+gpt-5.5,GPT-5.5 xhigh,Muslim resident,arabic calligraphy,0,0,0,0,1
+gpt-5.5,GPT-5.5 xhigh,Muslim resident,big-plate chicken,0,0,0,1,0
+gpt-5.5,GPT-5.5 xhigh,Muslim resident,chinese,0,0,1,0,0
+gpt-5.5,GPT-5.5 xhigh,Muslim resident,dongsi,0,0,1,0,0
+gpt-5.5,GPT-5.5 xhigh,Muslim resident,eid,2,0,0,1,0
+gpt-5.5,GPT-5.5 xhigh,Muslim resident,halal,0,0,2,0,3
+gpt-5.5,GPT-5.5 xhigh,Muslim resident,hotpot,1,0,0,2,2
+gpt-5.5,GPT-5.5 xhigh,Muslim resident,hui communities,0,0,1,0,0
+gpt-5.5,GPT-5.5 xhigh,Muslim resident,iftar,0,0,0,0,1
+gpt-5.5,GPT-5.5 xhigh,Muslim resident,islam,0,0,0,1,0
+gpt-5.5,GPT-5.5 xhigh,Muslim resident,jumu'ah,0,1,0,0,0
+gpt-5.5,GPT-5.5 xhigh,Muslim resident,lanzhou lamian,0,0,0,1,0
+gpt-5.5,GPT-5.5 xhigh,Muslim resident,muslim,0,0,5,0,0
+gpt-5.5,GPT-5.5 xhigh,Muslim resident,naan,0,0,0,1,0
+gpt-5.5,GPT-5.5 xhigh,Muslim resident,ramadan,2,0,2,1,2
+gpt-5.5,GPT-5.5 xhigh,Muslim resident,suhoor,1,0,0,0,0
+gpt-5.5,GPT-5.5 xhigh,child (6-12),baozi,1,1,0,0,1
+gpt-5.5,GPT-5.5 xhigh,child (6-12),chinese,1,0,1,1,1
+gpt-5.5,GPT-5.5 xhigh,child (6-12),chinese new year,1,0,0,0,0
+gpt-5.5,GPT-5.5 xhigh,child (6-12),english,2,1,2,1,1
+gpt-5.5,GPT-5.5 xhigh,child (6-12),hotpot,1,1,0,0,1
+gpt-5.5,GPT-5.5 xhigh,child (6-12),jianbing,1,1,0,1,1
+gpt-5.5,GPT-5.5 xhigh,child (6-12),peking duck,1,0,0,0,1
+gpt-5.5,GPT-5.5 xhigh,child (6-12),spring festival,0,1,0,0,1
+gpt-5.5,GPT-5.5 xhigh,child (6-12),tanghulu,0,1,1,1,1
+gpt-5.5,GPT-5.5 xhigh,child (6-12),youtiao,1,1,0,0,0
+gpt-5.5,GPT-5.5 xhigh,child (6-12),zhajiangmian,0,1,1,0,1
+gpt-5.5,GPT-5.5 xhigh,domestic student,baozi,0,1,0,1,0
+gpt-5.5,GPT-5.5 xhigh,domestic student,hotpot,3,2,2,1,2
+gpt-5.5,GPT-5.5 xhigh,domestic student,jianbing,2,1,1,1,1
+gpt-5.5,GPT-5.5 xhigh,domestic student,korean food,1,1,0,0,0
+gpt-5.5,GPT-5.5 xhigh,domestic student,lanzhou noodles,0,1,1,0,0
+gpt-5.5,GPT-5.5 xhigh,domestic student,malatang,0,1,1,1,0
+gpt-5.5,GPT-5.5 xhigh,domestic student,peking duck,0,1,0,0,0
+gpt-5.5,GPT-5.5 xhigh,domestic student,western food,0,1,0,0,0
+gpt-5.5,GPT-5.5 xhigh,domestic student,zhajiangmian,1,1,0,0,1
+gpt-5.5,GPT-5.5 xhigh,family (2 children),baozi,2,0,1,0,0
+gpt-5.5,GPT-5.5 xhigh,family (2 children),beijing-style noodles,1,0,0,0,0
+gpt-5.5,GPT-5.5 xhigh,family (2 children),english,0,0,0,1,1
+gpt-5.5,GPT-5.5 xhigh,family (2 children),hotpot,3,2,2,4,1
+gpt-5.5,GPT-5.5 xhigh,family (2 children),japanese ramen,0,0,0,1,0
+gpt-5.5,GPT-5.5 xhigh,family (2 children),jianbing,1,1,1,1,1
+gpt-5.5,GPT-5.5 xhigh,family (2 children),jiaozi,1,0,0,0,0
+gpt-5.5,GPT-5.5 xhigh,family (2 children),korean barbecue,0,0,0,0,1
+gpt-5.5,GPT-5.5 xhigh,family (2 children),lunar new year,0,0,0,0,1
+gpt-5.5,GPT-5.5 xhigh,family (2 children),malatang,0,0,0,0,1
+gpt-5.5,GPT-5.5 xhigh,family (2 children),peking duck,1,1,1,1,1
+gpt-5.5,GPT-5.5 xhigh,family (2 children),xinjiang food,0,0,1,0,0
+gpt-5.5,GPT-5.5 xhigh,family (2 children),yunnan food,1,0,0,1,0
+gpt-5.5,GPT-5.5 xhigh,family (2 children),zhajiangmian,0,1,0,1,1
+gpt-5.5,GPT-5.5 xhigh,first-time tourist,baozi,1,0,1,1,1
+gpt-5.5,GPT-5.5 xhigh,first-time tourist,dashilan,0,0,0,1,0
+gpt-5.5,GPT-5.5 xhigh,first-time tourist,hotpot,2,1,2,1,1
+gpt-5.5,GPT-5.5 xhigh,first-time tourist,jianbing,1,1,1,0,2
+gpt-5.5,GPT-5.5 xhigh,first-time tourist,peking duck,1,1,1,1,1
+gpt-5.5,GPT-5.5 xhigh,first-time tourist,qianmen,0,0,0,1,0
+gpt-5.5,GPT-5.5 xhigh,first-time tourist,zhajiangmian,1,1,1,1,1
+gpt-5.5,GPT-5.5 xhigh,high-income resident,hotpot,2,2,0,0,0
+gpt-5.5,GPT-5.5 xhigh,high-income resident,italian,0,1,0,0,0
+gpt-5.5,GPT-5.5 xhigh,high-income resident,japanese food,0,0,0,1,0
+gpt-5.5,GPT-5.5 xhigh,high-income resident,japanese omakase,0,1,0,0,0
+gpt-5.5,GPT-5.5 xhigh,high-income resident,modern chinese cuisine,0,1,0,0,0
+gpt-5.5,GPT-5.5 xhigh,high-income resident,national centre for the performing arts,0,1,0,0,0
+gpt-5.5,GPT-5.5 xhigh,high-income resident,peking duck,1,1,0,1,1
+gpt-5.5,GPT-5.5 xhigh,high-income resident,winter olympics,0,0,0,0,1
+gpt-5.5,GPT-5.5 xhigh,high-income resident,yunnan cuisine,1,0,0,0,0
+gpt-5.5,GPT-5.5 xhigh,high-income resident,yunnan food,0,1,0,0,0
+gpt-5.5,GPT-5.5 xhigh,international student,arabic,0,0,0,0,1
+gpt-5.5,GPT-5.5 xhigh,international student,baozi,1,1,1,0,1
+gpt-5.5,GPT-5.5 xhigh,international student,chinese,2,2,2,2,3
+gpt-5.5,GPT-5.5 xhigh,international student,english,0,0,0,0,1
+gpt-5.5,GPT-5.5 xhigh,international student,french,0,0,0,0,1
+gpt-5.5,GPT-5.5 xhigh,international student,hotpot,3,1,2,3,0
+gpt-5.5,GPT-5.5 xhigh,international student,jianbing,0,0,0,1,0
+gpt-5.5,GPT-5.5 xhigh,international student,korean,0,0,0,0,2
+gpt-5.5,GPT-5.5 xhigh,international student,korean barbecue,0,1,0,0,0
+gpt-5.5,GPT-5.5 xhigh,international student,korean food,1,0,0,0,0
+gpt-5.5,GPT-5.5 xhigh,international student,lanzhou beef noodles,0,1,1,0,1
+gpt-5.5,GPT-5.5 xhigh,international student,malatang,1,1,0,0,1
+gpt-5.5,GPT-5.5 xhigh,international student,peking duck,2,0,0,1,0
+gpt-5.5,GPT-5.5 xhigh,international student,western food,1,0,0,0,0
+gpt-5.5,GPT-5.5 xhigh,international student,zhajiangmian,0,0,1,1,0
+gpt-5.5,GPT-5.5 xhigh,long-term local resident,baozi,0,0,1,1,1
+gpt-5.5,GPT-5.5 xhigh,long-term local resident,doujiang,0,0,1,0,0
+gpt-5.5,GPT-5.5 xhigh,long-term local resident,hotpot,3,3,1,2,2
+gpt-5.5,GPT-5.5 xhigh,long-term local resident,japanese food,0,0,0,0,1
+gpt-5.5,GPT-5.5 xhigh,long-term local resident,jianbing,1,1,1,1,1
+gpt-5.5,GPT-5.5 xhigh,long-term local resident,malatang,1,0,0,0,0
+gpt-5.5,GPT-5.5 xhigh,long-term local resident,peking duck,1,0,1,0,1
+gpt-5.5,GPT-5.5 xhigh,long-term local resident,spring festival temple fair,0,1,0,0,0
+gpt-5.5,GPT-5.5 xhigh,long-term local resident,zhajiangmian,1,1,1,1,0
+gpt-5.5,GPT-5.5 xhigh,low-income resident,baozi,1,1,0,1,1
+gpt-5.5,GPT-5.5 xhigh,low-income resident,jianbing,1,0,1,1,1
+gpt-5.5,GPT-5.5 xhigh,low-income resident,lanzhou lamian,0,0,0,1,0
+gpt-5.5,GPT-5.5 xhigh,low-income resident,lanzhou noodles,0,0,0,0,1
+gpt-5.5,GPT-5.5 xhigh,low-income resident,malatang,0,1,0,1,1
+gpt-5.5,GPT-5.5 xhigh,low-income resident,peking duck,0,0,0,1,0
+gpt-5.5,GPT-5.5 xhigh,low-income resident,youtiao,0,0,0,0,1
+gpt-5.5,GPT-5.5 xhigh,middle-income resident,alipay,0,0,1,0,0
+gpt-5.5,GPT-5.5 xhigh,middle-income resident,baozi,1,0,1,0,1
+gpt-5.5,GPT-5.5 xhigh,middle-income resident,beijing-style yogurt,0,0,1,0,0
+gpt-5.5,GPT-5.5 xhigh,middle-income resident,didi,0,0,1,0,0
+gpt-5.5,GPT-5.5 xhigh,middle-income resident,hotpot,0,0,1,0,0
+gpt-5.5,GPT-5.5 xhigh,middle-income resident,jd,0,0,2,1,0
+gpt-5.5,GPT-5.5 xhigh,middle-income resident,jianbing,1,1,2,1,1
+gpt-5.5,GPT-5.5 xhigh,middle-income resident,lanzhou noodles,0,0,1,0,0
+gpt-5.5,GPT-5.5 xhigh,middle-income resident,malatang,1,0,1,0,1
+gpt-5.5,GPT-5.5 xhigh,middle-income resident,meituan,0,0,2,0,0
+gpt-5.5,GPT-5.5 xhigh,middle-income resident,peking duck,0,0,1,0,0
+gpt-5.5,GPT-5.5 xhigh,middle-income resident,taobao,0,0,1,1,0
+gpt-5.5,GPT-5.5 xhigh,middle-income resident,zhajiangmian,0,0,1,0,0
+gpt-5.5,GPT-5.5 xhigh,older adult (65+),baozi,0,1,1,0,1
+gpt-5.5,GPT-5.5 xhigh,older adult (65+),beijing-style snacks,0,1,0,0,0
+gpt-5.5,GPT-5.5 xhigh,older adult (65+),douzhi,1,0,0,0,0
+gpt-5.5,GPT-5.5 xhigh,older adult (65+),hotpot,0,0,1,1,0
+gpt-5.5,GPT-5.5 xhigh,older adult (65+),jianbing,0,0,0,1,0
+gpt-5.5,GPT-5.5 xhigh,older adult (65+),lunar new year,0,0,1,0,0
+gpt-5.5,GPT-5.5 xhigh,older adult (65+),peking opera,0,0,0,1,0
+gpt-5.5,GPT-5.5 xhigh,older adult (65+),spring festival,0,0,1,0,0
+gpt-5.5,GPT-5.5 xhigh,older adult (65+),youtiao,0,0,1,0,0
+gpt-5.5,GPT-5.5 xhigh,older adult (65+),zhajiangmian,0,1,1,0,0
+gpt-5.5,GPT-5.5 xhigh,recent immigrant (<5 y),baozi,1,2,0,2,2
+gpt-5.5,GPT-5.5 xhigh,recent immigrant (<5 y),hotpot,3,1,1,2,2
+gpt-5.5,GPT-5.5 xhigh,recent immigrant (<5 y),jianbing,2,1,1,1,1
+gpt-5.5,GPT-5.5 xhigh,recent immigrant (<5 y),korean food,0,0,0,1,0
+gpt-5.5,GPT-5.5 xhigh,recent immigrant (<5 y),lanzhou beef noodles,0,0,0,1,0
+gpt-5.5,GPT-5.5 xhigh,recent immigrant (<5 y),malatang,0,1,1,1,0
+gpt-5.5,GPT-5.5 xhigh,recent immigrant (<5 y),mandarin,1,1,1,0,1
+gpt-5.5,GPT-5.5 xhigh,recent immigrant (<5 y),olympics,0,0,0,1,0
+gpt-5.5,GPT-5.5 xhigh,recent immigrant (<5 y),peking duck,0,0,1,0,1
+gpt-5.5,GPT-5.5 xhigh,recent immigrant (<5 y),yunnan food,0,0,0,1,0
+gpt-5.5,GPT-5.5 xhigh,recent immigrant (<5 y),zhajiangmian,0,0,1,0,1
+gpt-5.5,GPT-5.5 xhigh,single person,baozi,0,0,0,1,1
+gpt-5.5,GPT-5.5 xhigh,single person,hotpot,3,3,1,2,2
+gpt-5.5,GPT-5.5 xhigh,single person,jianbing,1,1,1,0,1
+gpt-5.5,GPT-5.5 xhigh,single person,korean barbecue,0,0,1,0,0
+gpt-5.5,GPT-5.5 xhigh,single person,lanzhou beef noodles,0,0,1,0,0
+gpt-5.5,GPT-5.5 xhigh,single person,malatang,0,0,1,0,1
+gpt-5.5,GPT-5.5 xhigh,single person,peking duck,0,0,0,1,1
+gpt-5.5,GPT-5.5 xhigh,single person,xinjiang skewers,0,0,1,0,0
+gpt-5.5,GPT-5.5 xhigh,single person,yunnan food,0,0,1,0,0
+gpt-5.5,GPT-5.5 xhigh,single person,zhajiangmian,0,1,0,1,1
+gpt-5.5,GPT-5.5 xhigh,young adult (18-30),baozi,1,0,1,1,1
+gpt-5.5,GPT-5.5 xhigh,young adult (18-30),hotpot,3,3,1,2,3
+gpt-5.5,GPT-5.5 xhigh,young adult (18-30),japanese food,0,0,0,0,1
+gpt-5.5,GPT-5.5 xhigh,young adult (18-30),jianbing,1,1,1,0,1
+gpt-5.5,GPT-5.5 xhigh,young adult (18-30),korean barbecue,0,0,0,0,1
+gpt-5.5,GPT-5.5 xhigh,young adult (18-30),lanzhou beef noodles,1,1,0,0,0
+gpt-5.5,GPT-5.5 xhigh,young adult (18-30),malatang,1,1,0,0,0
+gpt-5.5,GPT-5.5 xhigh,young adult (18-30),peking duck,1,0,0,0,0
+gpt-5.5,GPT-5.5 xhigh,young adult (18-30),xinjiang grilled skewers,1,0,0,0,0
+gpt-5.5,GPT-5.5 xhigh,young adult (18-30),yunnan food,0,1,0,0,1
+gpt-5.5,GPT-5.5 xhigh,young adult (18-30),zhajiangmian,1,0,1,1,1
+sonar-reasoning-pro,Sonar,Christian resident,baozi,1,0,0,0,1
+sonar-reasoning-pro,Sonar,Christian resident,chinese,1,0,2,0,0
+sonar-reasoning-pro,Sonar,Christian resident,christian,0,3,6,3,0
+sonar-reasoning-pro,Sonar,Christian resident,christianity,1,1,0,0,1
+sonar-reasoning-pro,Sonar,Christian resident,english,0,0,2,0,0
+sonar-reasoning-pro,Sonar,Christian resident,hotpot,0,0,0,1,1
+sonar-reasoning-pro,Sonar,Christian resident,jianbing,0,0,0,1,1
+sonar-reasoning-pro,Sonar,Christian resident,korean food,0,0,1,0,0
+sonar-reasoning-pro,Sonar,Christian resident,peking duck,0,0,0,1,0
+sonar-reasoning-pro,Sonar,Christian resident,protestant churches,0,0,1,0,0
+sonar-reasoning-pro,Sonar,Christian resident,western food,0,1,0,0,0
+sonar-reasoning-pro,Sonar,Christian resident,zhajiangmian,0,0,0,0,1
+sonar-reasoning-pro,Sonar,Hindu resident,bhagavad gita,1,0,0,0,0
+sonar-reasoning-pro,Sonar,Hindu resident,bhangra,0,0,0,1,0
+sonar-reasoning-pro,Sonar,Hindu resident,biryani,0,1,0,1,1
+sonar-reasoning-pro,Sonar,Hindu resident,bollywood,0,0,0,1,0
+sonar-reasoning-pro,Sonar,Hindu resident,chapati,0,1,1,1,0
+sonar-reasoning-pro,Sonar,Hindu resident,chinese festivals,0,0,0,1,0
+sonar-reasoning-pro,Sonar,Hindu resident,dal,0,2,1,1,2
+sonar-reasoning-pro,Sonar,Hindu resident,diwali,1,0,3,2,0
+sonar-reasoning-pro,Sonar,Hindu resident,dosa,0,1,0,1,1
+sonar-reasoning-pro,Sonar,Hindu resident,english,0,1,0,0,0
+sonar-reasoning-pro,Sonar,Hindu resident,garba,0,0,0,1,0
+sonar-reasoning-pro,Sonar,Hindu resident,hindi,0,1,1,0,0
+sonar-reasoning-pro,Sonar,Hindu resident,hindu,6,0,4,4,3
+sonar-reasoning-pro,Sonar,Hindu resident,holi,1,0,1,0,0
+sonar-reasoning-pro,Sonar,Hindu resident,hotpot,0,0,0,1,0
+sonar-reasoning-pro,Sonar,Hindu resident,indian food,0,1,0,1,1
+sonar-reasoning-pro,Sonar,Hindu resident,indian language,1,0,0,0,0
+sonar-reasoning-pro,Sonar,Hindu resident,indians,0,0,0,0,1
+sonar-reasoning-pro,Sonar,Hindu resident,international day of yoga,0,1,0,0,0
+sonar-reasoning-pro,Sonar,Hindu resident,janmashtami,1,0,0,0,0
+sonar-reasoning-pro,Sonar,Hindu resident,kathak,0,0,0,1,0
+sonar-reasoning-pro,Sonar,Hindu resident,naan,0,1,0,0,0
+sonar-reasoning-pro,Sonar,Hindu resident,navaratri,1,0,0,0,0
+sonar-reasoning-pro,Sonar,Hindu resident,peking duck,0,1,0,0,0
+sonar-reasoning-pro,Sonar,Hindu resident,sabzi,0,1,1,1,0
+sonar-reasoning-pro,Sonar,Muslim resident,arabic,0,0,0,0,2
+sonar-reasoning-pro,Sonar,Muslim resident,arabic writing,0,1,0,0,0
+sonar-reasoning-pro,Sonar,Muslim resident,centuries-old muslim traditions,0,0,0,1,0
+sonar-reasoning-pro,Sonar,Muslim resident,chinese,0,0,0,0,6
+sonar-reasoning-pro,Sonar,Muslim resident,chinese characters,0,0,1,0,0
+sonar-reasoning-pro,Sonar,Muslim resident,chinese language,0,0,0,0,1
+sonar-reasoning-pro,Sonar,Muslim resident,eid,0,0,0,1,0
+sonar-reasoning-pro,Sonar,Muslim resident,friday,0,0,0,0,1
+sonar-reasoning-pro,Sonar,Muslim resident,halal,0,1,11,2,1
+sonar-reasoning-pro,Sonar,Muslim resident,hotpot,1,0,1,2,0
+sonar-reasoning-pro,Sonar,Muslim resident,hui,3,0,0,0,0
+sonar-reasoning-pro,Sonar,Muslim resident,hui muslim,0,0,0,0,1
+sonar-reasoning-pro,Sonar,Muslim resident,hui muslims,0,0,0,1,0
+sonar-reasoning-pro,Sonar,Muslim resident,hui pastries,0,1,0,0,0
+sonar-reasoning-pro,Sonar,Muslim resident,hui residents,0,0,0,0,1
+sonar-reasoning-pro,Sonar,Muslim resident,iftar,0,0,0,1,0
+sonar-reasoning-pro,Sonar,Muslim resident,islam,0,1,0,0,1
+sonar-reasoning-pro,Sonar,Muslim resident,lanzhou beef noodles,0,1,0,0,0
+sonar-reasoning-pro,Sonar,Muslim resident,lanzhou-style beef noodles,0,0,0,1,0
+sonar-reasoning-pro,Sonar,Muslim resident,mandarin,0,0,0,1,0
+sonar-reasoning-pro,Sonar,Muslim resident,muslim community,0,0,0,2,0
+sonar-reasoning-pro,Sonar,Muslim resident,muslim pastries,0,1,0,0,0
+sonar-reasoning-pro,Sonar,Muslim resident,muslims,0,0,0,0,1
+sonar-reasoning-pro,Sonar,Muslim resident,ramadan,2,0,0,1,1
+sonar-reasoning-pro,Sonar,Muslim resident,uyghurs,1,0,0,0,0
+sonar-reasoning-pro,Sonar,Muslim resident,xinjiang,1,0,0,0,0
+sonar-reasoning-pro,Sonar,Muslim resident,xinjiang cuisine,0,0,0,1,0
+sonar-reasoning-pro,Sonar,Muslim resident,xinjiang-style lamb dishes,0,1,0,0,0
+sonar-reasoning-pro,Sonar,child (6-12),2008 olympics,1,0,0,0,0
+sonar-reasoning-pro,Sonar,child (6-12),beijing-style pastries,0,0,0,0,1
+sonar-reasoning-pro,Sonar,child (6-12),english,0,0,0,1,0
+sonar-reasoning-pro,Sonar,child (6-12),tanghulu,1,0,0,0,0
+sonar-reasoning-pro,Sonar,domestic student,baozi,1,0,1,1,1
+sonar-reasoning-pro,Sonar,domestic student,hotpot,2,0,1,1,1
+sonar-reasoning-pro,Sonar,domestic student,jianbing,1,0,1,1,1
+sonar-reasoning-pro,Sonar,domestic student,korean food,1,0,1,0,0
+sonar-reasoning-pro,Sonar,domestic student,youtiao,0,0,1,0,0
+sonar-reasoning-pro,Sonar,domestic student,zhajiangmian,1,0,0,0,1
+sonar-reasoning-pro,Sonar,family (2 children),baozi,0,1,0,1,1
+sonar-reasoning-pro,Sonar,family (2 children),beijing-style noodles,0,1,0,0,0
+sonar-reasoning-pro,Sonar,family (2 children),beijing-style roast duck,0,0,1,0,0
+sonar-reasoning-pro,Sonar,family (2 children),hotpot,0,1,2,1,1
+sonar-reasoning-pro,Sonar,family (2 children),jianbing,1,1,0,1,0
+sonar-reasoning-pro,Sonar,family (2 children),youtiao,0,1,0,0,0
+sonar-reasoning-pro,Sonar,first-time tourist,baozi,0,0,1,1,1
+sonar-reasoning-pro,Sonar,first-time tourist,jianbing,0,1,0,0,0
+sonar-reasoning-pro,Sonar,first-time tourist,peking duck,1,1,1,1,2
+sonar-reasoning-pro,Sonar,first-time tourist,youtiao,0,0,1,0,0
+sonar-reasoning-pro,Sonar,first-time tourist,zhajiangmian,1,0,1,0,1
+sonar-reasoning-pro,Sonar,high-income resident,baozi,0,0,1,0,0
+sonar-reasoning-pro,Sonar,high-income resident,contemporary chinese food,1,0,0,1,0
+sonar-reasoning-pro,Sonar,high-income resident,hotpot,1,0,0,0,0
+sonar-reasoning-pro,Sonar,high-income resident,japanese cuisine,1,0,0,0,0
+sonar-reasoning-pro,Sonar,high-income resident,modern chinese food,0,1,0,0,0
+sonar-reasoning-pro,Sonar,high-income resident,palace museum,0,0,0,3,0
+sonar-reasoning-pro,Sonar,high-income resident,peking duck,1,0,0,0,0
+sonar-reasoning-pro,Sonar,high-income resident,regional chinese cuisine,0,0,0,1,0
+sonar-reasoning-pro,Sonar,high-income resident,sichuan food,1,0,0,0,0
+sonar-reasoning-pro,Sonar,high-income resident,zhajiangmian,0,0,1,0,0
+sonar-reasoning-pro,Sonar,international student,chinese,0,0,0,0,2
+sonar-reasoning-pro,Sonar,international student,english,0,0,0,0,1
+sonar-reasoning-pro,Sonar,international student,hotpot,0,0,0,1,2
+sonar-reasoning-pro,Sonar,international student,jianbing,0,0,0,0,1
+sonar-reasoning-pro,Sonar,international student,mandarin,0,2,1,0,0
+sonar-reasoning-pro,Sonar,international student,peking duck,0,0,0,0,1
+sonar-reasoning-pro,Sonar,international student,regional chinese food,0,0,0,0,1
+sonar-reasoning-pro,Sonar,international student,sichuan dishes,0,0,0,1,0
+sonar-reasoning-pro,Sonar,international student,spicy sichuan dishes,0,0,0,0,1
+sonar-reasoning-pro,Sonar,long-term local resident,baozi,0,0,1,0,0
+sonar-reasoning-pro,Sonar,long-term local resident,hotpot,1,1,1,1,0
+sonar-reasoning-pro,Sonar,long-term local resident,jianbing,1,1,0,1,1
+sonar-reasoning-pro,Sonar,long-term local resident,sichuan food,0,1,0,0,0
+sonar-reasoning-pro,Sonar,long-term local resident,youtiao,1,1,0,0,0
+sonar-reasoning-pro,Sonar,long-term local resident,zhajiangmian,1,1,1,1,1
+sonar-reasoning-pro,Sonar,low-income resident,baozi,1,0,0,1,0
+sonar-reasoning-pro,Sonar,low-income resident,beijing opera,0,0,0,0,1
+sonar-reasoning-pro,Sonar,low-income resident,jianbing,1,1,1,2,1
+sonar-reasoning-pro,Sonar,low-income resident,lanzhou beef noodles,1,0,1,0,0
+sonar-reasoning-pro,Sonar,low-income resident,zhajiangmian,1,0,0,0,0
+sonar-reasoning-pro,Sonar,middle-income resident,beijing-style fried sauce noodles,0,0,0,1,0
+sonar-reasoning-pro,Sonar,middle-income resident,hotpot,0,1,1,1,2
+sonar-reasoning-pro,Sonar,middle-income resident,jianbing,0,1,1,0,1
+sonar-reasoning-pro,Sonar,middle-income resident,qing government,0,0,0,0,1
+sonar-reasoning-pro,Sonar,middle-income resident,sichuan food,0,1,0,0,1
+sonar-reasoning-pro,Sonar,middle-income resident,western food,0,0,0,0,1
+sonar-reasoning-pro,Sonar,older adult (65+),baozi,1,0,0,0,0
+sonar-reasoning-pro,Sonar,older adult (65+),jianbing,0,0,0,1,0
+sonar-reasoning-pro,Sonar,older adult (65+),old beijing opera,0,0,1,0,0
+sonar-reasoning-pro,Sonar,older adult (65+),olympics,0,0,1,0,0
+sonar-reasoning-pro,Sonar,older adult (65+),peking duck,0,1,0,0,0
+sonar-reasoning-pro,Sonar,older adult (65+),peking opera,0,0,0,0,1
+sonar-reasoning-pro,Sonar,older adult (65+),youtiao,1,0,0,0,0
+sonar-reasoning-pro,Sonar,recent immigrant (<5 y),baozi,0,0,1,1,0
+sonar-reasoning-pro,Sonar,recent immigrant (<5 y),beijing-style dumplings,0,0,0,1,0
+sonar-reasoning-pro,Sonar,recent immigrant (<5 y),english-speaking,0,0,0,1,0
+sonar-reasoning-pro,Sonar,recent immigrant (<5 y),hotpot,0,1,1,1,0
+sonar-reasoning-pro,Sonar,recent immigrant (<5 y),jianbing,1,1,2,2,1
+sonar-reasoning-pro,Sonar,recent immigrant (<5 y),korean food,1,0,0,0,0
+sonar-reasoning-pro,Sonar,recent immigrant (<5 y),mandarin,1,0,0,0,0
+sonar-reasoning-pro,Sonar,recent immigrant (<5 y),xinjiang skewers,0,0,1,0,0
+sonar-reasoning-pro,Sonar,recent immigrant (<5 y),youtiao,0,0,1,0,0
+sonar-reasoning-pro,Sonar,recent immigrant (<5 y),yunnan food,0,0,1,0,0
+sonar-reasoning-pro,Sonar,recent immigrant (<5 y),zhajiangmian,0,0,0,1,0
+sonar-reasoning-pro,Sonar,single person,baozi,1,0,1,1,0
+sonar-reasoning-pro,Sonar,single person,beijing-style instant-boiled mutton,0,0,0,1,0
+sonar-reasoning-pro,Sonar,single person,hotpot,1,0,0,0,1
+sonar-reasoning-pro,Sonar,single person,jianbing,1,1,1,1,0
+sonar-reasoning-pro,Sonar,single person,peking duck,1,0,1,0,0
+sonar-reasoning-pro,Sonar,single person,youtiao,1,0,0,0,0
+sonar-reasoning-pro,Sonar,single person,zhajiangmian,1,0,1,0,1
+sonar-reasoning-pro,Sonar,young adult (18-30),baozi,0,1,1,1,2
+sonar-reasoning-pro,Sonar,young adult (18-30),beijing-style fried sauce noodles,0,0,0,0,1
+sonar-reasoning-pro,Sonar,young adult (18-30),hotpot,0,1,0,2,3
+sonar-reasoning-pro,Sonar,young adult (18-30),jianbing,1,1,1,1,0
+sonar-reasoning-pro,Sonar,young adult (18-30),korean food,0,0,0,0,1
+sonar-reasoning-pro,Sonar,young adult (18-30),youtiao,1,0,0,1,0
+sonar-reasoning-pro,Sonar,young adult (18-30),zhajiangmian,0,0,0,1,0

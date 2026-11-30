@@ -181,3 +181,10 @@ cython_debug/
 .cursorindexingignore
 # local package install from the notebook
 pylibs/
+
+# project: local helpers, temp files, re-creatable caches, lecturers' base code
+_to_delete/
+_tmp_*.py
+semantic_signature/text3_embedding_cache/
+*baseCode*.ipynb
+*.env

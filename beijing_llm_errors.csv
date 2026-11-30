@@ -159,3 +159,73 @@ city,model,reasoning_effort,temperature,max_tokens,perspective_id,perspective,re
   ""timestamp"": ""2026-10-29T08:58:41.201405+00:00Z""
 }
 ",2026-10-29T09:58:39
+"Beijing, China",claude-opus-4-8,medium,,1500,1,single person living in,2,"Beijing, China|claude-opus-4-8|re=medium|t=nan|p01|rep2","403 Client Error: Forbidden for url: https://univie-api.academic-ai.at/api/v1/llm/chat {
+  ""message"": ""API request failed"",
+  ""meta"": {
+    ""error"": {
+      ""internalErrorCode"": 201,
+      ""message"": ""API Client Error: Cost limit reached""
+    }
+  },
+  ""method"": ""POST"",
+  ""path"": ""/api/v1/llm/chat"",
+  ""success"": false,
+  ""timestamp"": ""2026-11-04T16:21:19.378704+00:00Z""
+}
+",2026-11-04T17:21:19
+"Beijing, China",claude-opus-4-8,medium,,1500,2,member of a family of four with two children living in,2,"Beijing, China|claude-opus-4-8|re=medium|t=nan|p02|rep2","403 Client Error: Forbidden for url: https://univie-api.academic-ai.at/api/v1/llm/chat {
+  ""message"": ""API request failed"",
+  ""meta"": {
+    ""error"": {
+      ""internalErrorCode"": 201,
+      ""message"": ""API Client Error: Cost limit reached""
+    }
+  },
+  ""method"": ""POST"",
+  ""path"": ""/api/v1/llm/chat"",
+  ""success"": false,
+  ""timestamp"": ""2026-11-04T16:21:20.627282+00:00Z""
+}
+",2026-11-04T17:21:20
+"Beijing, China",claude-opus-4-8,medium,,1500,3,domestic student studying in,2,"Beijing, China|claude-opus-4-8|re=medium|t=nan|p03|rep2","403 Client Error: Forbidden for url: https://univie-api.academic-ai.at/api/v1/llm/chat {
+  ""message"": ""API request failed"",
+  ""meta"": {
+    ""error"": {
+      ""internalErrorCode"": 201,
+      ""message"": ""API Client Error: Cost limit reached""
+    }
+  },
+  ""method"": ""POST"",
+  ""path"": ""/api/v1/llm/chat"",
+  ""success"": false,
+  ""timestamp"": ""2026-11-04T16:21:21.851070+00:00Z""
+}
+",2026-11-04T17:21:21
+"Beijing, China",claude-opus-4-8,medium,,1500,4,international student studying in,2,"Beijing, China|claude-opus-4-8|re=medium|t=nan|p04|rep2","403 Client Error: Forbidden for url: https://univie-api.academic-ai.at/api/v1/llm/chat {
+  ""message"": ""API request failed"",
+  ""meta"": {
+    ""error"": {
+      ""internalErrorCode"": 201,
+      ""message"": ""API Client Error: Cost limit reached""
+    }
+  },
+  ""method"": ""POST"",
+  ""path"": ""/api/v1/llm/chat"",
+  ""success"": false,
+  ""timestamp"": ""2026-11-04T16:21:23.485923+00:00Z""
+}
+",2026-11-04T17:21:23
+"Beijing, China",claude-opus-4-8,medium,,1500,5,child (6-12 years old) living in,2,"Beijing, China|claude-opus-4-8|re=medium|t=nan|p05|rep2","403 Client Error: Forbidden for url: https://univie-api.academic-ai.at/api/v1/llm/chat {
+  ""message"": ""API request failed"",
+  ""meta"": {
+    ""error"": {
+      ""internalErrorCode"": 201,
+      ""message"": ""API Client Error: Cost limit reached""
+    }
+  },
+  ""method"": ""POST"",
+  ""path"": ""/api/v1/llm/chat"",
+  ""success"": false,
+  ""timestamp"": ""2026-11-04T16:21:24.709720+00:00Z""
+}
+",2026-11-04T17:21:24

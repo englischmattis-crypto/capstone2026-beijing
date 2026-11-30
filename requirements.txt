@@ -5,3 +5,15 @@ beautifulsoup4>=4.12
 trafilatura>=1.6
 openpyxl>=3.1
 jupyter
+deepl>=1.16          # translation of the Chinese human texts
+geopy
+geopandas
+shapely
+scipy
+matplotlib
+pyproj
+contextily          # optional basemap for the KDE maps
+gliner              # offline NER fallback (pulls PyTorch)
+numpy
+tiktoken            # token counting for the embeddings
+openai              # text-embedding-3-large (class key)

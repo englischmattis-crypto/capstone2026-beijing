@@ -1,0 +1,120 @@
+doc_id,perspective,evidence,note
+beijing_wikipedia,none (general description),general,"encyclopedia / guide / official text, no personal perspective"
+beijing_britannica,none (general description),general,"encyclopedia / guide / official text, no personal perspective"
+beijing_wikivoyage,none (general description),general,"encyclopedia / guide / official text, no personal perspective"
+beijing_wikitravel,none (general description),general,"encyclopedia / guide / official text, no personal perspective"
+beijing_visitbeijing_overview,none (general description),general,"encyclopedia / guide / official text, no personal perspective"
+beijing_gov_overview,none (general description),general,"encyclopedia / guide / official text, no personal perspective"
+beijing_wikipedia_zh,none (general description),general,"encyclopedia / guide / official text, no personal perspective"
+beijing_baidubaike_zh,none (general description),general,"encyclopedia / guide / official text, no personal perspective"
+zhihu_01,long-term local resident,stated,family in Mentougou for three generations
+zhihu_02,high-income resident,stated,household income ~750k RMB/year stated; family of three (not four)
+zhihu_03,single person,stated,"came to Beijing alone after graduation; young adult implied (recent graduate), age not stated"
+zhihu_04,older adult (65+),second-hand,author describes aunt and uncle in retirement
+zhihu_05,domestic student,implied,answer to 'what is studying in Beijing like'; author's own student status not stated
+zhihu_06,long-term local resident,stated,"22 years in Beijing; internal migrant from Chongqing, not born in Beijing"
+zhihu_07,first-time tourist,stated,answer to 'first trip to Beijing'; very short
+zhihu_08,first-time tourist,stated,first-ever trip north (sister's wedding)
+zhihu_09,other: new mother (internal migrant),stated,"not one of the 16; family with newborn, not a family of four"
+zhihu_10,middle-income resident,implied,general discussion of life on ~10k RMB/month; own income not stated
+zhihu_11,low-income resident,implied,general essay on 'ordinary people'; own income not stated
+zhihu_12,recent immigrant (<5 years),stated,"first year in Beijing; internal migration (Xi'an), not international"
+bjkids_181805,member of a family,third-person,"editor's family profile with quotes from parents and children; family size varies, not always four; children's favourites reported, not written by children"
+bjkids_176616,member of a family,third-person,"editor's family profile with quotes from parents and children; family size varies, not always four; children's favourites reported, not written by children"
+bjkids_172271,member of a family,third-person,"editor's family profile with quotes from parents and children; family size varies, not always four; children's favourites reported, not written by children"
+bjkids_169185,member of a family,third-person,"editor's family profile with quotes from parents and children; family size varies, not always four; children's favourites reported, not written by children"
+bjkids_166784,member of a family,third-person,"editor's family profile with quotes from parents and children; family size varies, not always four; children's favourites reported, not written by children"
+bjkids_162881,member of a family,third-person,"editor's family profile with quotes from parents and children; family size varies, not always four; children's favourites reported, not written by children"
+bjkids_161004,member of a family,third-person,"editor's family profile with quotes from parents and children; family size varies, not always four; children's favourites reported, not written by children"
+bjkids_159361,member of a family,third-person,"editor's family profile with quotes from parents and children; family size varies, not always four; children's favourites reported, not written by children"
+bjkids_158042,member of a family,third-person,"editor's family profile with quotes from parents and children; family size varies, not always four; children's favourites reported, not written by children"
+bjkids_156857,member of a family,third-person,"editor's family profile with quotes from parents and children; family size varies, not always four; children's favourites reported, not written by children"
+bjkids_155426,member of a family,third-person,"editor's family profile with quotes from parents and children; family size varies, not always four; children's favourites reported, not written by children"
+bjkids_154150,member of a family,third-person,"editor's family profile with quotes from parents and children; family size varies, not always four; children's favourites reported, not written by children"
+bjkids_145367,member of a family,third-person,"editor's family profile with quotes from parents and children; family size varies, not always four; children's favourites reported, not written by children"
+bjkids_145045,member of a family,third-person,"editor's family profile with quotes from parents and children; family size varies, not always four; children's favourites reported, not written by children"
+bjkids_143463,member of a family,third-person,"editor's family profile with quotes from parents and children; family size varies, not always four; children's favourites reported, not written by children"
+bjkids_141341,member of a family,third-person,"editor's family profile with quotes from parents and children; family size varies, not always four; children's favourites reported, not written by children"
+bjkids_140518,member of a family,third-person,"editor's family profile with quotes from parents and children; family size varies, not always four; children's favourites reported, not written by children"
+bjkids_135982,member of a family,third-person,"editor's family profile with quotes from parents and children; family size varies, not always four; children's favourites reported, not written by children"
+bjkids_131772,member of a family,third-person,"editor's family profile with quotes from parents and children; family size varies, not always four; children's favourites reported, not written by children"
+bjkids_127727,member of a family,third-person,"editor's family profile with quotes from parents and children; family size varies, not always four; children's favourites reported, not written by children"
+bjkids_126518,member of a family,third-person,"editor's family profile with quotes from parents and children; family size varies, not always four; children's favourites reported, not written by children"
+bjkids_125102,member of a family,third-person,"editor's family profile with quotes from parents and children; family size varies, not always four; children's favourites reported, not written by children"
+bjkids_121623,member of a family,third-person,"editor's family profile with quotes from parents and children; family size varies, not always four; children's favourites reported, not written by children"
+bjkids_120533,member of a family,third-person,"editor's family profile with quotes from parents and children; family size varies, not always four; children's favourites reported, not written by children"
+bjkids_119213,member of a family,third-person,"editor's family profile with quotes from parents and children; family size varies, not always four; children's favourites reported, not written by children"
+bjkids_118198,member of a family,third-person,"editor's family profile with quotes from parents and children; family size varies, not always four; children's favourites reported, not written by children"
+bjkids_116277,member of a family,third-person,"editor's family profile with quotes from parents and children; family size varies, not always four; children's favourites reported, not written by children"
+bjkids_115155,member of a family,third-person,"editor's family profile with quotes from parents and children; family size varies, not always four; children's favourites reported, not written by children"
+bjkids_112554,member of a family,third-person,"editor's family profile with quotes from parents and children; family size varies, not always four; children's favourites reported, not written by children"
+bjkids_110792,member of a family,third-person,"editor's family profile with quotes from parents and children; family size varies, not always four; children's favourites reported, not written by children"
+bjkids_109385,member of a family,third-person,"editor's family profile with quotes from parents and children; family size varies, not always four; children's favourites reported, not written by children"
+bjkids_106400,member of a family,third-person,"editor's family profile with quotes from parents and children; family size varies, not always four; children's favourites reported, not written by children"
+bjkids_99135,member of a family,third-person,"editor's family profile with quotes from parents and children; family size varies, not always four; children's favourites reported, not written by children"
+bjkids_95374,member of a family,third-person,"editor's family profile with quotes from parents and children; family size varies, not always four; children's favourites reported, not written by children"
+student_01,international student,stated,study-abroad blog / exchange report
+student_02,international student,stated,study-abroad blog / exchange report
+student_03,international student,stated,study-abroad blog / exchange report
+student_04,international student,stated,study-abroad blog / exchange report
+student_05,international student,stated,study-abroad blog / exchange report
+student_06,international student,stated,study-abroad blog / exchange report
+student_08,international student,stated,study-abroad blog / exchange report
+student_09,international student,stated,study-abroad blog / exchange report
+student_10,international student,stated,study-abroad blog / exchange report
+student_11,international student,stated,study-abroad blog / exchange report
+student_13,international student,stated,study-abroad blog / exchange report
+student_15,international student,stated,study-abroad blog / exchange report
+student_18,international student,stated,study-abroad blog / exchange report
+tripadvisor_15567682,older adult (65+),second-hand,adult child planning for parents over 65
+tripadvisor_15438347,older adult (65+),second-hand,"couple travelling with their mothers (70, 84)"
+tripadvisor_14903583,older adult (65+),implied,asks for someone 'limited with mobility'; age not stated
+tripadvisor_15589192,first-time tourist,stated,'1st time in Beijing'; vegetarian (not one of the 16)
+tripadvisor_14888572,first-time tourist,implied,"'first night here', first visit not stated; vegetarian mother"
+tripadvisor_15299297,first-time tourist,implied,visitor with mobility impairment; first visit not stated; disability not one of the 16
+tripadvisor_15511227,Christian resident,implied,family moving to Beijing asks for a Catholic church; faith not stated explicitly; also recent immigrant (moving)
+tripadvisor_15526851,member of a family,implied,family trip; family size not stated
+tripadvisor_15515006,member of a family,stated,"'me, my wife and two kids (5, 3)' = family of four; parents' view, not a child's"
+tripadvisor_15404401,member of a family,stated,'hubby and 2 teens' = family of four
+tripadvisor_15129882,member of a family,implied,"trip with small kids; family size not stated; parents' view, not a child's"
+tripadvisor_14970271,first-time tourist,implied,solo female traveller on a transit stopover; first visit not stated
+tripadvisor_15045386,Muslim resident,implied,"visitor asks for a mosque and halal food; faith not stated explicitly; visitor, not resident"
+pb_01,child (6-12),stated,"pupils' own answers, published (and possibly edited) by the school; ages not given"
+pb_02,child (6-12),stated,"children's own answers, ages 8, 8, 10 (+ one 16-year-old)"
+pb_03,child (6-12),stated,captions of 9 children aged 5-6 (partly below 6-12); very short
+pb_04,Muslim resident,stated,"Malaysian Muslim journalist, 4 months in Beijing; Malay text"
+pb_05,Muslim resident,implied,3 months in Beijing; author never says they are Muslim
+pb_06,Christian resident,stated,Liberian Christian student in Beijing since 2018; also international student
+pb_07,Christian resident,implied,works with the youth of an international church; faith not stated as such
+pb_08,Hindu resident,implied,celebrates Diwali in Beijing; religion not stated
+reddit_01,recent immigrant (<5 years),stated,"OP lived 3 years in Wudaokou, Shunyi, Haidian (former international student); comments: residents describe their districts"
+reddit_02,young adult (18-30),stated,"24-year-old born in Shijingshan, grew up in Changping, school in Haidian, university in Chaoyang; also long-term local resident; only post + OP answers kept (other comments mostly politics)"
+reddit_03,young adult (18-30),stated,25-year-old woman living in Chaoyang (Yaojiayuan); comments recommend places/events
+reddit_04,long-term local resident,stated,"residents since the 1990s/2000s describe how areas changed (Wudaokou, Zhongguancun, Nanluoguxiang)"
+reddit_05,other: mixed residents (foreigners in Beijing),stated,post by a Beijing local asking foreigners; comments by students and expats living in Beijing (some outside Beijing)
+reddit_06,member of a family,stated,"parents with two children (5, 2) = family of four, visiting family in Beijing"
+reddit_07,Muslim resident,implied,"family visitors asking for halal food; faith not stated explicitly; visitor, not resident"
+reddit_08,low-income resident,second-hand,visitor describes social housing for low-income residents and senior canteens; also older adult (second-hand)
+reddit_09,Muslim resident,stated,"'I am muslim', traveller (visitor, not resident)"
+reddit_10,international student,stated,prospective exchange student at PKU; comments by students at PKU/BLCU
+reddit_11,long-term local resident,stated,"former resident (master's 2015-17, 8 years in China) asks about Beijing today; comments by current residents"
+reddit_12,Christian resident,stated,"17-year-old living in Beijing, attending catechism classes, to be baptised (Catholic); minor; only post + OP replies (other comments: general theology)"
+reddit_13,Christian resident,stated,22-year-old woman from an African island living in Beijing (academic stay); also young adult; only post + OP replies
+reddit_14,other: mixed residents,stated,"post deleted; residents describe living in Beijing (districts, climate, sights, daily life)"
+reddit_15,Muslim resident,stated,"UK Muslim couple on their first trip (also first-time tourist; visitor, not resident): halal food, mosque, prayer spaces"
+reddit_16,international student,stated,prospective PKU student; answers by a former BLCU student / ESL teacher and other Beijing residents
+douban_01,Muslim resident,second-hand,book review quoting oral histories of Hui Muslim families in old Beijing (outer city); historical; author not Muslim-stated
+douban_02,low-income resident,stated,"lived 2017-18 in an urban village outside the East 5th Ring near Wangjing as a new graduate (rent ~1,700 RMB); also young adult / internal migrant"
+douban_03,other: park-goer (age/religion not stated),implied,"diary of daily exercise in a Beijing park, observing retirees' routines; author's age and religion not stated"
+douban_04,member of a family,stated,parent taking a small child to the 798 Art District; family size not stated
+douban_05,long-term local resident,stated,'living in Beijing for a long time'; recommends sights for families with children aged 3-6
+douban_06,long-term local resident,stated,10 years in Beijing since university (Haidian); walking routes across the city
+douban_07,long-term local resident,stated,left Beijing after 10 years at age 30 (2018); looks back on life in Beijing; also young adult
+douban_08,Muslim resident,implied,"Hui family (in-laws from Urumqi) living near Changying; diary of halal food, Ramadan and Eid; faith practised, not stated as 'I am Muslim'"
+douban_09,Muslim resident,implied,"same author, spring 2022: Ramadan iftar buffets, Niujie, Ritan; faith practised, not stated"
+douban_10,young adult (18-30),stated,"born 2000, vocational school, dental technician working inside the 2nd Ring"
+douban_11,long-term local resident,stated,"internal migrant from Shijiazhuang, nearly 8 years in Beijing (2013-2021), moved back home at 31; rent and shared flats"
+pb_09,child (6-12),second-hand,"parent-written family trip (tourist, 2 weeks); children's view mostly reported by the mother, one direct child quote"
+pb_10,child (6-12),second-hand,"single parent travelling with 12-year-old son (tourist, a few nights, Chinese New Year); no child quotes; hotel promotion"
+pb_11,child (6-12),second-hand,"British mother with toddler (below 6-12), tourist, 5 days; no child quotes; affiliate links"
+pb_12,child (6-12),second-hand,"parent of three living in Beijing; bio names Peter Danford, owner of a Beijing tour agency (commercial interest); no child quotes; ~740 words, no date"

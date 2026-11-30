@@ -1,8 +1,8 @@
 model,reasoning_effort,temperature,n,max_tokens,words_median,words_min,hit_limit,ends_complete,had_formula,chars_removed
 Mistral-Large-3,,,80,500,353.5,305,80,4,0,2488
-claude-opus-4-8,high,,80,500,230.0,196,80,1,0,169
+claude-opus-4-8,high,,80,2500,663.0,494,0,80,0,507
 claude-opus-4-8,low,,80,500,245.0,211,80,1,0,254
-claude-opus-4-8,medium,,80,500,237.0,205,80,2,0,86
+claude-opus-4-8,medium,,80,1500,643.0,351,11,69,0,413
 claude-opus-4-8,xhigh,,80,2500,731.5,517,0,80,0,1364
 gemini-3.5-flash,high,,80,4000,592.0,388,1,79,30,5682
 gemini-3.5-flash,low,,80,4000,508.0,359,0,80,29,3568

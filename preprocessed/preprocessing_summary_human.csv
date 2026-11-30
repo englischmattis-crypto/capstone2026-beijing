@@ -1,13 +1,17 @@
 source,language,type,documents,chars_raw,chars_clean,words_en,chars_zh,removed_%
-Wikipedia,en,encyclopedia,1,88203,87743,13922,32,0.5
-Britannica,en,encyclopedia,1,76347,76346,12181,0,0.0
-Wikivoyage,en,travel guide,1,92629,90491,14543,402,2.3
-Wikitravel,en,travel guide,1,105578,104329,17555,595,1.2
-visitBeijing (official tourism site),en,official,1,1456,1455,241,0,0.1
+Wikipedia,en,encyclopedia,1,86111,85695,13728,32,0.5
+Britannica,en,encyclopedia,1,4887,4887,798,0,0.0
+Wikivoyage,en,travel guide,1,92741,90603,14560,402,2.3
+Wikitravel,en,travel guide,1,106615,105425,17671,595,1.1
+visitBeijing (official tourism site),en,official,1,1453,1453,241,0,0.0
 Beijing government (invest.beijing.gov.cn),en,official,1,2651,2612,370,3,1.5
 "Wikipedia (Chinese, zh-cn)",zh,encyclopedia,1,28374,28092,992,22501,1.0
 Baidu Baike (Chinese),zh,encyclopedia,1,31299,31298,2213,22053,0.0
 Zhihu,zh,forum,12,14771,14771,146,12652,0.0
 Beijing Kids,en,blog (family profile),34,64473,64311,11025,15,0.3
 Study-abroad blogs,en,blog (student),13,66030,65984,11114,18,0.1
+Perspective blogs/articles,en,blog / article,10,74282,74281,13585,0,0.0
+Perspective blogs/articles,ms,blog / article,1,3890,3890,558,2,0.0
+Reddit,en,forum,16,157907,157619,28412,569,0.2
+Douban,zh,diary,11,51846,51418,595,44044,0.8
 Tripadvisor forum,en,forum,13,30412,30048,5317,21,1.2

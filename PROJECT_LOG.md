@@ -322,7 +322,143 @@ Slide set 5 (Project Settings), slide 15 – confirmed with slide set 6 (Data Co
   7 settings, so a partial run stays balanced.
 * Tested offline with a fake API answer (parsing, counting, budget stop) – no API calls.
 
-## Open tasks (state 2 Nov)
+### 4 Nov – Lecturers' email (Mariana & Mina) and follow-up
+* Email points: (1) additional API keys can be requested (from the other lecturer than the first time); (2) no need to
+  regenerate if satisfied; recommended limits: minimal/low/medium 500 → 1,000–1,500 if needed, high/xhigh 1,000–3,000 → 5,000,
+  Gemini ≥ 1,500 → 3,000–5,000; (3) record maxTokens and used tokens per generation (already in the CSV: `max_tokens`,
+  `prompt_tokens`, `completion_tokens`, `usage_raw`); (4) **human texts are to be translated into English before place and
+  named entity extraction** (replaces the 3 Nov guidance), LLM or DeepL; (5) keep original data, processed data in separate files.
+* **Claude Opus 4.8 medium re-run at 1,500 tokens** (upper value allowed for medium): at 500 all 80 answers were cut
+  (≈ 1,400 chars vs. ≈ 3,600–4,000 for GPT/Gemini medium) → would bias model comparison B. Old rows →
+  `beijing_llm_descriptions_claude_medium_500tokens_ARCHIVE.csv`. Claude low/high stay at 500 (not in analyses A/B, very
+  close to medium; high optional if credit is left).
+* **Spending limit removed** (`BUDGET_EUR = inf` in both notebooks): the current credit is used up before a new key is
+  requested. Runs still stop after 5 failed calls in a row.
+* Extraction notebook: section 5b **prompt test** (9 texts: combined call vs. places-only + slide-12 named-entity prompt)
+  to decide on evidence. Reasons considered for separate calls: modular workflow (slides offer spaCy/GLiNER for places, which
+  give no named entities), possibly better recall with one task per call, shorter outputs, same NE prompt across groups.
+  For combined: half the cost, each name in exactly one list.
+* Extraction now only uses cleaned texts that match the current raw answers (run_id + maxTokens) → old Claude medium texts
+  are skipped until preprocessing is re-run.
+
+### 4 Nov – Prompt test result → combined extraction call
+* `spatial_signature/prompt_test.csv`: 7 texts (2,260–4,722 chars; 2 of the planned 9 missing, run stopped early).
+* **Places:** combined vs. places-only almost identical (9–28 per text, differences of ±1, mostly spelling variants such
+  as "Chaoyang district" / "Chaoyang").
+* **Named entities:** the separate slide-12 prompt put places into the entity list in 6 of 7 texts despite "exclude
+  geographic place entities" (e.g. Forbidden City, Summer Palace, Niujie Mosque, Line 10; up to 9 per text). The combined
+  call kept the two lists clean (0 overlaps) and also caught foods, languages and customs (Peking roast duck, erhua, halal) –
+  partly due to the examples in our prompt.
+* Tokens: separate calls ≈ 1.7× the combined call.
+* **Decision: combined call** (cleaner separation, same places, cheaper). Named-entity definition follows slide 12
+  (people, institutions, culture, traditions, everyday life).
+
+### 4 Nov – Claude high re-run added (2,500 tokens)
+* Reason: keep token limits monotonic with reasoning effort. With medium at 1,500, high at 500 would be the only case
+  where a higher effort gets a lower limit (GPT: 500 / 1,000 / 3,000 / 3,000; Gemini: 1,500 / 4,000 / 4,000 / 4,000).
+  2,500 = same as xhigh; email allows 1,000–3,000 for high. maxTokens is a ceiling, unused tokens cost nothing.
+* Claude limits now: low 500, medium 1,500, high 2,500, xhigh 2,500. Low stays at 500 (below the step, not in analyses A/B).
+* 80 old high rows → `beijing_llm_descriptions_claude_high_500tokens_ARCHIVE.csv`; main CSV 1,283 rows (3 new medium answers already in), 157 Claude calls open.
+
+### 4 Nov – Current key used up
+* Claude medium re-run: 16/80 done (rep 1), then HTTP 403 "Cost limit reached" (internalErrorCode 201) → November credit empty.
+* New answers: 637–1500 completion tokens (median 1286), 3737 chars median, 3 hit the 1,500 limit, 13/16 end complete.
+* Spending estimate at the stop: ≈ 18.8 EUR for a 20 EUR credit → real cost ≈ 6–7 % above the estimate. Plan with estimate × 1.07.
+* Open with the new key: 64 Claude medium + 80 Claude high, then preprocessing, export, extraction.
+
+### 4 Nov – Translation of the Chinese human texts set up (DeepL)
+* Preprocessing notebook, new section 2b: DeepL API Free (ZH → EN-US) for the 14 Chinese texts (12 Zhihu, Chinese Wikipedia,
+  Baidu Baike; 74,161 characters). One tool for all texts → consistent translation; no u:ai credit needed.
+* Originals unchanged; new file `preprocessed/human_texts_en.csv` with `text_clean` (original) and `text_en` (English;
+  English documents copied unchanged). Long texts split at sentence/paragraph ends into chunks ≤ 4,000 characters.
+* Cache by `doc_id` + hash of the original text → re-runs only translate new or changed documents.
+* Key via environment variable `DEEPL_AUTH_KEY` or hidden input, never in the notebook. `deepl` added to requirements.txt.
+* Tested offline with a fake translator (chunks, cache, output).
+
+### 4 Nov – DeepL translation done and checked
+* 14/14 Chinese texts translated (`preprocessed/human_texts_en.csv`), ≈ 74k of 500k DeepL Free characters.
+* Checks: English ≈ 3.9–4.8 characters per Chinese character (normal); paragraph count identical before/after for the two
+  chunked texts (308 / 337) → nothing lost at chunk borders; place names romanised in pinyin (Mentougou, Xizhimen, Shijia
+  Hutong, Beijing Station). Only Chinese left: deliberate character explanations (“凸”, “内”/“外”) and one word (“完整”) in Baidu Baike.
+* Note for extraction: the two encyclopedia texts are now ≈ 120k / 131k characters → must be extracted in chunks
+  (output limit), the Zhihu posts in one call each.
+
+### 4 Nov – Pipeline after extraction built (spatial notebook sections 8–11, no API credit)
+* **8 Normalisation:** basic cleaning (quotes, spaces, leading "the", trailing abbreviation in brackets, case-insensitive
+  matching); editable alias table `place_aliases.csv` (seeded with ~45 safe Beijing pairs, e.g. Yiheyuan → Summer Palace,
+  Palace Museum → Forbidden City); `alias_suggestions.csv` lists further candidates (same name except a generic word) for
+  manual review, nothing merged automatically. Excluded: city and country (slide 7). Subway lines and ring roads = no
+  representative point → excluded from the KDE, counted separately.
+* **9 Geocoding:** Nominatim (geopy), query "<place>, Beijing, China" per unique place, 1.1 s pause, cache
+  `geocode_cache.csv`; manual overrides `geocode_manual.csv` (slide 8: e.g. Great Wall → a section inside Beijing).
+* **10 Spatial filter:** Beijing municipality boundary from OSM via Nominatim (`beijing_boundary.geojson`); places outside,
+  not found, or resolved only to the whole city → `geocode_review.csv` (sorted by mentions).
+* **11 KDE:** weight = mentions summed over the 5 repetitions per model × setting × perspective (`COUNT_COL` = count_all or
+  count_complete); weighted Gaussian kernel in UTM 50N, **same bandwidth (2 km) for all maps**, density normalised per map,
+  one colour scale per analysis (90th percentile of map peaks); window ≈ 6th Ring Road, share outside reported.
+  Output: 64 maps (A) + 48 maps (B) as PNG + one overview per analysis; `kde_summary.csv` (places, mentions, top places).
+* Tested in the Claude workspace with synthetic place lists, a fake geocoder and an approximate outline (Nominatim not
+  reachable there). Real test on the laptop once places are extracted.
+* Open design choices to discuss: bandwidth (2 km), map window, count_all vs. count_complete.
+
+### 6 Nov – Perspective coding of the human texts (audit of `perspective_hint`)
+* Problem: some `perspective_hint` labels were guesses (e.g. "child" for Tripadvisor threads written by parents; "muslim" /
+  "christian" for visitors who only *ask* for a mosque / Catholic church) or not one of the 16 perspectives (vegetarian,
+  disability, solo female). Same issue as nearly using Indian authors as "Hindu".
+* New file `Beijing descriptions/perspective_coding.csv` (all 80 documents): `perspective` = one of the 16 (or
+  "none (general description)" / "other: …"), **`evidence`** = stated | implied | second-hand | third-person | general,
+  `note` with the reason. Rule: a perspective counts as *stated* only if the author says it about themselves.
+* Result (stated / implied / second-hand / third-person): international student 13/0/0/0, member of a family 2/2/0/34,
+  first-time tourist 3/3/0/0, long-term local resident 2/0/0/0, single person, recent immigrant (internal migrant),
+  high-income 1 each; domestic student, low-income, middle-income, Christian, Muslim only implied; older adult only
+  second-hand/implied; **child, young adult, Hindu: none.**
+* Decision: Indian authors are not coded as Hindu (nationality ≠ religion). New sources are coded the same way.
+
+### 6 Nov – New sources for thin perspectives (human data notebook section 5e)
+* 8 sources, downloaded by script (trafilatura), coded in `perspective_coding.csv`:
+  child (stated, children's own answers on school/magazine pages – best available proxy, edited by adults):
+  Nord Anglia BSB Sanlitun 2022, Beijing Kids "Picture Your Hometown" 2011, Beijing Kids "Beijing Eyes" 2019 (ages 5–6);
+  Muslim: Bernama "Salam dari Beijing" 2024 (stated, Malay → DeepL), Halal Xplorer 2021 (implied);
+  Christian: Liberian Christian student, EthicsDaily U:21 (stated), Expat Arrivals interview with Kara 2011 (implied);
+  Hindu: RADII "Half-Diwali" 2017 (implied – Diwali practice, religion not stated).
+* Not used: two texts by Indian authors without religion (Beijing Kids "Indian Food Heaven", China Daily vegetarian
+  column) – nationality is not a proxy for religion and they fit no other perspective clearly.
+* Reddit: blocked for the automated browser → only by hand.
+* Preprocessing reads `blogs/perspective_blogs.csv`; translation section 2b now covers all non-English texts (Malay auto-detected).
+* Accepted limitation: children and older adults rarely write online → second-hand / third-person accounts and
+  adult-edited children's answers are used as proxies and labelled as such. Hindu stays implied only.
+
+### 6 Nov – Reddit collected (manual saving, 11 threads)
+* Reddit blocks automated access (robots.txt `Disallow: /` since July 2024, search `.json` blocked) → threads opened and saved
+  by hand (`.json` or HTML) after a Google preview search (12 queries, ~90 results screened). No scraping, no workaround.
+* 25 saved threads screened: **11 usable** → `forums/reddit_raw/reddit_01…11_<topic>_<subreddit>_<year>` (raw), parsed into
+  `forums/reddit_posts.csv` + `beijing_reddit.txt` (one document per thread, ~98k characters). 14 unusable/duplicates →
+  `_to_delete/reddit_unusable/` (pure advice threads, deleted posts, no Beijing places, politics).
+* Cleaning: usernames and URLs removed, quoted text and markdown removed, comments < 12 words dropped; AMA thread (02): only
+  post + OP answers (other comments mostly politics).
+* New stated perspectives: **young adult** (02: 24-year-old local; 03: 25-year-old woman in Chaoyang), **Muslim** (09, visitor),
+  long-term resident (04, 11), family of four (06); second-hand low-income/older adult (08, social housing).
+  Coding in `perspective_coding.csv`. Still missing as stated: Hindu, Christian, child, older adult (first-hand).
+* Finding for the limitations: Reddit is dominated by expat/travel advice; first-person resident accounts are rare.
+
+### 6 Nov – Third (final) search for missing perspectives → closed
+* Targeted web searches for Hindu, Christian, child and older adult (first-hand) in Beijing. Checked and not usable:
+  Beijing Kids interview with a 10-year-old (2011: ~40 words, no places); Christian Today "Churches I have been to"
+  (Christian stated, Beijing residence only implied, ~145 words, 1 place); China Daily column by a retiree (page removed).
+  Hindu: no first-person Beijing account found at all (only news on embassy Diwali events and Wikipedia).
+* **Decision: search closed.** Final coverage is documented in `perspective_coding.csv`. Limitations for the report: no
+  stated Hindu perspective (implied only, RADII); children only via adult-edited answers; older adults only
+  second-hand/implied; Christian and Muslim each 1–2 stated sources. Likely reasons: small Hindu community in Beijing,
+  children/older adults rarely write online, English-language platforms dominated by expats and tourists.
+
+### 6 Nov – Reddit batch 2 (5 more threads)
+* 8 more saved threads screened: 5 usable → `reddit_12…16` (Christian teen catechumen in Beijing, 22-year-old Christian
+  woman in Beijing, "How's living in Beijing like?", UK Muslim couple's Beijing trip diary, PKU student life questions);
+  3 dropped (nightlife question, moving question, student loneliness – hardly any places).
+* Threads 12 and 13: only post + OP replies (other comments general theology). Thread 12 is written by a 17-year-old
+  (minor): no username stored, text used only for place extraction.
+* Reddit total: 16 threads, ~158k characters. Christian now stated in 3 sources (incl. EthicsDaily), Muslim stated in 3.
+ (state 2 Nov)
 - [ ] Reddit: copy threads by hand → `Beijing descriptions/forums/reddit_*.txt` (perspectives still thin: child, Christian, Muslim, Hindu).
 - [ ] Douban: collect first-person posts slowly via browser (讨论 search: 北漂 感受/经历, 在北京生活 体验).
 - [ ] Trip.com: manual attempt still open (or drop).
@@ -337,8 +473,14 @@ Slide set 5 (Project Settings), slide 15 – confirmed with slide set 6 (Data Co
 - [ ] Ask in class: answer length depends on the token limit → length-normalised comparison?
 - [ ] Optional: U Tokyo Christian blog, copy by hand.
 - [x] Extraction notebook for the 560 LLM descriptions set up (4 Nov).
-- [ ] ON HOLD (4 Nov): ask lecturers whether places + named entities may be extracted in one combined call, or whether the
-      suggested slide-12 prompt must be used in a separate call (≈ 10 instead of 5 EUR). Then run extraction (section 6).
+- [x] Prompt test done → combined call (4 Nov).
+- [ ] Claude medium (1,500) + high (2,500) re-run (iteration notebook section 7, 160 calls) → preprocessing → Excel export.
+- [ ] Use up the current credit, then request a new u:ai key (from the other lecturer).
+- [x] Normalisation, geocoding, spatial filter, KDE built (sections 8–11, 4 Nov).
+- [ ] Extraction of the 560 descriptions (section 6), then run sections 7–11 and review aliases / geocoding by hand.
+- [x] Translation section set up (4 Nov).
+- [x] DeepL translation run and checked (4 Nov).
+- [ ] Extract places + named entities from the English human texts (after the human collection is complete).
 - [ ] Slide set 8 (next session): place name extraction (multilingual GLiNER for Chinese texts?), normalisation,
       geocoding (Nominatim), spatial filter, KDE maps (A: GPT temperatures 64 maps, B: GPT/Claude/Gemini medium
       48 maps, plus human texts), named entity extraction with GPT-5.5 for Jaccard.
@@ -346,3 +488,71 @@ Slide set 5 (Project Settings), slide 15 – confirmed with slide set 6 (Data Co
 Done: 1,440 / 1,440 LLM answers (1 Nov), token probe and new limits (29 Oct), preprocessing incl. Tripadvisor
 (2 Nov), presentation for 3 Nov.
 
+
+## 8 Nov 2026 – Section 5e fix (perspective blogs)
+- 5e crashed with `NameError: BLOG_DIR` (only defined in 5d) → 5e now defines `BLOG_DIR` and `MANUAL_DIR` itself.
+- New: if `Beijing descriptions/blogs/manual/pb_XX.txt` exists it is used instead of the download (method "manual copy via browser", logged in sources_log).
+- pb_06 (gfmarchives, 403 for the script) copied manually via browser → `manual/pb_06.txt` (~800 words, article body without editor's note/bio).
+- pb_02, pb_03 (beijing-kids.com): article pages do not respond at all (browser + curl 170 s, 0 bytes; homepage loads slowly); pb_02 not in the Wayback Machine. Kept as "failed" → excluded in preprocessing. Retry later; if the site comes back, save the text as `manual/pb_02.txt` / `pb_03.txt`.
+- Consequence: child perspective (stated) = pb_01 only + earlier beijingkids family profiles; documented as limitation.
+
+## 9 Nov 2026 – More child-perspective sources, preprocessing check
+- 5e rerun: pb_02 now downloaded by script (beijing-kids.com responded again); pb_03 still times out → user checks manually.
+- Added pb_09–pb_12 (parent-written "Beijing with kids" posts; child perspective coded "second-hand"; three are tourist trips, pb_12 apparently Beijing-based). beijingtourism.org family itinerary not reachable and likely commercial → dropped.
+- Preprocessing check: 114 human docs; 26 non-English docs translated with DeepL (25 zh, 1 ms), no gaps. LLM clean file 1,296 rows.
+- Note: GPT-5.5 medium (max 1000 tokens) hits the limit in 80/80 texts (only 2 end complete), while Claude medium (1500) and Gemini medium (4000) mostly finish → analysis B compares truncated GPT texts with complete ones. To discuss / possibly raise GPT medium once credit is available.
+- Rerun 9 Nov: pb_02 timed out again and its text was lost (5e re-downloaded everything). Fix: successful downloads are now cached in `blogs/cache/pb_XX.txt` and reused (order: manual > cache > download). pb_12 (520 for the script) copied via browser → `manual/pb_12.txt`; author bio names a Beijing tour-agency owner (noted in coding). pb_02, pb_03 still open (beijing-kids.com hangs).
+- pb_02 recovered from a Windows "Previous versions" copy of perspective_blogs.csv (9 Nov, ~18:00) → `manual/pb_02.txt` (2,671 chars, text unchanged). Only pb_03 remains missing.
+
+## 11 Nov 2026 – New instructions from the lecturers
+- **Translation now with GPT-5.5** (lecturers). Preprocessing 2b rewritten: gpt-5.5, reasoning none, temperature 0, maxTokens 6,000, chunks ≤ 2,500 characters, prompt = faithful complete translation, place names in common English form or pinyin. Every call logged in `preprocessed/translation_calls.csv` (maxTokens + tokens used); counted in the spending guard of the spatial notebook. DeepL output kept as `preprocessed/human_texts_en_deepl_ARCHIVE.csv` (not used). Tested offline with a mock API. Needs API credit (estimate ≈ 3 EUR for 26 texts).
+- Extra API key possible: first key came from Mina → request the new one from Mariana.
+- Token guidance (500 → 1,000/1,500 for minimal/low/medium; 1,000/3,000 → 5,000 for high/xhigh; Gemini ≥ 1,500): our limits are within it. GPT-5.5 medium (1,000) is cut in 80/80 texts → rerun at 1,500 once credit is available (document as change of settings).
+- Check for model reasoning in the descriptions: none of the 1,296 cleaned texts contains reasoning/meta text (no `<think>`, no "the user", "Let me …" etc.).
+- README: lecturers announced a required README structure, but no template found in the course material yet → adapt README when it is published. (Updated to the current state on 30 Nov.)
+
+## 12 Nov 2026 – Offline fallback prepared (not yet used)
+- API still blocked (403, internalErrorCode 201 "Cost limit reached"); IT contacted. Lecturers allow spaCy / GLiNER / Irchel Geoparser if no credit. Decision: wait ~24 h for the API, otherwise fall back.
+- Prepared: spatial notebook switch `EXTRACTION_METHOD` ("gpt" | "gliner", currently "gliner" → set to "gpt" if the API works). Section 6b = GLiNER (urchade/gliner_medium-v2.1, threshold 0.5, 12 place + 10 entity labels, filter for generic words), 7b = human-text long tables. Outputs per method in `spatial_signature/<method>/`. Districts now flagged "district (large area, no point)" instead of "whole city". Preprocessing 2b: DeepL archive as fallback if GPT-5.5 translation fails.
+- Tested once end to end on 14 descriptions + 3 human texts (extraction → geocoding → KDE maps ok); latest filter/district tweaks not re-tested.
+
+## 12 Nov 2026 (evening) – Switch to the offline method, results for the progress presentation
+- Decision: API raise only works in the u:ai chat, not the API → no further u:ai runs. Claude medium stays at 16 of 80 (rep 1, all 16 perspectives), GPT-5.5 medium not re-run. Human texts: DeepL translation (GPT-5.5 not available).
+- GLiNER run (`EXTRACTION_METHOD = "gliner"`): 496 LLM descriptions + 118 human texts → `spatial_signature/gliner/`. 6,647 place mentions (557 raw names → 524 after aliases), 2,195 entity mentions (559 distinct); human texts 2,590 place / 1,894 entity mentions.
+- Filters added after review: generic plurals ("Korean restaurants"), pronouns and family words ("He", "Mom"), possessives. 
+- Geocoding review: Gulou → Miyun (wrong), Peking University → new Changping campus (wrong), countries → their embassies ("India" → Embassy of India). Fixes: rule "foreign place (matched an embassy)" (11 places excluded), 40 entries in `geocode_manual.csv` (26 approximate manual points from known locations, marked "check on map", 2 corrections, 12 exclusions). Districts flagged "district (large area, no point)".
+- KDE: 302 places, 6,247 of 7,461 mentions (84%). Basemap switched to Esri World Gray Canvas (CartoDB now needs an API key).
+- First results: KDE similarity (cosine) between temperatures 0.94–0.97, between models 0.79–0.93, between perspectives 0.58 (A) / 0.74 (B). Claude more dispersed (mean distance to Forbidden City 7.6 km vs 5.3–5.5). Entities: LLM 4.4 per text, 76 % food; human 16.1 per text, more people/organisations.
+- Progress presentation (Slides artifact, 9 slides) for 17 Nov.
+
+## 14 Nov 2026 – Checks, truncation decision, presentation PDF
+- Usability checks (lecturers: check that outputs are meaningful): descriptions ok (no refusals/meta text, no foreign language, no loops, ≥ 343 words; at t=0 10 of 80 are exact duplicates of another repetition). Places: 39/40 random places correct. Named entities: only ~21/40 are real names, many generic food words → filter/lowercase before Jaccard.
+- Plausibility vs. Vienna paper (COSIT 2026 draft): same patterns (tourists most central, locals broader, Muslim perspective at an off-centre community hub, students at university clusters, foreign places excluded, places more stable than entities across runs). Our Jaccard values lower (5 vs 20 runs, set-based vs frequency-weighted, GLiNER noise). Metrics in `spatial_signature/gliner/perspective_metrics.csv`.
+- Truncation: not required by recaps (announced in own last presentation). Checked: 386 of 496 texts have an incomplete tail (almost only GPT-5.5), tails hold 242 of 6,247 KDE mentions (3.9 %), mostly valid places; KDE surfaces with/without tails 0.998 similar. Decision: no truncation, only names cut off at the very end and found nowhere else are dropped (5: Sih, bir, Hujial, northern noodles, Xinjiang skewers) → `names_cut_off.csv`.
+- Translation: DeepL was used before GPT-5.5 was required; without API credit it is kept.
+- Corrected number: 10,892 place mentions in the LLM texts (6,645 = rows), 8,303 in the human texts.
+- Presentation restyled to the layout of the last deck → `presentations/Beijing_Spatial_Signature_Progress.pdf` (9 slides).
+
+## 25 Nov 2026 – Semantic signature (Jaccard)
+- Remaining 144 Claude runs (medium 64, high 80) generated with the shared course key → 1,440 descriptions complete. Claude medium: 12 of 80 hit the 1,500-token limit; high: 0 of 80. No reasoning text.
+- Recap 24 Nov: KDE must be weighted by mention frequency → ours is (count_all summed over repetitions), no change.
+- New notebook `beijing_semantic_signature.ipynb` + `ner_tools.py` (shared extraction/cleaning helpers, same settings as the spatial notebook):
+  - Extracts the 880 descriptions outside A/B with the same method (GLiNER, or GPT-5.5 via u:ai with `RUN_GPT = True`), appending to the shared `spatial_signature/<method>/extraction_raw.csv`.
+  - Names for Jaccard: places with the same aliases, Beijing/China removed; entities lower-case without accents, kept = proper names + culture-specific terms in `semantic_signature/entity_whitelist.csv` (jianbing, baozi, iftar, ...), generic English food words dropped.
+  - Jaccard (set, optional weighted/Ruzicka): stability across repetitions, cross-perspective (16×16, mean of 18 configurations), cross-configuration (18×18, mean of 16 perspectives). Heatmaps + CSVs in `semantic_signature/<method>/`.
+- Test on 536 descriptions: places more stable than entities (0.21 vs 0.15, as in the Vienna paper); most similar perspectives: domestic / international student, single person / young adult; least similar: tourist / Muslim (0.07).
+- Embeddings (cosine, text-embedding-3-large) follow once the Moodle notebook is available.
+- 25 Nov (later): aligned with the lecturers' base code (JaccardIndex_baseCode, TextEmbedding_text3_Heatmap_baseCode). Comparisons now use the mean over all individual description pairs (25 between two groups, 10 within a group = diagonal/stability) instead of pooled sets; set-based Jaccard only (as in the base code). Export also in the lecturers' format (`jaccard_places.csv`, `jaccard_entities.csv`: model, configuration, perspective, name, iteration_1-5). Heatmaps for one configuration/perspective (as in their examples) or the mean.
+- Embeddings (sections 10–11): text-embedding-3-large exactly as in the lecturers' notebook (tiktoken cl100k_base, chunks ≤ 8,000 tokens, weighted mean, normalised, cache per text in `semantic_signature/text3_embedding_cache/`). Class key only via env variable `OPENAI_API_KEY` or hidden input, `RUN_EMBEDDINGS` safety switch. 1,440 cleaned descriptions = 1.07M tokens ≈ 0.14 USD, no text needs chunking. Cosine uses the same aggregation as Jaccard. Tested with a fake client (no API call).
+- 26 Nov: kernel crashes/hangs in the semantic notebook were caused by PyTorch (GLiNER) and numpy/matplotlib in the same Windows kernel (OpenMP conflict). Fix: GLiNER now runs in a separate process (`gliner_worker.py`), PyTorch never enters the notebook kernel; "Mean of empty slice" warnings suppressed (groups without names are NaN by design); section 11 skips with a message until embeddings exist. Full run tested with all 1,440 extractions: ≈ 20 s, no errors.
+
+## 26 Nov 2026 – Semantic signature results and presentation (1 Dec)
+- Embeddings: 1,440 descriptions with text-embedding-3-large (class key), 1,430 cache files (10 identical texts at t=0).
+- Mean similarity (within perspective / between configurations / between perspectives): places 0.27 / 0.15 / 0.13, entities 0.21 / 0.14 / 0.09, cosine 0.94 / 0.89 / 0.78 → perspective changes content more than model or settings.
+- Perspectives: most similar domestic / international student (cosine 0.92, places 0.30); least similar Hindu / child (0.64). Separation index (Vienna paper) highest for Hindu 0.33, Muslim 0.31, Christian 0.28, child 0.26. Muslim / Hindu share almost no entities; Muslim / high income share only landmarks (places 0.06).
+- Configurations: same model 0.92 vs different 0.88 (places 0.22 vs 0.13); GPT temperatures 0.94; most different Mistral, Gemini, Claude low. Measures agree on configurations (Spearman 0.73–0.86), less on perspectives (0.51–0.63).
+- GPT stability: places 0.51 → 0.23 and entities 0.35 → 0.13 from t=0 to t=1.5; entities 0.16 → 0.37 from reasoning low to high.
+- Presentation (7 slides, same layout as the last deck) → `presentations/Beijing_Semantic_Signature_Progress.pdf`.
+
+## 30 Nov 2026 – README and GitHub update
+- README updated to the current state (spatial + semantic signature, DeepL translation, GLiNER, run order, credentials). `requirements.txt` + numpy, tiktoken, openai. `.gitignore` + `_to_delete/`, temp scripts, embedding cache (re-creatable), lecturers' base-code notebooks, `*.env`.
