@@ -556,3 +556,4 @@ Done: 1,440 / 1,440 LLM answers (1 Nov), token probe and new limits (29 Oct), pr
 
 ## 30 Nov 2026 – README and GitHub update
 - README updated to the current state (spatial + semantic signature, DeepL translation, GLiNER, run order, credentials). `requirements.txt` + numpy, tiktoken, openai. `.gitignore` + `_to_delete/`, temp scripts, embedding cache (re-creatable), lecturers' base-code notebooks, `*.env`.
+- pb_03 (Beijing Kids "Beijing Eyes", 2019, child perspective) dropped: beijing-kids.com never loads (timeout). Removed from the source list (section 5e), `perspective_blogs.csv` and `perspective_coding.csv`. Kept in `sources_log.csv` as "no access" (lecturers: document sources without data). It had no text, so no analysis result changes.
