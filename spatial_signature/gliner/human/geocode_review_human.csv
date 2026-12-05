@@ -1,0 +1,849 @@
+place,check,lat,lon,display_name,mentions
+Shanghai,outside Beijing,39.6156386,116.7507379,"Beijing-Shanghai Expressway, Langfang Economic and Technological Development Area, Guangyang District, Langfang, Hebei, China",87
+Daxing,"district (large area, no point)",39.725413,116.3354417,"Daxing District, Beijing, China",63
+Chaoyang District,"district (large area, no point)",39.9204498,116.4369109,"Chaoyang District, Beijing, China",56
+Shunyi,"district (large area, no point)",40.1487504,116.6538745,"Shunyi District, Beijing, China",50
+Dongcheng District,"district (large area, no point)",39.9269012,116.4100395,"Dongcheng District, Beijing, 100010, China",45
+Xicheng District,"district (large area, no point)",39.9108672,116.3599221,"Xicheng District, Beijing, 100032, China",45
+Haidian District,"district (large area, no point)",39.9580718,116.292405,"Haidian District, Beijing, China",28
+Changping,"district (large area, no point)",40.2196456,116.2250912,"Changping District, Beijing, China",26
+Chaoyang,"district (large area, no point)",39.9204498,116.4369109,"Chaoyang District, Beijing, China",25
+Youzhou,not found,,,,25
+Guangzhou,outside Beijing,23.1116412,113.237096,"Guangzhou Metro Line 6, Yanyuxi, Beijing, Yuexiu District, Guangzhou City, Guangdong, 510115, China",24
+Hong Kong,foreign place (matched an embassy),39.9324252,116.3826365,"Beijing Office of the Government of the Hong Kong Special Administrative Region, Sanzuoqiao Alley, Shichahai, Shichahai Subdistrict, 首都功能核心区, Xicheng District, Beijing, 100032, China",23
+Miyun,"district (large area, no point)",40.3751032,116.8371838,"Miyun District, Beijing, China",23
+Yanqing,"district (large area, no point)",40.4568127,115.9705791,"Yanqing District, Beijing, 102100, China",22
+Haidian,"district (large area, no point)",39.9580718,116.292405,"Haidian District, Beijing, China",21
+Mongolia,foreign place (matched an embassy),39.910001,116.4397012,"Embassy of Mongolia, North Xiushui Street, Jianwai Subdistrict, Chaoyang District, Beijing, 100004, China",21
+Cangcang,not found,,,,18
+Fangshan,"district (large area, no point)",39.7467162,116.1370192,"Fangshan District, Beijing, China",17
+Dongcheng,"district (large area, no point)",39.9269012,116.4100395,"Dongcheng District, Beijing, 100010, China",16
+Urumqi,not found,,,,16
+Zhongdu,not found,,,,15
+Tongzhou District,"district (large area, no point)",39.9069176,116.6516918,"Tongzhou District, Beijing, China",15
+Xinjiang,not found,,,excluded from KDE,15
+Fangshan District,"district (large area, no point)",39.7467162,116.1370192,"Fangshan District, Beijing, China",15
+Shenzhen,outside Beijing,22.5693416,113.9651673,"Shenzhen Metro Line 7, Beijing-Hongkong-Macao Expressway, Songping Village, Songpingshan, Xili Sub-District, Nanshan District, Shenzhen, Guangdong, 518000, China",14
+Yanqing District,"district (large area, no point)",40.4568127,115.9705791,"Yanqing District, Beijing, 102100, China",13
+Fengtai,"district (large area, no point)",39.8571176,116.2804172,"Fengtai District, Beijing, China",13
+Tongzhou,"district (large area, no point)",39.9069176,116.6516918,"Tongzhou District, Beijing, China",13
+Mujiaoyu,not found,,,,13
+Huairou,"district (large area, no point)",40.3154808,116.626028,"Huairou District, Beijing, China",12
+Huairou District,"district (large area, no point)",40.3154808,116.626028,"Huairou District, Beijing, China",12
+Hutongs,not found,,,,11
+Zhangjiakou,outside Beijing,40.2710042,115.928393,"Great Wall of China, 黄台子长城1段墙体, Liucun, Huailai County, Zhangjiakou, Hebei, China",11
+Xicheng,"district (large area, no point)",39.9108672,116.3599221,"Xicheng District, Beijing, 100032, China",10
+Tangshan,outside Beijing,39.7980361,118.1315521,"Tangshan Fengrun, Beijing-Harbin Expressway, Fengrun, Fengrun District, Tangshan, Hebei, China",10
+Shandong,not found,,,,10
+Inner City,outside Beijing,40.7322081,114.075477,"Great Wall of China, Beijing-Lhasa Expressway, Toudaogou, Datongyao, Xinghe County, Ulanqab City, Inner Mongolia, 012000, China",10
+America,foreign place (matched an embassy),39.9531638,116.4601918,"Embassy of the United States of America, 55, 安家楼路, Maizidian, Chaoyang District, Beijing, 100600, China",10
+Wuhan,not found,,,,9
+Shijingshan,"district (large area, no point)",39.9046102,116.216797,"Shijingshan District, Beijing, China",9
+Qingdao,not found,,,,9
+Daxing District,"district (large area, no point)",39.725413,116.3354417,"Daxing District, Beijing, China",9
+Shunyi District,"district (large area, no point)",40.1487504,116.6538745,"Shunyi District, Beijing, China",9
+Ashura,not found,,,,9
+Hui Muslims,not found,,,,9
+Taobao,not found,,,,9
+Kashgar,not found,,,,9
+Russia,not found,,,,8
+Longxianghui,not found,,,,8
+Qinhuangdao,outside Beijing,40.0884919,119.4132223,"Great Wall of China, Beijing–Qinhuangdao Expressway, Duzhuang, Haigang District, Qinhuangdao, Hebei, China",8
+Changping District,"district (large area, no point)",40.2196456,116.2250912,"Changping District, Beijing, China",8
+Mentougou,"district (large area, no point)",39.9389127,116.09504,"Mentougou District, Beijing, 102399, China",8
+Cangzhou,not found,,,,7
+Mentougou District,"district (large area, no point)",39.9389127,116.09504,"Mentougou District, Beijing, 102399, China",7
+Tongxian,not found,,,,7
+Denver,not found,,,,7
+Imperial City,outside Beijing,29.6555136,91.1181724,"Imperial Stele Inscriptions of the Pacification of Tibet, Central Beijing Road, 丹杰林社区, Jêbumgang Subdistrict, Chengguan District, Lhasa, Xizang, 850000, China",7
+India,foreign place (matched an embassy),39.9520741,116.4609898,"Embassy of India, Tianze Road, 五里沟, Maizidian, Chaoyang District, Beijing, 100016, China",7
+Hotan Canteen,not found,,,,7
+Fengtai District,"district (large area, no point)",39.8571176,116.2804172,"Fengtai District, Beijing, China",7
+Fuzhou,outside Beijing,33.2265995,117.8922501,"Postal Savings Bank of China, Beijing-Fuzhou National Road, Shuangzhongmiao, Wuhe County, Bengbu, Anhui, China",7
+Hohhot,not found,,,,7
+Lanzhou,not found,,,excluded from KDE,6
+Miyun District,"district (large area, no point)",40.3751032,116.8371838,"Miyun District, Beijing, China",6
+DiDi,not found,,,excluded from KDE,6
+Malaysia,foreign place (matched an embassy),39.9510328,116.4608305,"Malaysian Embassy, 2号, Liangmaqiao North Street, 麦子店, Maizidian, Chaoyang District, Beijing, 100600, China",6
+Northeast China,not found,,,,6
+Forbidden Palace,not found,,,,6
+Pinggu District,"district (large area, no point)",40.1390433,117.1146953,"Pinggu District, Beijing, China",6
+Poland,foreign place (matched an embassy),39.9112176,116.4362018,"Embassy of Poland, 1, Ritan Road, Jianwai Subdistrict, Chaoyang District, Beijing, 100600, China",6
+Inner Mongolia,outside Beijing,40.7322081,114.075477,"Great Wall of China, Beijing-Lhasa Expressway, Toudaogou, Datongyao, Xinghe County, Ulanqab City, Inner Mongolia, 012000, China",6
+Lahore Restaurant,not found,,,,6
+Youdu,not found,,,,6
+Datong,not found,,,,5
+Changsha,not found,,,,5
+Korea,foreign place (matched an embassy),39.9519382,116.4593875,"Embassy of South Korea, Liangmaqiao North Street, 麦子店, Maizidian, Chaoyang District, Beijing, 100016, China",5
+Erlian,not found,,,,5
+Outer City,not found,,,,5
+Jingzhao,not found,,,,5
+North Korea,foreign place (matched an embassy),39.9178051,116.4387805,"Embassy of North Korea, Shenlu Street, Chaowai Subdistrict, Chaoyang District, Beijing, 100004, China",5
+United States,foreign place (matched an embassy),39.9531638,116.4601918,"Embassy of the United States of America, 55, 安家楼路, Maizidian, Chaoyang District, Beijing, 100600, China",5
+Qianmen area,not found,,,,5
+Beijing-Tianjin-Hebei,not found,,,,5
+Shijiazhuang,not found,,,,5
+Sultan,not found,,,,5
+RUC,not found,,,,5
+Yanshan Mountains,not found,,,,5
+Ulaanbaatar,not found,,,,5
+Western countries,not found,,,,5
+Hefei,not found,,,,5
+Baiyun Temple,not found,,,,4
+Xilaishun,not found,,,,4
+Singapore,foreign place (matched an embassy),39.9099267,116.4381055,"Singapore Embassy, Jianhua Street, Jianwai Subdistrict, Chaoyang District, Beijing, 100004, China",4
+International Culture Exchange Building,not found,,,,4
+Sanduhe Village,not found,,,,4
+Sanya,not found,,,,4
+Vietnam,foreign place (matched an embassy),39.911637,116.4396711,"Embassy of Vietnam, Guanghua Road, Chaowai Subdistrict, Chaoyang District, Beijing, 100004, China",4
+Shengyin Courtyard,not found,,,,4
+Pakistani restaurant,not found,,,,4
+Shijingshan District,"district (large area, no point)",39.9046102,116.216797,"Shijingshan District, Beijing, China",4
+Beiping City,not found,,,,4
+Norway,foreign place (matched an embassy),39.9342048,116.4548043,"Embassy of Norway, 东三环北路, Sanlitun Subdistrict, Chaoyang District, Beijing, 100600, China",4
+Alex,not found,,,,4
+Tokyo,not found,,,excluded from KDE,4
+Mathilde,not found,,,,4
+Middlebury College,not found,,,,4
+Wanshou Temple,not found,,,,4
+Cecelia,not found,,,,4
+Century Theater,not found,,,,4
+Jinan,not found,,,,4
+USA,not found,,,,4
+Yaziqiao,not found,,,,4
+Yinchuan,not found,,,,4
+BLCU,not found,,,,4
+Baotou,not found,,,,4
+Zamyn-Uud,not found,,,,4
+Germany,foreign place (matched an embassy),39.9406159,116.4453512,"Embassy of Germany, 三里屯西五街, Sanlitun Subdistrict, Chaoyang District, Beijing, 100027, China",4
+France,foreign place (matched an embassy),39.9515609,116.4629645,"Embassy of France, Liangmaqiao Road, 麦子店, Maizidian, Chaoyang District, Beijing, 100016, China",3
+Dashilar Commercial Street,not found,,,,3
+Shacheng,not found,,,,3
+Langfang City,not found,,,,3
+Jilin,outside Beijing,43.4924272,124.8649064,"Research Institute of Pomology, Jilin Academy of Agricultural Sciences, Beijing-Harbin Expressway, Weizigou, Gongzhuling City, Changchun City, Jilin, 130000, China",3
+HKU,not found,,,,3
+Equator Barbecue,not found,,,,3
+Shuangqing Villa,not found,,,,3
+Lhasa,outside Beijing,29.6549413,91.1184733,"Lhasa Zhol Pillar, Central Beijing Road, 丹杰林社区, Jêbumgang Subdistrict, Chengguan District, Lhasa, Xizang, 850000, China",3
+Suqing Gate,not found,,,,3
+Liberia,not found,,,,3
+Luanping,outside Beijing,40.7075989,117.1504563,"Great Wall of China, 京沈线, 下二寨, Luanping County, Chengde, Hebei, China",3
+Belgium,foreign place (matched an embassy),39.9417046,116.4500817,"Embassy of Belgium, 6, Sanlitun Road, Sanlitun, Sanlitun Subdistrict, Chaoyang District, Beijing, 100600, China",3
+Cornell,not found,,,,3
+Miyun Mosque,not found,,,,3
+Canada,not found,,,,3
+Sanlitun area,not found,,,,3
+Hui Muslim,not found,,,,3
+Pinggu,"district (large area, no point)",40.1390433,117.1146953,"Pinggu District, Beijing, China",3
+Delhi,not found,,,,3
+Imperial Academy,not found,,,,3
+Palace City,outside Beijing,23.1296296,113.2644092,"Archaeological Site Museum of Nanyue Palace, 316, Zhongshan 4th Road, Beijing, Yuexiu District, Guangzhou City, Guangdong, 510030, China",3
+Cape Town,not found,,,,3
+Guangfu Restaurant,not found,,,,3
+Qianmen-Dashilar area,not found,,,,3
+England,not found,,,,3
+Bohai Sea,not found,,,,3
+Beijing-Tianjin,not found,,,,3
+Chifeng,not found,,,,3
+Brussels,not found,,,,3
+Zayton,not found,,,,3
+Sanlihe Park,not found,,,,3
+UCEAP,not found,,,,3
+Changshunzhai,not found,,,,2
+Chang'an Grand Theatre,not found,,,,2
+Hailiye,not found,,,,2
+Changying Equator Roast Meat,not found,,,,2
+LTL Mandarin School Beijing,not found,,,,2
+Pakistan,foreign place (matched an embassy),39.9409825,116.4542975,"Embassy of Pakistan, Dongzhimen Outer Street, Sanlitun, Sanlitun Subdistrict, Chaoyang District, Beijing, 100027, China",2
+Lili Yangke,not found,,,,2
+Liyuan Theatre,not found,,,,2
+Changying mosque,not found,,,,2
+Chaoyang Dist,"district (large area, no point)",39.9204498,116.4369109,"Chaoyang District, Beijing, China",2
+Luoyang,not found,,,,2
+MBBS,not found,,,,2
+Ma Ahong's,not found,,,,2
+Ma's Handmade Dumplings,not found,,,,2
+Masala Pakistani Restaurant,not found,,,,2
+Zhongguancun area,not found,,,,2
+Chicago,not found,,,,2
+Jingzhao Administrative District,not found,,,,2
+Metro Train Station,not found,,,,2
+Jingzhao District,not found,,,,2
+Hanoi,not found,,,,2
+Fayan Temple,not found,,,,2
+Koreatown,not found,,,,2
+Mughal Darbar,not found,,,,2
+Contemporary MOMA,not found,,,,2
+Nanluoguoxiang,not found,,,,2
+Nanning,not found,,,,2
+National Center for the Performing Arts,not found,,,,2
+Netherlands,foreign place (matched an embassy),39.9375025,116.4508456,"Embassy of the Netherlands, Sanlitun Zhongjie, Sanlitun, Sanlitun Subdistrict, Chaoyang District, Beijing, 100600, China",2
+New Delhi,not found,,,,2
+Niujie snack street,not found,,,,2
+Capital Gymnasium,not found,,,,2
+Northeastern China,not found,,,,2
+Northern Suburbs,not found,,,,2
+Ali's,not found,,,,2
+Old Delhi,not found,,,,2
+Old Navy,not found,,,,2
+One Yuan Restaurant,not found,,,,2
+Hexingzhai Halal Restaurant,not found,,,,2
+Oyster Uncle,not found,,,,2
+Pakistani,not found,,,,2
+Altar of Land and Grain,not found,,,,2
+Landmarks,not found,,,,2
+Jinmaozhai,not found,,,,2
+Annapolis,not found,,,,2
+Pingyao,not found,,,,2
+Jinmaozhai Xilepu Fried Snacks,not found,,,,2
+Poly Cinema,not found,,,,2
+Princeton,not found,,,,2
+Qianmen Building,not found,,,,2
+Anzhen Gate,not found,,,,2
+Indigo Playground,not found,,,,2
+Qiaofu Fangcaodi,not found,,,,2
+Atomium,not found,,,,2
+Australia,foreign place (matched an embassy),39.9405953,116.4414933,"Embassy of Australia, 21, Dongzhimen Outer Street, Sanlitun, Dongzhimen Subdistrict, Sanlitun Subdistrict, Chaoyang District, Beijing, 100600, China",2
+Qiqihar,not found,,,,2
+BRANEW,not found,,,,2
+Red Theatre,not found,,,,2
+Regular institutions of higher education,not found,,,,2
+Rita's Water Ice,not found,,,,2
+Roubingwan,not found,,,,2
+Rumi's Secret,not found,,,,2
+Rungesheng,not found,,,,2
+Indonesia,foreign place (matched an embassy),39.9394332,116.4537468,"Embassy of Indonesia, Dongzhimen Outer Street, Sanlitun, Sanlitun Subdistrict, Chaoyang District, Beijing, 100027, China",2
+Fuhua Zhengxing Folk Restaurant,not found,,,,2
+Fusheng Canteen,not found,,,,2
+Sanlitun village,not found,,,,2
+Dastan,not found,,,,2
+Fushun,not found,,,,2
+Seventeen-Arch Bridge,not found,,,,2
+Daxing Airport Station,outside Beijing,39.5133607,116.4105556,"Daxing Airport, 66号, 今荣街, Yufa, Daxing District, Beijing, 102602, China",2
+Bangladesh,not found,,,,2
+Vix,not found,,,,2
+Shanhaiguan,outside Beijing,40.0223104,119.7441192,"Great Wall of China, Beijing-Harbin Expressway, 孟家沟, Mengjiang, Shanhaiguan District, Qinhuangdao, Hebei, China",2
+Shanshui Tianyuan Ethnic Restaurant,not found,,,,2
+Baochang,not found,,,,2
+Shibao Street,not found,,,,2
+Baochi,not found,,,,2
+Baodu Man,not found,,,,2
+Keystone Academy,not found,,,,2
+Shun,"district (large area, no point)",40.1487504,116.6538745,"Shunyi District, Beijing, China",2
+Siheyuans,not found,,,,2
+Sirteen,not found,,,,2
+South Drum Tower Street,not found,,,,2
+Southern City,outside Beijing,23.1343734,113.2592511,"Southern Gate Tower, Dongfeng Middle Road, Hongqiao, Yuexiu District, Guangzhou City, Guangdong, 510030, China",2
+Soviet Union,not found,,,,2
+Detroit,not found,,,,2
+Gongti Stadium,not found,,,,2
+Tacheng,not found,,,,2
+Tanghe Halal Restaurant,not found,,,,2
+Jinying Meatball Soup,not found,,,,2
+Beijing-style,not found,,,,2
+Tiananmen Gate Tower,not found,,,,2
+Tianqiao Acrobatics Theatre,not found,,,,2
+Tianqiao Mosque,not found,,,,2
+Timekeepers,not found,,,,2
+Jinzhou,outside Beijing,40.9085164,120.9869342,"Jinzhougang/Nanpiao/Jinzhou Development Zone;Nanpiao, Beijing-Harbin Expressway, Nanpiao District, Huludao City, Liaoning, China",2
+Tongzhou City,not found,,,,2
+Khanbaliq,not found,,,,2
+Berlin,not found,,,,2
+Kunanchun Folk Restaurant,not found,,,,2
+Dongjiaomin Lane,not found,,,,2
+University of Colorado Denver,not found,,,,2
+Groundless,not found,,,,2
+Senior Dinning Room,not found,,,,2
+Jia San Baozi,not found,,,,2
+Dongsi North Road,not found,,,,2
+White Cloud Temple,not found,,,,2
+Jiande Gate,not found,,,,2
+Xiguan City,not found,,,,2
+Guangyang Commandery,not found,,,,2
+Xinglong,outside Beijing,40.4151975,117.2279675,"Great Wall of China, 密兴路, Dachengzi, Xinglong County, Chengde, Hebei, China",2
+Xingyuan Zhai Ethnic Restaurant,not found,,,,2
+Xinjiang Building,not found,,,,2
+Yangzhou,not found,,,,2
+Yanjiao,not found,,,,2
+Jordanian,not found,,,,2
+Kashmir,not found,,,,2
+Guishunzhai,not found,,,,2
+Guiyang,outside Beijing,26.671728,106.7223839,"Chengdu-Guiyang Highspeed Railway, Beijing E Rd, Wudang, Guiyang, Guizhou, China",2
+Yiliu Hutong,not found,,,,2
+East Canal Street,not found,,,,2
+Yingtian,not found,,,,2
+Yishun Halal Snack Shop,not found,,,,2
+Yonghegong branch,not found,,,,2
+Yongqing,not found,,,,2
+Yongshun Fried Chicken,not found,,,,2
+Gulou neighborhood,not found,,,,2
+Dong'an Market,not found,,,,2
+Yuangda Street,not found,,,,2
+Capital Theatre,not found,,,,2
+Jingguang Bridge,not found,,,,2
+Dubai,not found,,,,2
+Zhejiang,not found,,,,2
+Zhengyang Gate,not found,,,,2
+Zhengzhou,not found,,,,2
+Jubaoyuan,not found,,,,2
+Zhongdu City,not found,,,,2
+Zhongdu Daxing Prefecture,not found,,,,2
+Zhongguancun Startup Street,not found,,,,2
+Zhuhai,outside Beijing,22.202342,113.5747018,"港珠澳邊檢西廣場 Praça Oeste Fronteiriça de Hong Kong-Zhuhai-Macau, Beijing-Hong Kong-Macau Expressway, HZMB Macao Port Administration Area, Macau, 059000, China",2
+Drum and Bell Tower,not found,,,,1
+Dōngzhímén Chángtú Qìchēzhàn,not found,,,,1
+East Germany,not found,,,,1
+East Main Street,not found,,,,1
+Ecuador,not found,,,,1
+Edmonton,not found,,,,1
+English Tea Room,not found,,,,1
+English Tearoom,not found,,,,1
+English Tearooms,not found,,,,1
+Erlanggang,not found,,,,1
+Erlianhaote City,not found,,,,1
+Ernest's Bistro,not found,,,,1
+Fangcaodi International School,not found,,,,1
+Fangshan Yunju Temple,not found,,,,1
+Fangshen Restaurant,not found,,,,1
+Faroe Islands,not found,,,,1
+Feiteler Matie,not found,,,,1
+Fengning,not found,,,,1
+Fengrun,outside Beijing,39.7980361,118.1315521,"Tangshan Fengrun, Beijing-Harbin Expressway, Fengrun, Fengrun District, Tangshan, Hebei, China",1
+Fensihui Hutong,not found,,,,1
+Fifth Avenue,not found,,,,1
+Finland,foreign place (matched an embassy),39.9125429,116.4542119,"Embassy of Finland, 1, Guanghua Road, Beijing Central Business District, Hujialou, Chaoyang District, Beijing, 100020, China",1
+First Embassy District,not found,,,,1
+Florida,not found,,,,1
+Fly-Chicken,not found,,,,1
+Franklin & Marshall College,not found,,,,1
+French Concession,not found,,,,1
+Fu Jen Catholic University,not found,,,,1
+Fuyu Girls' School,not found,,,,1
+Gdansk,not found,,,,1
+Ghana,foreign place (matched an embassy),39.9411698,116.4498401,"Embassy of the Republic of Ghana in Beijing, Sanlitun Road, Sanlitun, Sanlitun Subdistrict, Chaoyang District, Beijing, 100027, China",1
+Golmud,not found,,,,1
+Gongji,not found,,,,1
+Gongti East Road,not found,,,,1
+Gongtibeilu,not found,,,,1
+Grand Palace,not found,,,,1
+Great Leap Burgers,not found,,,,1
+Great Wolf Lodge,not found,,,,1
+Greek Freak,not found,,,,1
+Guam,not found,,,,1
+Guanghua Temple,not found,,,,1
+Guangju Zhai,not found,,,,1
+Guangming Bridge,not found,,,,1
+Guangyang District,not found,,,,1
+Gubei Watertown,not found,,,,1
+Guijie Street,not found,,,,1
+Gulou Noodles Takeout,not found,,,,1
+GuoShuHao,not found,,,,1
+Guyuan,not found,,,,1
+Hadian,not found,,,,1
+Haiti,not found,,,,1
+Haiyou Hotel,not found,,,,1
+Haiyun Cang,not found,,,,1
+Halal Snack Shop,not found,,,,1
+Hall of the Five Hundred Arhats,not found,,,,1
+Hanlin Academy,not found,,,,1
+Hengchang Ruiji,not found,,,,1
+Henjiu Yiqian,not found,,,,1
+Hepingmen Stn,not found,,,,1
+Heyi Gate,not found,,,,1
+Heyuan Park,not found,,,,1
+Hezhou Restaurant,not found,,,,1
+Hijaz,not found,,,,1
+Hongliu,not found,,,,1
+Hougmen Bridge,not found,,,,1
+Houhai Bar Street,not found,,,,1
+Houhai后海 lake,not found,,,,1
+Housahyu,not found,,,,1
+House of Knowledge,not found,,,,1
+House of Knowledge International Kindergarten,not found,,,,1
+House of Knowledge School,not found,,,,1
+Houshayu Market,not found,,,,1
+Houshayu Park,not found,,,,1
+Huamei School,not found,,,,1
+Huangyaguang Changcheng,not found,,,,1
+Huawai meat pie shop,not found,,,,1
+Huguang Guild Hall,not found,,,,1
+Huguang Huguang Theatre,not found,,,,1
+Huguosi Temple,not found,,,,1
+Hui Muslim cemetery,not found,,,,1
+Huimin,outside Beijing,23.1285929,113.2576214,"Huimin Primary School (Zhongshanwu Campus), Lianxin Road, Beijing, Yuexiu District, Guangzhou City, Guangdong, 510030, China",1
+Huoyin,not found,,,,1
+Huoying Metro Station,not found,,,,1
+Hutong section,not found,,,,1
+Hyde Academy,not found,,,,1
+IMAX theater,not found,,,,1
+Ili,not found,,,,1
+Imperial City walls,not found,,,,1
+Incheon,not found,,,,1
+Indian Food House,not found,,,,1
+Inner Left Districts 1 through 4,not found,,,,1
+Inner Right Districts 1 through 4,not found,,,,1
+International Exchange College,not found,,,,1
+Jade Garden,not found,,,,1
+Japanese Bento Box,not found,,,,1
+Jazz-ya,not found,,,,1
+Jiagedaqi,not found,,,,1
+Jianxin Zhai,not found,,,,1
+Jiaolou,not found,,,,1
+Jicheng,not found,,,,1
+Jingjue Temple,not found,,,,1
+Jining,not found,,,,1
+Jinling Yingtian Prefecture,not found,,,,1
+Jinshan Park,not found,,,,1
+Jinshifang Street Mosque,not found,,,,1
+Jiulongshan Heshenghui,not found,,,,1
+Jizhou,not found,,,,1
+Johnny Rockets,not found,,,,1
+Jordan,foreign place (matched an embassy),39.9441589,116.4529989,"Embassy of Jordan, Sanlitun East 6th Street, Sanlitun Subdistrict, Chaoyang District, Beijing, 100125, China",1
+Ju Ma Amusement Park,not found,,,,1
+Juer Hutong,not found,,,,1
+Juesheng Temple,not found,,,,1
+K-12,resolved to whole city,39.9057136,116.3912972,"Beijing, China",1
+KTV booth,not found,,,,1
+KTVs,not found,,,,1
+Kaiyizhai,not found,,,,1
+Kakak Halal Meat Shop,not found,,,,1
+Karmen Spanish Restaurant,not found,,,,1
+Kazakhstan,foreign place (matched an embassy),39.9441681,116.4518034,"Embassy of Kazakhstan, Sanlitun East 6th Street, Sanlitun Subdistrict, Chaoyang District, Beijing, 100125, China",1
+Kenya,foreign place (matched an embassy),39.9426209,116.4457556,"Embassy of Kenya, Santilun West Sixth Street, Sanlitun Subdistrict, Chaoyang District, Beijing, 100027, China",1
+Ketchikan,not found,,,,1
+Khanbali,not found,,,,1
+Korean pork belly BBQ place,not found,,,,1
+Korean store,not found,,,,1
+Korean students,not found,,,,1
+Kowloon,not found,,,,1
+Kuancheng,not found,,,,1
+Kyiv,not found,,,,1
+Ladies' Street,not found,,,,1
+Lahore,not found,,,,1
+Langfang ( Hebei ),not found,,,,1
+Lao Jin Ji Fried Snacks,not found,,,,1
+Hong Bin Lau,not found,,,,1
+Las Vegas,not found,,,,1
+LeSports Center,not found,,,,1
+Leling,not found,,,,1
+Central Park,not found,,,excluded from KDE,1
+Liangguang Road,not found,,,,1
+Liangmahe,not found,,,,1
+Liangmaqiao metro station,not found,,,,1
+Liaoyang,not found,,,,1
+Dongzhimen Mosque,not found,,,,1
+Lidu area,not found,,,,1
+Liechtenstein,not found,,,,1
+Kuala Lumpur,not found,,,,1
+Lindong,not found,,,,1
+Lingguang Temple of Badachu,not found,,,,1
+Lingyue Temple,not found,,,,1
+Linxia,not found,,,,1
+Lisbon,not found,,,,1
+Liulichang Ancient Cultural Street,not found,,,,1
+Liulihe Town,not found,,,,1
+Meituan,not found,,,,1
+Lizheng Gate,not found,,,,1
+Llama Temple,not found,,,,1
+Locomotive Square,not found,,,,1
+Long Distance Bus Stations,not found,,,,1
+Longqing,not found,,,,1
+Longtan Lake,not found,,,,1
+North Cathedral,not found,,,,1
+Longxianghui Takeout,not found,,,,1
+Longyan Tea Shop,not found,,,,1
+Lotus Pool Park,not found,,,,1
+Lu City,outside Beijing,23.1284072,113.2607221,"Industrial and Commercial Bank of China, 70, Zhongshan 5th Road, Beijing, Yuexiu District, Guangzhou City, Guangdong, 510030, China",1
+Ox Street,not found,,,,1
+Luhe Middle School,not found,,,,1
+Place,not found,,,,1
+Wangjing area,not found,,,,1
+Xizhimen Church,not found,,,,1
+Xuanwumen Church,not found,,,,1
+Madrid,not found,,,,1
+Mahmuti,not found,,,,1
+Mai Lian Shiguang,not found,,,,1
+Malacca Legend,not found,,,,1
+Manchuria,not found,,,,1
+Mancoffee,not found,,,,1
+Manila,not found,,,,1
+Mannelkepis statue,not found,,,,1
+Manzhouli,not found,,,,1
+Manzhouli City,not found,,,,1
+city,not found,,,excluded from KDE,1
+MasterCard Center at Wukesong,not found,,,,1
+#1 school for labor and industrial relations,not found,,,,1
+Mei Lanfang Grand Theatre,not found,,,,1
+Mei Zui Tang,outside Beijing,29.6625335,91.0829599,"CMGD COFFE, 188号, West Beijing Road, 加措社区, Gündêling Subdistrict, Chengguan District, Lhasa, Xizang, 850000, China",1
+Mentoucheng area,not found,,,,1
+1 August Film Studios,not found,,,,1
+1 East Chang An Avenue,not found,,,,1
+Metro Nanluoguxiang,not found,,,,1
+1 Jiu Dao Wan Zhong Xiang Hutong,not found,,,,1
+Metro stop,not found,,,,1
+10 Shique Hutong,not found,,,,1
+Ming Dynasty City Wall Site Park,not found,,,,1
+Ministry of Rites,not found,,,,1
+13th-century pagoda,not found,,,,1
+14th watch tower,not found,,,,1
+Miyun Kunanchun Folk Restaurant,not found,,,,1
+57 East Canal Street,not found,,,,1
+Miyun North Station,not found,,,,1
+Miyun North railway station,not found,,,,1
+Moti Mahal,not found,,,,1
+Mount Haitou,not found,,,,1
+Mount Miaofeng,not found,,,,1
+Mozambique,not found,,,,1
+Mrs. Shan's Green Cow Café,not found,,,,1
+Mudanyuan Branch,not found,,,,1
+6th watch tower,not found,,,,1
+Mughals,not found,,,,1
+7/11 store,not found,,,,1
+Mumbai,not found,,,,1
+Muslim Ya Erliji Restaurant,not found,,,,1
+Muxiyuan Long Distance Bus Station,not found,,,,1
+NCPA,not found,,,,1
+NUO Hotel Building,not found,,,,1
+Nan Culture Exhibition Hall,not found,,,,1
+Nanjing City,outside Beijing,32.0616702,118.7901099,"Nanjing Paleontological Museum, 39, East Beijing Road, Xuanwumen, Xuanwu District, Nanjing City, Jiangsu, 210008, China",1
+Nanking,not found,,,,1
+798 East Street,not found,,,,1
+Nanmen Cang,not found,,,,1
+Academy of Military Science,not found,,,,1
+Nantang Cathedral,not found,,,,1
+Nanxin Cang,not found,,,,1
+Nanxincang Cultural District,not found,,,,1
+Nanxincang Leisure and Culture District,not found,,,,1
+African country,not found,,,,1
+Nestorian Christian church,not found,,,,1
+Altar of Heaven and Earth (Tiantan),not found,,,,1
+America and Europe,not found,,,,1
+New World Underground Supermarket,not found,,,,1
+New World at Chongwenmen,not found,,,,1
+New York City,not found,,,,1
+New York Pizza,not found,,,,1
+New Zealand,foreign place (matched an embassy),39.9141482,116.4425117,"Embassy of New Zealand, 1, Ritan Dongertiao, Chaowai Subdistrict, Chaoyang District, Beijing, 100600, China",1
+Nine Road Pizzeria,not found,,,,1
+Nine-Faced Painting Mountain,not found,,,,1
+Niujie neighborhood,not found,,,,1
+Amsterdam,not found,,,,1
+North Cathedral at Xishiku,not found,,,,1
+Laomao Mountain,not found,,,,1
+Annei Street,not found,,,,1
+Argentina,foreign place (matched an embassy),39.9428329,116.450037,"Embassy of the Republic of Argentina, Sanlitun East 5th Street, Sanlitun Subdistrict, Chaoyang District, Beijing, 100027, China",1
+Arrow Tower,not found,,,,1
+Atlanta,not found,,,,1
+"Austin, Texas",not found,,,,1
+BWYA,not found,,,,1
+Olympic Water Park,not found,,,,1
+Ba,resolved to whole city,39.9057136,116.3912972,"Beijing, China",1
+Orchard,not found,,,,1
+Oriental Pioneer Theater,not found,,,,1
+Oslo,not found,,,,1
+Oumeihui,not found,,,,1
+Badaling section,not found,,,,1
+Oxford,not found,,,,1
+Oxford Street,not found,,,,1
+Bahá'í Temple,not found,,,,1
+PF Changs,not found,,,,1
+Pagoda of Tianning Temple,not found,,,,1
+Bai Zuan,not found,,,,1
+Baihuashu Chu Hutong,not found,,,,1
+Baihuashu Shenhu Hutong,not found,,,,1
+Palestine,foreign place (matched an embassy),39.9362367,116.4546208,"Embassy of Palestina, Sanlitun Dongsanjie, Sanlitun, Sanlitun Subdistrict, Chaoyang District, Beijing, 100600, China",1
+Panda Express,not found,,,,1
+Pass By Bar,not found,,,,1
+Peking Union College of Medicine,not found,,,,1
+Peninsula Beijing Hotel,not found,,,,1
+Philippines,foreign place (matched an embassy),39.9111554,116.4335718,"Embassy of the Republic of the Philippines, Guanghua Road, Chaowai Subdistrict, Chaoyang District, Beijing, 100721, China",1
+Pianyi Fang,not found,,,,1
+Bairong Shopping Complex,not found,,,,1
+Baitasi stupa,not found,,,,1
+Pingliang,not found,,,,1
+Baiyi Vegetarian,not found,,,,1
+Pingze Gate,not found,,,,1
+Pingzemen,not found,,,,1
+Baizhifang Bridge,not found,,,,1
+Bakeshop,not found,,,,1
+Portugal,foreign place (matched an embassy),39.9421648,116.4510048,"Embassy of Portugal in Beijing, Sanlitun East 5th Street, Sanlitun Subdistrict, Chaoyang District, Beijing, 100027, China",1
+Prague,not found,,,,1
+Prince Gong's Mansion,not found,,,,1
+Bali,not found,,,,1
+Puerto Rico,not found,,,,1
+Pull & Bear,not found,,,,1
+Pure Lotur,not found,,,,1
+Pure Lotus,not found,,,,1
+Pyongyang,not found,,,,1
+QMex,not found,,,,1
+Qianhai Hutong,not found,,,,1
+Qianmen Arrow Tower,not found,,,,1
+Baodu Xiaobai Mao,not found,,,,1
+Qianmen Dajie Pedestrian Street,not found,,,,1
+Qianmen Gate,not found,,,,1
+Qianmen Mosque,not found,,,,1
+Qianmen Shao Zhu Hutong,not found,,,,1
+Baojian bar,not found,,,,1
+Bayi Laoyou,not found,,,,1
+Bayi Laoyou Gonti branch,not found,,,,1
+Qiaozhuang East railway station,not found,,,,1
+Qihua Gate,not found,,,,1
+Beihei North,not found,,,,1
+Qingxiangge,not found,,,,1
+Qingyi Garden,not found,,,,1
+Beijing-Hangzhou,not found,,,,1
+Beijing-Shenyang,outside Beijing,23.2361245,113.4505189,"围墩高架桥, Beijing-Hong Kong-Macao Expressway, Changling, Huangpu District, Guangzhou City, Guangdong, 510091, China",1
+Qixing E Street,not found,,,,1
+Beijing-Tianjin-Shijiazhuang,not found,,,,1
+"Raleigh, NC",not found,,,,1
+Ramo,not found,,,,1
+Red Square Pizza,not found,,,,1
+Beijing-Zhangjiakou,outside Beijing,40.2710042,115.928393,"Great Wall of China, 黄台子长城1段墙体, Liucun, Huailai County, Zhangjiakou, Hebei, China",1
+Redfort,not found,,,,1
+Redfort Indian restaurant,not found,,,,1
+Beijing-ism,not found,,,,1
+Republican China,not found,,,,1
+Residence of Soong Ching-ling,not found,,,,1
+Beirut,not found,,,,1
+Ritz-Carlton Resort,not found,,,,1
+Bergen,not found,,,,1
+Best Shop for Groceries,not found,,,,1
+Bijia Mountain,not found,,,,1
+Runqiyuan Tea House,not found,,,,1
+Binzhou,not found,,,,1
+Russian,foreign place (matched an embassy),39.946337,116.4243165,"Russian Embassy Compound, 4, North Dongzhimen Middle Street, 北新仓社区, Beixinqiao Subdistrict, 首都功能核心区, Dongcheng District, Beijing, 100600, China",1
+Ruzhou,not found,,,,1
+Sacrificial Site,not found,,,,1
+Sandaochuan,not found,,,,1
+Birmingham,not found,,,,1
+Black Lane,not found,,,,1
+Sanlitun Taiko lee,not found,,,,1
+Sanlitun neighborhood,not found,,,,1
+Bodhi Vegetarian,not found,,,,1
+Booth's Cake,not found,,,,1
+Sanyuanqiao Station,not found,,,,1
+Saveurs de Coree,not found,,,,1
+Schindler's Tankstelle,not found,,,,1
+School of Labor and Human Resources,not found,,,,1
+School of Life Science,not found,,,,1
+Schools,not found,,,,1
+Scotland,not found,,,,1
+Second Embassy District,not found,,,,1
+Boshan,not found,,,,1
+Seven-Star Stone,not found,,,,1
+Brazil,foreign place (matched an embassy),39.9124166,116.4309751,"Embassy of Brazil, 27, Guanghua Road, Chaowai Subdistrict, Chaoyang District, Beijing, 100600, China",1
+Bridge Cafe,not found,,,,1
+Shahe Higher Education Park,not found,,,,1
+Bridge Café,not found,,,,1
+Brisbane,not found,,,,1
+Shanghai School,outside Beijing,31.2326792,121.4531119,"Shanghai Aiguo School, West Beijing Road, Zhangjiazhai, Wangjiashe, Shimen Erlu, Jing'an District, Shanghai, 200431, China",1
+Shangjing,not found,,,,1
+Britain,not found,,,,1
+Brittany,not found,,,,1
+Shaojiu Hutong,not found,,,,1
+Buddhist monasteries,not found,,,,1
+Shengyin Temple,not found,,,,1
+Shenmu,not found,,,,1
+Buddhist temples and monasteries,not found,,,,1
+Shichaihai park,not found,,,,1
+Shidu Scenic Area,not found,,,,1
+Shidu Town,not found,,,,1
+Shifang Pujue Temple,not found,,,,1
+Bureau of Sacred Music,not found,,,,1
+Cafés,not found,,,,1
+Shizuishan,not found,,,,1
+Shopping Centres,not found,,,,1
+Cairo,not found,,,,1
+Caishikou Stn,not found,,,,1
+Shuncheng Gate,not found,,,,1
+Sichuan province,not found,,,,1
+Caochangdi Art District,not found,,,,1
+Sinology Institute,not found,,,,1
+CapitaLand Boutique,not found,,,,1
+Smith College,not found,,,,1
+South Africa,foreign place (matched an embassy),39.9405412,116.451847,"Embassy of South Africa, Sanlitun East Street, Sanlitun, Sanlitun Subdistrict, Chaoyang District, Beijing, 100027, China",1
+Capital Arena,not found,,,,1
+Capitol Airport,not found,,,,1
+Southwest Associated University,not found,,,,1
+Chaha'er Street,not found,,,,1
+Spain,foreign place (matched an embassy),39.9408531,116.4484675,"Embassy of Spain, 三里屯西五街, Sanlitun Subdistrict, Chaoyang District, Beijing, 100027, China",1
+Spring Scenery Park,not found,,,,1
+St. Joseph's (DongTang),not found,,,,1
+Starlight Salon at Euro plaza,not found,,,,1
+States,foreign place (matched an embassy),39.9531638,116.4601918,"Embassy of the United States of America, 55, 安家楼路, Maizidian, Chaoyang District, Beijing, 100600, China",1
+Stone Man Peak,not found,,,,1
+Stone Within a Stone,not found,,,,1
+Changbai Mountains,not found,,,,1
+Changling Mausoleum,not found,,,,1
+Suwon,not found,,,,1
+Suzie Wong,not found,,,,1
+Switzerland,foreign place (matched an embassy),39.9431247,116.4534327,"Embassy of Switzerland, Sanlitun East 6th Street, Sanlitun Subdistrict, Chaoyang District, Beijing, 100125, China",1
+Syrian pastry shop,not found,,,,1
+Table Mountain,not found,,,,1
+Changping Higher Education Park,not found,,,,1
+Taihang Mountains,not found,,,,1
+Taikoo Lee,not found,,,,1
+Taipei,not found,,,,1
+Taisui's statue,not found,,,,1
+Taiye Pond,not found,,,,1
+Taiyro,not found,,,,1
+Changying Dazhang,not found,,,,1
+Changying Niuniu Market,not found,,,,1
+Changying Three Brothers,not found,,,,1
+Temple of Agriculture,not found,,,,1
+Temple of Earth (Ditan),not found,,,,1
+Temple of the Moon (Yuetan),not found,,,,1
+Temple of the Sun (Ritan),not found,,,,1
+Tenrenfu tea houses,not found,,,,1
+Third Embassy District,not found,,,,1
+Thirteen Ming Tombs,not found,,,,1
+Three Mountains and Five Gardens,not found,,,,1
+Tianamen West,not found,,,,1
+Cherry Alley,not found,,,,1
+Tianchang Temple,not found,,,,1
+Tianchi Lake,not found,,,,1
+Tiandi Theatre,not found,,,,1
+Tianjin city,not found,,,,1
+Tianmi Bakery,not found,,,,1
+Tianning Pagoda,not found,,,,1
+Chicheng,not found,,,,1
+Chidao Yakiniku,not found,,,,1
+Tianshou Mountain,not found,,,,1
+Tiantan East Gate Station,not found,,,,1
+Tiantandongmen Stn,not found,,,,1
+Tibetan Buddhist Temple,not found,,,,1
+Tieling,outside Beijing,42.2828499,123.8731623,"Tieling Service Area, Beijing-Harbin Expressway, Longshan, Yinzhou District, Tieling City, Liaoning, China",1
+"China Agricultural University, Minzu University of China",not found,,,,1
+Tongliao,not found,,,,1
+China Central Academy of Fine Arts,not found,,,,1
+Tongzhou Canal Park,not found,,,,1
+China Philharmonic,not found,,,,1
+China Youth University for Political Sciences,not found,,,,1
+Tower 3B,not found,,,,1
+Tsinghua office,not found,,,,1
+Tucheng,not found,,,,1
+Twenty-Eight Scenic Spots,not found,,,,1
+U.K,not found,,,,1
+China proper,not found,,,,1
+Chinese nation,not found,,,,1
+Ukraine,foreign place (matched an embassy),39.9441364,116.4508736,"Embassy of Ukraine, Sanlitun East 6th Street, Sanlitun Subdistrict, Chaoyang District, Beijing, 100125, China",1
+Chongren Gate,not found,,,,1
+Universities,not found,,,,1
+University of Chicago,not found,,,,1
+University of Colorado,not found,,,,1
+Croatia,not found,,,,1
+University of Puerto Rico,not found,,,,1
+University of the Chinese Academy of Sciences,not found,,,,1
+Cuiwei Pavilion,not found,,,,1
+Usyd,not found,,,,1
+Vajra Throne Pagoda,not found,,,,1
+Vajra Throne of Zhenjue Temple,not found,,,,1
+Vancouver,not found,,,,1
+Vics,not found,,,,1
+Cut Restaurant,not found,,,,1
+Shangdao Coffee,not found,,,,1
+Wangfujing Department Store,not found,,,,1
+Wanning Bridge,not found,,,,1
+DD Mart,not found,,,,1
+Warsaw,not found,,,,1
+Watchtower Lamps,not found,,,,1
+Weihai,not found,,,,1
+Weixian,not found,,,,1
+Wenming Gate,not found,,,,1
+West Tucheng Road,not found,,,,1
+Western Mahua Beef Noodle,not found,,,,1
+Da Changying Restaurant,not found,,,,1
+Western style cafe,not found,,,,1
+Dahongmen wholesale market,not found,,,,1
+Workers' Stadium and Workers' Arena,not found,,,,1
+Wright Room,not found,,,,1
+Wudaokou area,not found,,,,1
+Dahui Temple,not found,,,,1
+Wukesong Gymnasium,not found,,,,1
+Wusi Avenue,not found,,,,1
+Xiangshui Lake,not found,,,,1
+Xianhui Supermarket,not found,,,,1
+Xiaoxi Mountain,not found,,,,1
+Xicheng Dist,"district (large area, no point)",39.9108672,116.3599221,"Xicheng District, Beijing, 100032, China",1
+Xidan Commercial Street,not found,,,,1
+Daidu,not found,,,,1
+Xihongmen Huiju Shopping Center,not found,,,,1
+Xihuang Temple,not found,,,,1
+Damascus,not found,,,,1
+Xilin,not found,,,,1
+Xingjing,not found,,,,1
+Dandong,not found,,,,1
+Xingyuan Dadu,not found,,,,1
+Daohuwoshan Mountain,not found,,,,1
+Xining,not found,,,,1
+Daokou Financial College,not found,,,,1
+Xinjiekou Musical Instrument Street,not found,,,,1
+Xinjieku,not found,,,,1
+Xinyuezhai,not found,,,,1
+Xiong'an New Area,not found,,,,1
+Xisi Beijie,not found,,,,1
+Xitang,not found,,,,1
+Xizhimen subway station,not found,,,,1
+Xuzhou,not found,,,,1
+Xuǎnyíng,not found,,,,1
+Yangjinglong Vegetarian,not found,,,,1
+Yangshan Hill,not found,,,,1
+Dashanzi area,not found,,,,1
+Datonglu Dong,not found,,,,1
+Yanlanlou Takeout,not found,,,,1
+Yanle Hutong,not found,,,,1
+Datun Road East,not found,,,,1
+Datunludong,not found,,,,1
+Dave's studio,not found,,,,1
+Yantai,not found,,,,1
+Yaojiayuan Subway Station,not found,,,,1
+Yazi Bridge,not found,,,,1
+Decathalon,not found,,,,1
+Yijinzhai,not found,,,,1
+Deshengmen Arrow Tower,not found,,,,1
+Detroiter,not found,,,,1
+DiDi's Market,not found,,,,1
+Yingxian,not found,,,,1
+Dintaifung,not found,,,,1
+Yiwu,not found,,,,1
+Yixuan Dumpling Restaurant,not found,,,,1
+Yongdingmen Gate,not found,,,,1
+Yonghegong Inner Street,not found,,,,1
+Doko Bar,not found,,,,1
+Dominican Republic,not found,,,,1
+Dong'anmen Avenue,not found,,,,1
+Donghu Port,not found,,,,1
+Dongjiao Minxiang,not found,,,,1
+Youzhou City,not found,,,,1
+Yuan Dynasty Wall Bar Street,not found,,,,1
+Donglaishun,not found,,,,1
+Yuanping,not found,,,,1
+YueTan Gymnasium,not found,,,,1
+Yuxian,not found,,,,1
+Dongling Mountain,not found,,,,1
+Zashuguan,not found,,,,1
+Dongmao,not found,,,,1
+Zhangji,not found,,,,1
+Dongmen Cang,not found,,,,1
+Zhaogongkou Passenger Terminal,not found,,,,1
+Zhaomiao Temple,not found,,,,1
+Zhaoxian Pagoda,not found,,,,1
+ZhazhaBistro,not found,,,,1
+Dongshisiti Street,not found,,,,1
+Zhengding Airport station,not found,,,,1
+Dongsi Fourth Street,not found,,,,1
+Zhengyuan Mosque,not found,,,,1
+Dongsishitiao Stn,not found,,,,1
+Dongtang,not found,,,,1
+Dongzhimen South Street,not found,,,,1
+Dongzhimen area,not found,,,,1
+Dongzhimen metro,not found,,,,1
+Zhonghua Gate,not found,,,,1
+Zhonghuamen,not found,,,,1
+Zhongshan Music Hall,not found,,,,1
+Dormition of the Most Holy Theotokos Church,not found,,,,1
+Zhuozhou,not found,,,,1
+Ziguangyuan,not found,,,,1
+Zixin Road,not found,,,,1
+host country,not found,,,,1
+southern China,outside Beijing,23.1343734,113.2592511,"Southern Gate Tower, Dongfeng Middle Road, Hongqiao, Yuexiu District, Guangzhou City, Guangdong, 510030, China",1
+underground point P1,not found,,,,1

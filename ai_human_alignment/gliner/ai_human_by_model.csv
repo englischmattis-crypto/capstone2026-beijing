@@ -1,0 +1,6 @@
+,Jaccard places,Jaccard entities,Cosine (full text)
+Claude,0.021,0.009,0.503
+GPT-5.5,0.021,0.006,0.501
+Gemini,0.013,0.004,0.505
+Mistral,0.014,0.006,0.502
+Sonar,0.023,0.007,0.511

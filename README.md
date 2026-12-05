@@ -26,6 +26,8 @@ LLM-generated vs. human-written descriptions of **Beijing, China** from 16 persp
 | `spatial_signature/` | Geocoding cache, manual corrections (`geocode_manual.csv`), aliases, Beijing boundary; results per method in `gliner/` (extractions, geocoded places, KDE maps, metrics) |
 | `beijing_semantic_signature.ipynb` | Jaccard (places, entities) and cosine similarity of text-embedding-3-large embeddings: stability, cross-perspective, cross-configuration |
 | `semantic_signature/` | Entity whitelist, embeddings (`text3_embeddings.npy` + metadata), results in `gliner/` (CSVs in the lecturers' format, heatmaps) |
+| `beijing_ai_human_alignment.ipynb` | AI–human alignment: Jaccard (places, entities) and cosine between the LLM descriptions and the 118 human texts (cross-configuration, cross-perspective), plus human–human |
+| `ai_human_alignment/` | Results of the alignment notebook (CSVs, heatmaps); human embeddings in `semantic_signature/text3_embeddings_human.npy` |
 | `presentations/` | Progress presentations (17 Nov spatial signature, 1 Dec semantic signature) |
 
 **Main columns**
@@ -53,7 +55,7 @@ LLM-generated vs. human-written descriptions of **Beijing, China** from 16 persp
    embeddings, aggregated as in the lecturers' base code (mean over all description pairs).
 
 **Run order:** `beijing_human_data_collection.ipynb` → `beijing_perspectives_iteration.ipynb` →
-`beijing_preprocessing.ipynb` → `beijing_spatial_signature.ipynb` → `beijing_semantic_signature.ipynb`
+`beijing_preprocessing.ipynb` → `beijing_spatial_signature.ipynb` → `beijing_semantic_signature.ipynb` → `beijing_ai_human_alignment.ipynb`
 
 ## Requirements
 

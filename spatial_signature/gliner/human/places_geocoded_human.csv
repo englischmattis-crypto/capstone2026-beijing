@@ -1,0 +1,1441 @@
+place,lat,lon,display_name,osm_class,osm_type,addresstype,source,in_beijing,check
+798 Art District,39.9828103,116.4904841,"798 Art District, 797 Road, 王爷坟, Jiuxianqiao, Chaoyang District, Beijing, 100015, China",tourism,attraction,tourism,nominatim,True,
+Beihai Park,39.9264023,116.3824632,"Beihai Park, 首都功能核心区, Xicheng District, Beijing, 100032, China",leisure,park,park,nominatim,True,
+Beixinqiao,39.9393851,116.4108894,"Beixinqiao, Dongzhimen Inner Street, 九道湾社区, Beixinqiao Subdistrict, 首都功能核心区, Dongcheng District, Beijing, 100010, China",railway,station,railway,nominatim,True,
+Central Business District,39.9095275,116.4579578,"Beijing Central Business District, Jianwai Subdistrict, Chaoyang District, Beijing, China",landuse,commercial,commercial,nominatim,True,
+Chaoyang,39.9204498,116.4369109,"Chaoyang District, Beijing, China",boundary,administrative,city,nominatim,False,"district (large area, no point)"
+Chaoyang District,39.9204498,116.4369109,"Chaoyang District, Beijing, China",boundary,administrative,city,nominatim,False,"district (large area, no point)"
+Chaoyang Park,39.9444184,116.4759482,"Chaoyang Park, Maizidian, Chaoyang District, Beijing, China",leisure,park,park,nominatim,True,
+Chaoyangmen,39.9230647,116.4279504,"Chaoyangmen, 2nd. Ring Road, 豆瓣社区, Dongsi Subdistrict, 首都功能核心区, Dongcheng District, Beijing, 100010, China",railway,station,railway,nominatim,True,
+Ditan Park,39.9531184,116.4089225,"Temple of Earth Park, 首都功能核心区, Dongcheng District, Beijing, 100010, China",leisure,park,park,nominatim,True,
+Dongcheng,39.9269012,116.4100395,"Dongcheng District, Beijing, 100010, China",boundary,administrative,city,nominatim,False,"district (large area, no point)"
+Dongcheng District,39.9269012,116.4100395,"Dongcheng District, Beijing, 100010, China",boundary,administrative,city,nominatim,False,"district (large area, no point)"
+Dongsi,39.9292472,116.4177314,"Dongsi Subdistrict, 首都功能核心区, Dongcheng District, Beijing, 100010, China",boundary,administrative,suburb,nominatim,True,
+Dongzhimen,39.9400378,116.4294829,"Dongzhimen, Dongzhimen Outer Street, Dongzhimen District, Dongzhimen Subdistrict, 首都功能核心区, Dongcheng District, Beijing, 100010, China",railway,station,railway,nominatim,True,
+Fangjia Hutong,39.9434,116.4108,check on map,,,,"manual: approximate (Claude, from known location)",True,
+Forbidden City,39.9172757,116.3907694,"Forbidden City, 首都功能核心区, Dongcheng District, Beijing, 100010, China",boundary,historic,historic,nominatim,True,
+Fragrant Hills,39.9927971,116.1984344,"Fragrant Hills, Xiangshan Road, 一棵松, Nanying, Xiangshan, Haidian District, Beijing, 100094, China",railway,station,railway,nominatim,True,
+Great Wall,40.3808564,116.0058917,"Great Wall of China, （非成熟路线）, Dayushu, Yanqing District, Beijing, China",military,cordon,military,nominatim,True,
+Gulou,39.9405,116.3955,check on map,boundary,administrative,suburb,manual: approximate (Claude): Drum Tower area; Nominatim matched Gulou in Miyun,True,
+Guomao,39.9070164,116.4556474,"Guomao, East 3rd Ring Road, Beijing Central Business District, Jianwai Subdistrict, Chaoyang District, Beijing, 100022, China",railway,station,railway,nominatim,True,
+Haidian,39.9580718,116.292405,"Haidian District, Beijing, China",boundary,administrative,city,nominatim,False,"district (large area, no point)"
+Haidian District,39.9580718,116.292405,"Haidian District, Beijing, China",boundary,administrative,city,nominatim,False,"district (large area, no point)"
+Haidianhuangzhuang,39.9758,116.3175,check on map,,,,"manual: approximate (Claude, from known location)",True,
+Hall of Prayer for Good Harvests,39.8822465,116.4066228,"Hall of Prayer for Good Harvests, Danbi Bridge, 昭亨社区, Tiantan Subdistrict, 首都功能核心区, Dongcheng District, Beijing, 100010, China",building,yes,building,nominatim,True,
+Houhai,39.9407788,116.3796542,"Houhai Lake, 首都功能核心区, Xicheng District, Beijing, 100032, China",water,lake,lake,nominatim,True,
+Jingshan Park,39.9244589,116.3903973,"Jingshan Park, 首都功能核心区, Xicheng District, Beijing, 100032, China",leisure,park,park,nominatim,True,
+Kunming Lake,39.994437,116.2679808,"Kunming Lake, 青龙桥街道, Haidian District, Beijing, China",water,lake,lake,nominatim,True,
+Lama Temple,39.9455793,116.4110049,"Lama Temple, Yonghegong Street, 国子监社区, Beixinqiao Subdistrict, 首都功能核心区, Dongcheng District, Beijing, 100010, China",amenity,place_of_worship,amenity,nominatim,True,
+Lanzhou,,,excluded from KDE,amenity,restaurant,amenity,manual: not a place in Beijing (city in Gansu; Nominatim matched a noodle restaurant),False,not found
+Longevity Hill,39.9983428,116.2691606,"Longevity Hill, Beijing, 100091, China",natural,peak,peak,nominatim,True,
+Nanluoguxiang,39.9357674,116.3969002,"South Luogu Alley, Nanluoguxiang Lane, Jiaodaokou Subdistrict, 首都功能核心区, Dongcheng District, Beijing, 100010, China",highway,pedestrian,pedestrian,nominatim,True,
+Olympic Forest Park,40.0207203,116.3849388,"Olympic Forest Park, Chaoyang District, Beijing, China",leisure,park,park,nominatim,True,
+Ritan Park,39.9142121,116.4373806,"Ritan Park, 6号, Chaowai Subdistrict, Chaoyang District, Beijing, China",leisure,park,park,nominatim,True,
+Sanlitun,39.9362307,116.4408423,"Sanlitun Subdistrict, Chaoyang District, Beijing, China",boundary,administrative,suburb,nominatim,True,
+Sanyuanqiao,39.9600385,116.4508247,"Sanyuanqiao, Jingmi Road, Zuojiazhuang, Chaoyang District, Beijing, 100016, China",railway,stop,railway,nominatim,True,
+Shichahai,39.9359528,116.3900647,"Shichahai, Outer Di'anmen Street, Shichahai, Shichahai Subdistrict, 首都功能核心区, Dongcheng District, Beijing, 100032, China",railway,station,railway,nominatim,True,
+Shunyi,40.1487504,116.6538745,"Shunyi District, Beijing, China",boundary,administrative,city,nominatim,False,"district (large area, no point)"
+Taikoo Li Sanlitun,39.9335514,116.4481984,"Taikoo Li Sanlitun South, Sanlitun Subdistrict, Chaoyang District, Beijing, China",landuse,retail,retail,nominatim,True,
+Temple of Heaven,39.8799066,116.4028716,"Temple of Heaven, 首都功能核心区, Dongcheng District, Beijing, 100010, China",place,plot,plot,nominatim,True,
+Tiananmen Square,39.9027218,116.3914409,"Tian'anmen Square, 正义路社区, Donghuamen Subdistrict, 首都功能核心区, Dongcheng District, Beijing, 100010, China",place,square,square,nominatim,True,
+Tuanjiehu,39.9322013,116.4556066,"Tuanjiehu, East 3rd Ring Road, Tuanjiehu, Chaoyang District, Beijing, 100600, China",railway,station,railway,nominatim,True,
+Wangfujing,39.9069496,116.4052789,"Wangfujing, Wangfujing Street, 台基厂社区, Donghuamen Subdistrict, 首都功能核心区, Dongcheng District, Beijing, 100010, China",railway,station,railway,nominatim,True,
+Wangjing,40.0196291,116.4731851,"Wangjing, 来广营东路, 善各庄, Cuigezhuang, Chaoyang District, Beijing, 100102, China",railway,station,railway,nominatim,True,
+Wudaokou,39.9918957,116.333089,"Wudaokou, Xueyuanlu Subdistrict, Haidian District, Beijing, 100190, China",place,neighbourhood,neighbourhood,nominatim,True,
+Wudaoying Hutong,39.948,116.4085,check on map,,,,"manual: approximate (Claude, from known location)",True,
+Xicheng,39.9108672,116.3599221,"Xicheng District, Beijing, 100032, China",boundary,administrative,city,nominatim,False,"district (large area, no point)"
+Xidan,39.9057386,116.3682035,"Xidan, West Chang'an Street, 钟声社区, Xichang'anjie Subdistrict, 首都功能核心区, Xicheng District, Beijing, 100032, China",railway,station,railway,nominatim,True,
+Xizhimen,39.9459061,116.3461866,"Beijingbei, Jiaotong University Road, Beixiaguan, Haidian District, Beijing, 100082, China",railway,station,railway,nominatim,True,
+Yonghegong Lama Temple,39.9455793,116.4110049,"Lama Temple, Yonghegong Street, 国子监社区, Beixinqiao Subdistrict, 首都功能核心区, Dongcheng District, Beijing, 100010, China",amenity,place_of_worship,amenity,nominatim,True,
+Zhongguancun,39.9826574,116.3103787,"Zhongguancun, Zhongguancun Main Street, 中关村核心区, 海淀路社区, Haidian, Haidian District, Beijing, 100086, China",railway,station,railway,nominatim,True,
+Andingmen,39.9476674,116.4020676,"Andingmen, 2nd. Ring Road, 北锣鼓巷社区, Andingmen Subdistrict, 首都功能核心区, Dongcheng District, Beijing, 100010, China",railway,station,railway,nominatim,True,
+April Gourmet,39.934952,116.4390728,"April Gourmet, Xingfucun Middle Road, Sanlitun, Sanlitun Subdistrict, Chaoyang District, Beijing, 100600, China",shop,supermarket,shop,nominatim,True,
+Asia,39.9792073,116.4704768,"Bank of East Asia, Huajiadi Jie, 西八间房, Wangjing, Chaoyang District, Beijing, 101102, China",amenity,bank,amenity,nominatim,True,
+Badaling,40.36137,115.9718446,"Badaling, Yanqing District, Beijing, China",boundary,administrative,town,nominatim,True,
+Beihang,39.9809427,116.3409787,"Beihang University, 37, Xueyuan Road, Huayuanlu Subdistrict, Haidian District, Beijing, 100083, China",amenity,university,amenity,nominatim,True,
+Beijing Daxing International Airport,39.4973423,116.4123149,"Beijing Daxing International Airport, 66号, 今荣街, Yufa, Daxing District, Beijing, 102602, China",aeroway,aerodrome,aeroway,nominatim,True,
+Beijing Language and Culture University,39.9935676,116.3418055,"Beijing Language and Culture University, Chengfu Road, Wudaokou, Xueyuanlu Subdistrict, Haidian District, Beijing, 100083, China",amenity,university,amenity,nominatim,True,
+Beijing National Stadium,40.0160281,116.3713841,"National Speed Skating Oval, 速滑馆北路, 史家沟, Aoyuncun, Chaoyang District, Beijing, 100192, China",leisure,stadium,leisure,nominatim,True,
+Beijing Normal University,39.9597631,116.359724,"Beijing Normal University (BNU), 19, Xinjiekouwai Street, Desheng Subdistrict, Beitaipingzhuang, Haidian District, Beijing, 100875, China",amenity,university,amenity,nominatim,True,
+Beijing Railway Station,39.9022999,116.4209769,"Beijing Railway Station, 出租车通道, 苏州社区, Jianguomen Subdistrict, 首都功能核心区, Dongcheng District, Beijing, 100010, China",building,train_station,building,nominatim,True,
+Beijinger,39.9428246,116.4092692,"Beijinger Kitchen, 13, Fangjia Alley, 交北头条社区, Andingmen Subdistrict, 首都功能核心区, Dongcheng District, Beijing, 100010, China",amenity,school,amenity,nominatim,True,
+Beitang,39.9239291,116.3725269,"Beitang cathedral, Xishiku Street, Shichahai Subdistrict, 首都功能核心区, Xicheng District, Beijing, 100032, China",amenity,place_of_worship,amenity,nominatim,True,
+Bell and Drum Towers,39.9405,116.3955,check on map,,,,"manual: approximate (Claude, from known location)",True,
+Blue Harbor,39.9479334,116.4697374,"Solana Blue Harbor Mall, Maizidian, Chaoyang District, Beijing, China",landuse,retail,retail,nominatim,True,
+Bulgari Hotel,39.9464674,116.4515654,"Bulgari Hotel Beijing, 亮马桥风情水岸, Genesis Beijing, Zuojiazhuang, Chaoyang District, Beijing, 100125, China",tourism,hotel,tourism,nominatim,True,
+Caochangdi,39.9993732,116.5006567,"CaoChangDi, 南皋路, Cuigezhuang, Chaoyang District, Beijing, 100015, China",highway,bus_stop,highway,nominatim,True,
+Caoqiao,39.8460939,116.3424286,"Caoqiao, 镇国寺北路, Yuquanying, Fengtai District, Beijing, 100069, China",building,train_station,building,nominatim,True,
+Cathedral of the Immaculate Conception,39.8995127,116.3692129,"Cathedral of the Immaculate Conception Xianwumen, 宣武门东大街, 未英社区, Xichang'anjie Subdistrict, 首都功能核心区, Xicheng District, Beijing, 100032, China",amenity,place_of_worship,amenity,nominatim,True,
+Central Park,,,excluded from KDE,leisure,park,park,manual: not a place / wrong match,False,not found
+Chang'an Avenue,39.9481926,116.4038119,"安定门东场站, Andingmen East Avenue, 五道营社区, Andingmen Subdistrict, 首都功能核心区, Dongcheng District, Beijing, 100010, China",amenity,parking,amenity,nominatim,True,
+Changping,40.2196456,116.2250912,"Changping District, Beijing, China",boundary,administrative,city,nominatim,False,"district (large area, no point)"
+Changping District,40.2196456,116.2250912,"Changping District, Beijing, China",boundary,administrative,city,nominatim,False,"district (large area, no point)"
+Chaoyang area,39.9351035,116.4471871,"Chaoyang Area Health Clinic, 雅秀东路, Sanlitun, Sanlitun Subdistrict, Chaoyang District, Beijing, 100600, China",amenity,clinic,amenity,nominatim,True,
+Chengfu Road,39.9918381,116.3404942,"Chengfu Road, Wudaokou, Xueyuanlu Subdistrict, Haidian District, Beijing, 100083, China",highway,secondary,secondary,nominatim,True,
+Chinese,39.9099946,116.4110562,"Chinese Academy of Medical Sciences - Peking Union Medical College, 9, Dongdan Santiao, 王府井社区, Donghuamen Subdistrict, 首都功能核心区, Dongcheng District, Beijing, 100730, China",amenity,university,amenity,nominatim,True,
+Chongqing,39.9399677,116.4198412,"Chongqing Hotpot, 东直门北小街, 北新仓社区, Beixinqiao Subdistrict, 首都功能核心区, Dongcheng District, Beijing, 100010, China",amenity,restaurant,amenity,nominatim,True,
+Confucius Temple,39.9451172,116.4083122,"Beijing Temple of Confucius, Guozijian Street, 国子监社区, Andingmen Subdistrict, 首都功能核心区, Dongcheng District, Beijing, 100010, China",amenity,place_of_worship,amenity,nominatim,True,
+Dashilan,39.8915005,116.3869006,"Dashilanr Subdistrict, 首都功能核心区, Xicheng District, Beijing, 100032, China",boundary,administrative,suburb,nominatim,True,
+Daxing,39.725413,116.3354417,"Daxing District, Beijing, China",boundary,administrative,city,nominatim,False,"district (large area, no point)"
+Delhi,,,,,,,nominatim,False,not found
+Di'anmen,39.9314523,116.3787197,"Industrial and Commercial Bank of China, Di'anmen West Street, Shichahai, Shichahai Subdistrict, 首都功能核心区, Xicheng District, Beijing, 100032, China",amenity,bank,amenity,nominatim,True,
+DiDi,,,excluded from KDE,historic,citywalls,historic,manual: not a place / wrong match,False,not found
+Dongdan,39.9068579,116.412626,"Dongdan, Jianguomen Inner Avenue, 苏州社区, Jianguomen Subdistrict, 首都功能核心区, Dongcheng District, Beijing, 100010, China",railway,station,railway,nominatim,True,
+Dongsi Mosque,39.9218783,116.4107607,"Dongsi Mosque, No. 13, South Dongsi Street, 灯市口社区, Donghuamen Subdistrict, 首都功能核心区, Dongcheng District, Beijing, 100010, China",amenity,place_of_worship,amenity,nominatim,True,
+Dongsishitiao,39.9323665,116.4231827,"Dongsishitiao, 海运仓社区, Beixinqiao Subdistrict, 首都功能核心区, Dongcheng District, Beijing, 100010, China",highway,primary,primary,nominatim,True,
+Dongzhimen Mosque,,,,,,,nominatim,False,not found
+Dongzhimen Station,39.941652,116.4285738,"Dongzhimen, 东直门北大街, Dongzhimen District, Dongzhimen Subdistrict, 首都功能核心区, Dongcheng District, Beijing, 100010, China",railway,station,railway,nominatim,True,
+Drum Tower,39.9393176,116.3897454,"Drum Tower, Gulou East Street, 钟楼湾社区, Andingmen Subdistrict, 首都功能核心区, Dongcheng District, Beijing, 100010, China",man_made,tower,man_made,nominatim,True,
+Drum and Bell Towers,39.9405,116.3955,check on map,,,,"manual: approximate (Claude, from known location)",True,
+Dubai,,,,,,,nominatim,False,not found
+Embassy District,39.9531638,116.4601918,"Embassy of the United States of America, 55, 安家楼路, Maizidian, Chaoyang District, Beijing, 100600, China",office,diplomatic,office,nominatim,True,
+Fangshan,39.7467162,116.1370192,"Fangshan District, Beijing, China",boundary,administrative,city,nominatim,False,"district (large area, no point)"
+Fengtai,39.8571176,116.2804172,"Fengtai District, Beijing, China",boundary,administrative,city,nominatim,False,"district (large area, no point)"
+Financial Street,39.9145299,116.3553958,"Beijing Financial Street, Financial Street Subdistrict, 首都功能核心区, Xicheng District, Beijing, 100032, China",landuse,commercial,commercial,nominatim,True,
+Fuchengmen,39.9223101,116.3499722,"Fuchengmen, 阜成门桥, Zhanlanlu Subdistrict, 首都功能核心区, Xicheng District, Beijing, 100032, China",railway,stop,railway,nominatim,True,
+Ghost Street,39.9398848,116.4236883,"Ghost street, Inner Dongzhimen Street, 北新仓社区, Beixinqiao Subdistrict, 首都功能核心区, Dongcheng District, Beijing, 100010, China",tourism,attraction,tourism,nominatim,True,
+Great Hall of the People,39.9034621,116.3871486,"Great Hall of the People, The People's West Crossroad, 西交民巷社区, Xichang'anjie Subdistrict, 首都功能核心区, Xicheng District, Beijing, 100032, China",amenity,conference_centre,amenity,nominatim,True,
+Great Leap,39.9342217,116.3935303,"Great Leap brewing, Yu’er Alley, Nanluoguxiang Lane, Jiaodaokou Subdistrict, 首都功能核心区, Dongcheng District, Beijing, 100010, China",amenity,restaurant,amenity,nominatim,True,
+Guijie,39.9405,116.4255,check on map,,,,"manual: approximate (Claude, from known location)",True,
+Gulou East Street,39.9394462,116.3958602,"Gulou East Street, 钟楼湾社区, Andingmen Subdistrict, 首都功能核心区, Dongcheng District, Beijing, 100010, China",highway,secondary,secondary,nominatim,True,
+Guozijian,39.9458544,116.4069724,"Imperial College, Wudaoying Alley, 五道营社区, Andingmen Subdistrict, 首都功能核心区, Dongcheng District, Beijing, 100010, China",tourism,attraction,tourism,nominatim,True,
+Guozijian Street,39.9440521,116.4062949,"Guozijian Street, 国子监社区, Andingmen Subdistrict, 首都功能核心区, Dongcheng District, Beijing, 100010, China",highway,residential,residential,nominatim,True,
+Haidilao,40.0284955,116.3301857,"Haidilao Hot Pot, Maofang Road, 清河村, Qinghe, Haidian District, Beijing, 100085, China",amenity,restaurant,amenity,nominatim,True,
+Hong Kong,39.9324252,116.3826365,"Beijing Office of the Government of the Hong Kong Special Administrative Region, Sanzuoqiao Alley, Shichahai, Shichahai Subdistrict, 首都功能核心区, Xicheng District, Beijing, 100032, China",office,diplomatic,office,nominatim,False,foreign place (matched an embassy)
+Huashi Mosque,39.895494,116.4171037,"Huashi Mosque, Xihuashi Street, 西花市南里东区社区, Chongwenmenwai Subdistrict, 首都功能核心区, Dongcheng District, Beijing, 100010, China",amenity,place_of_worship,amenity,nominatim,True,
+Huilongguan,40.069525,116.329755,"Huilongguan, Huilongguan - Shangdi Cycle Path, Longzeyuan, Changping District, Beijing, 102208, China",railway,station,railway,nominatim,True,
+India,39.9520741,116.4609898,"Embassy of India, Tianze Road, 五里沟, Maizidian, Chaoyang District, Beijing, 100016, China",office,diplomatic,office,nominatim,False,foreign place (matched an embassy)
+Indigo Mall,39.9686074,116.4854771,"Indigo Mall, Jiuxianqiao Road, Jiangtai, Chaoyang District, Beijing, 101102, China",building,yes,building,nominatim,True,
+Jenny Lou's,39.9388923,116.4886988,"Jenny Lou's, Huazhang Road, 豆各庄, Dongfeng, Chaoyang District, Beijing, 100025, China",shop,supermarket,shop,nominatim,True,
+Jianguomen,39.9071594,116.4292321,"Jianguomen, Jianguomen Bridge, 站东社区, Jianguomen Subdistrict, 首都功能核心区, Dongcheng District, Beijing, 100010, China",railway,station,railway,nominatim,True,
+Jingkelong,39.9433357,116.4656498,"Jingkelong, North Nongzhanguan Road, 麦子店, Maizidian, Chaoyang District, Beijing, 100125, China",shop,supermarket,shop,nominatim,True,
+Jingshan Hill,39.925,116.3965,check on map,,,,"manual: approximate (Claude, from known location)",True,
+Jubaoyuan,,,,,,,nominatim,False,not found
+King's Joy,39.9468299,116.409884,"King's Joy, Wudaoying Alley, 五道营社区, Andingmen Subdistrict, 首都功能核心区, Dongcheng District, Beijing, 100010, China",amenity,restaurant,amenity,nominatim,True,
+Korea,39.9519382,116.4593875,"Embassy of South Korea, Liangmaqiao North Street, 麦子店, Maizidian, Chaoyang District, Beijing, 100016, China",office,diplomatic,office,nominatim,False,foreign place (matched an embassy)
+Kuala Lumpur,,,,,,,nominatim,False,not found
+London,39.9352032,116.4481178,"Ace Cafe London, San Li Tun Back Street, Sanlitun, Sanlitun Subdistrict, Chaoyang District, Beijing, 100600, China",amenity,cafe,amenity,nominatim,True,
+Longtan,39.8855535,116.4316085,"Longtan Subdistrict, 首都功能核心区, Dongcheng District, Beijing, 100010, China",boundary,administrative,suburb,nominatim,True,
+Madian,39.9681023,116.372135,"Madian Mosque, Madian Donglu, Huayuanlu Subdistrict, Haidian District, Beijing, 100088, China",amenity,place_of_worship,amenity,nominatim,True,
+Malaysia,39.9510328,116.4608305,"Malaysian Embassy, 2号, Liangmaqiao North Street, 麦子店, Maizidian, Chaoyang District, Beijing, 100600, China",office,diplomatic,office,nominatim,False,foreign place (matched an embassy)
+Meituan,,,,,,,nominatim,False,not found
+Minzu University,39.9496858,116.3148443,"Minzu University of China, Minzu University Road West, Zizhuyuan, Haidian District, Beijing, 100872, China",amenity,university,amenity,nominatim,True,
+Mongolia,39.910001,116.4397012,"Embassy of Mongolia, North Xiushui Street, Jianwai Subdistrict, Chaoyang District, Beijing, 100004, China",office,diplomatic,office,nominatim,False,foreign place (matched an embassy)
+Monument to the People's Heroes,39.9031911,116.3914249,"Monument to the People's Heroes, East Guangchang Road, 正义路社区, Donghuamen Subdistrict, 首都功能核心区, Dongcheng District, Beijing, 100010, China",historic,monument,historic,nominatim,True,
+Mutianyu,40.4345154,116.5605754,"Mutianyu Great Wall, Bohai, Huairou District, Beijing, 101405, China",leisure,nature_reserve,nature_reserve,nominatim,True,
+Muxiyuan,39.8554791,116.3936505,"南苑路, 西罗园南里果园社区, Dahongmen Subdistrict, Fengtai District, Beijing, 100068, China",highway,trunk,trunk,nominatim,True,
+Nantang,39.8995,116.37,check on map,,,,"manual: approximate (Claude, from known location)",True,
+National Aquatics Center,39.9915785,116.3841726,"National Aquatics Center, 11, TianChen East Road, 北顶村, Aoyuncun, Chaoyang District, Beijing, 100191, China",leisure,stadium,leisure,nominatim,True,
+National Library,39.9412214,116.3187284,"National Library, 33, South Zhongguancun Street, Zizhuyuan, Haidian District, Beijing, 100081, China",railway,station,railway,nominatim,True,
+National Museum,39.9037459,116.3953896,"National Museum of China, 16, East Chang'an Street, 南池子社区, Donghuamen Subdistrict, 首都功能核心区, Dongcheng District, Beijing, 100006, China",tourism,museum,tourism,nominatim,True,
+Niujie,39.8859696,116.3577296,"Niujie, 首都功能核心区, Xicheng District, Beijing, 100032, China",boundary,administrative,suburb,nominatim,True,
+Niujie Mosque,39.8843437,116.3584119,"Niujie Mosque, 18, Hui Street, Niujie, 首都功能核心区, Xicheng District, Beijing, 100032, China",amenity,place_of_worship,amenity,nominatim,True,
+North Cathedral,,,,,,,nominatim,False,not found
+Olympic Park,40.0021668,116.3873958,"Olympic Park, Aoyuncun, Chaoyang District, Beijing, China",leisure,park,park,nominatim,True,
+Olympic Tower,40.0065355,116.3878739,"Beijing Olympic Park Tower, 科荟南路, 北沟泥河, Aoyuncun, Chaoyang District, Beijing, 100101, China",man_made,tower,man_made,nominatim,True,
+Ox Street,,,,,,,nominatim,False,not found
+Pakistan,39.9409825,116.4542975,"Embassy of Pakistan, Dongzhimen Outer Street, Sanlitun, Sanlitun Subdistrict, Chaoyang District, Beijing, 100027, China",office,diplomatic,office,nominatim,False,foreign place (matched an embassy)
+Panjiayuan,39.8748619,116.4549705,"Panjiayuan, 潘家园路, Panjiayuan, Chaoyang District, Beijing, 100021, China",railway,station,railway,nominatim,True,
+Parkview Green,39.9180399,116.4426765,"Parkview Green, 芳草地北巷, Chaowai Subdistrict, Chaoyang District, Beijing, 100004, China",shop,mall,shop,nominatim,True,
+Peking University,39.999,116.305,check on map,amenity,university,amenity,"manual: approximate (Claude): main Yanyuan campus, Haidian; Nominatim matched new campus in Changping",True,
+Ping'anli,39.9320831,116.3617483,"Ping'anli, Jinguo Alley, 大觉社区, Xinjiekou Subdistrict, 首都功能核心区, Xicheng District, Beijing, 100032, China",railway,station,railway,nominatim,True,
+Place,,,,,,,nominatim,False,not found
+Qianmen,39.8986819,116.3925008,"Qianmen, Qianmen East Street, 前门东大街社区, Qianmen Subdistrict, 首都功能核心区, Dongcheng District, Beijing, 100010, China",railway,stop,railway,nominatim,True,
+Qianmen Street,39.8879249,116.3920467,"Qianmen Street, Tianqiao Subdistrict, 首都功能核心区, Xicheng District, Beijing, 100032, China",highway,primary,primary,nominatim,True,
+Quanjude,39.9057825,116.2484063,"Quanjude, 复兴路, Yongdinglu, Haidian District, Beijing, 100039, China",amenity,restaurant,amenity,nominatim,True,
+Renmin University,39.965744,116.3157286,"Renmin University, Sitong Bridge, 躺碑庙, Zhongguancun, Haidian District, Beijing, 100086, China",railway,station,railway,nominatim,True,
+Sanlitun area,,,,,,,nominatim,False,not found
+Sanyuanli Market,39.9497349,116.4507345,"Sanyuanli Market, Shunyun Street, Zuojiazhuang, Chaoyang District, Beijing, 100125, China",amenity,marketplace,amenity,nominatim,True,
+School Bar,39.9470524,116.4069562,"School, 53, Wudaoying Alley, 五道营社区, Andingmen Subdistrict, 首都功能核心区, Dongcheng District, Beijing, 100007, China",amenity,bar,amenity,nominatim,True,
+Shahe,40.1470443,116.2827677,"Shahe, 路松街, 丰善, Shahe, Changping District, Beijing, 102206, China",railway,station,railway,nominatim,True,
+Shangdi,40.0317646,116.3140843,"Shangdi, 上地东二路, Shangdi, Haidian District, Beijing, 100085, China",railway,station,railway,nominatim,True,
+Shanghai,39.6156386,116.7507379,"Beijing-Shanghai Expressway, Langfang Economic and Technological Development Area, Guangyang District, Langfang, Hebei, China",highway,motorway,motorway,nominatim,False,outside Beijing
+Shenzhen,22.5693416,113.9651673,"Shenzhen Metro Line 7, Beijing-Hongkong-Macao Expressway, Songping Village, Songpingshan, Xili Sub-District, Nanshan District, Shenzhen, Guangdong, 518000, China",railway,subway,railway,nominatim,False,outside Beijing
+Shichahai area,39.9395,116.386,check on map,,,,"manual: approximate (Claude, from known location)",True,
+Shijingshan,39.9046102,116.216797,"Shijingshan District, Beijing, China",boundary,administrative,city,nominatim,False,"district (large area, no point)"
+Singapore,39.9099267,116.4381055,"Singapore Embassy, Jianhua Street, Jianwai Subdistrict, Chaoyang District, Beijing, 100004, China",office,diplomatic,office,nominatim,False,foreign place (matched an embassy)
+Solana,39.9408441,116.4678842,"Solana, Chaoyang Park Road, 大山庄, Maizidian, Chaoyang District, Beijing, 100125, China",shop,department_store,shop,nominatim,True,
+Solana mall,39.9479334,116.4697374,"Solana Blue Harbor Mall, Maizidian, Chaoyang District, Beijing, China",landuse,retail,retail,nominatim,True,
+South Cathedral,39.8995,116.37,check on map,,,,"manual: approximate (Claude, from known location)",True,
+St. Joseph's Church,39.9159425,116.4059366,"St. Joseph's Wangfujing Cathedral, 74, Wangfujing Street, 韶九社区, Donghuamen Subdistrict, 首都功能核心区, Dongcheng District, Beijing, 100010, China",amenity,place_of_worship,amenity,nominatim,True,
+Starbucks,39.8706243,116.3583592,"Starbucks, 半步桥街, 自新路社区, 首都功能核心区, Xicheng District, Beijing, 100032, China",amenity,cafe,amenity,nominatim,True,
+Summer Palace,39.9900983,116.2647403,"Summer Palace, 19, 新建宫门路, Qinglongqiao, Haidian, Haidian District, Beijing, 100091, China",leisure,park,leisure,nominatim,True,
+Taoranting,39.8774369,116.3682029,"Taoranting, Caishikou Avenue, 米市社区, Taoranting Subdistrict, 首都功能核心区, Xicheng District, Beijing, 100032, China",railway,station,railway,nominatim,True,
+Temple of Heaven (Tiantan),39.8844599,116.4009281,"The Temple of Heaven Ecological Popular Science Garden, Tiantan Subdistrict, 首都功能核心区, Dongcheng District, Beijing, 100010, China",leisure,garden,garden,nominatim,True,
+Tian'anmen,39.907359,116.391263,"Gate of Heavenly Peace, 1, West Chang'an Street, 北新华街社区, Donghuamen Subdistrict, 首都功能核心区, Dongcheng District, Beijing, 100010, China",historic,city_gate,historic,nominatim,True,
+Tian'anmen East,39.9063337,116.3949169,"Tian'anmen East, East Chang'an Street, 南池子社区, Donghuamen Subdistrict, 首都功能核心区, Dongcheng District, Beijing, 100010, China",railway,station,railway,nominatim,True,
+Tiananmen Gate,39.9075,116.3913,check on map,,,,"manual: approximate (Claude, from known location)",True,
+Tiantongyuan,40.0737747,116.4066402,"Tiantongyuan, Litang road, Tiantongyuanbei, Changping District, Beijing, 102218, China",railway,station,railway,nominatim,True,
+Tokyo,,,excluded from KDE,shop,bakery,shop,manual: not a place / wrong match,False,not found
+Tongzhou,39.9069176,116.6516918,"Tongzhou District, Beijing, China",boundary,administrative,city,nominatim,False,"district (large area, no point)"
+Tsinghua University,40.0022905,116.320963,"Tsinghua University, 30, Shuangqing Road, Dongsheng, Haidian District, Beijing, 100084, China",amenity,university,amenity,nominatim,True,
+United States,39.9531638,116.4601918,"Embassy of the United States of America, 55, 安家楼路, Maizidian, Chaoyang District, Beijing, 100600, China",office,diplomatic,office,nominatim,False,foreign place (matched an embassy)
+WF Central,39.9112076,116.4035694,"WF CENTRAL, 王府井西街, 南池子社区, Donghuamen Subdistrict, 首都功能核心区, Dongcheng District, Beijing, 100010, China",shop,mall,shop,nominatim,True,
+Wangfujing Church,39.9159425,116.4059366,"St. Joseph's Wangfujing Cathedral, 74, Wangfujing Street, 韶九社区, Donghuamen Subdistrict, 首都功能核心区, Dongcheng District, Beijing, 100010, China",amenity,place_of_worship,amenity,nominatim,True,
+Wangjing area,,,,,,,nominatim,False,not found
+Weiming Lake,39.9931909,116.3045299,"Weiming Lake, Yanyuan, Haidian District, Beijing, China",water,lake,lake,nominatim,True,
+Western Hills,39.9754217,116.1861177,"Beijing Western Hills National Forest Park, Haidian District, Beijing, China",leisure,nature_reserve,nature_reserve,nominatim,True,
+Workers' Stadium,39.9323548,116.4442038,"Workers' Stadium, Gongrentiyuchang North Road, Sanlitun, Sanlitun Subdistrict, Chaoyang District, Beijing, 100600, China",railway,station,railway,nominatim,True,
+Wudaokou subway station,39.9925,116.3378,check on map,,,,"manual: approximate (Claude, from known location)",True,
+Wudaoying,39.9469886,116.4063623,"Wudaoying Alley, 五道营社区, Andingmen Subdistrict, 首都功能核心区, Dongcheng District, Beijing, 100010, China",highway,living_street,living_street,nominatim,True,
+Xicheng District,39.9108672,116.3599221,"Xicheng District, Beijing, 100032, China",boundary,administrative,city,nominatim,False,"district (large area, no point)"
+Xindong Lu,39.9328672,116.4440243,"新东路, Sanlitun, Sanlitun Subdistrict, Chaoyang District, Beijing, 100600, China",highway,secondary,secondary,nominatim,True,
+Xinjiang,,,excluded from KDE,highway,motorway,motorway,manual: not a place / wrong match,False,not found
+Xinjiekou,39.9394291,116.3612739,"Xinjiekou, 西直门内大街, 西里四区社区, Xinjiekou Subdistrict, 首都功能核心区, Xicheng District, Beijing, 100032, China",railway,station,railway,nominatim,True,
+Xishiku Church,39.9255,116.3785,check on map,,,,"manual: approximate (Claude, from known location)",True,
+Xizhimen Church,,,,,,,nominatim,False,not found
+Xuanwumen,39.8983866,116.3680141,"Xuanwumen, Xuanwumen Inner Avenue, Financial Street Subdistrict, 首都功能核心区, Xicheng District, Beijing, 100032, China",railway,station,railway,nominatim,True,
+Xuanwumen Church,,,,,,,nominatim,False,not found
+Xueyuan Road,39.9794302,116.3477728,"Xueyuan Road, Huayuanlu Subdistrict, Haidian District, Beijing, 100083, China",highway,trunk,trunk,nominatim,True,
+Yandai Xiejie,39.9395,116.3925,check on map,,,,"manual: approximate (Claude, from known location)",True,
+Yongdingmen,39.8647562,116.3930393,"Outer Yongdingmen, 永定门外大街, 管村社区, Yongdingmenwai Subdistrict, 首都功能核心区, Dongcheng District, Beijing, 100010, China",railway,station,railway,nominatim,True,
+Zhao Dai,39.947818,116.4439527,"Zhao Dai, 19, 新东路, Zuojiazhuang, Chaoyang District, Beijing, 100028, China",amenity,nightclub,amenity,nominatim,True,
+Zhongguancun area,,,,,,,nominatim,False,not found
+Zhongnanhai,39.9135922,116.3794268,"Zhongnanhai, 首都功能核心区, Xicheng District, Beijing, 100032, China",landuse,governmental,governmental,nominatim,True,
+city,,,excluded from KDE,highway,path,road,manual: not a place / wrong match,False,not found
+CCTV building,39.9147505,116.4600777,"CCTV Service Building, 朝阳路, Beijing Central Business District, Hujialou, Chaoyang District, Beijing, 100026, China",building,yes,building,nominatim,True,
+Chongwenmen,39.8997371,116.4119567,"Chongwenmen, Chongwenmen West Avenue, 台基厂社区, Donghuamen Subdistrict, 首都功能核心区, Dongcheng District, Beijing, 100010, China",railway,station,railway,nominatim,True,
+Gui Jie,39.8614644,116.6364406,"碧桂园和世界一期, Wenjing, Tongzhou District, Beijing, China",landuse,residential,residential,nominatim,True,
+National Centre for the Performing Arts,39.903349,116.3835476,"National Centre for the Performing Arts, Shibei Alley, 西交民巷社区, Xichang'anjie Subdistrict, 首都功能核心区, Xicheng District, Beijing, 100032, China",amenity,theatre,amenity,nominatim,True,
+Shunyi District,40.1487504,116.6538745,"Shunyi District, Beijing, China",boundary,administrative,city,nominatim,False,"district (large area, no point)"
+Silk Market,39.908119,116.4435002,"Silk Street Market, Jianwai Subdistrict, Chaoyang District, Beijing, China",landuse,retail,retail,nominatim,True,
+#1 school for labor and industrial relations,,,,,,,nominatim,False,not found
+1 August Film Studios,,,,,,,nominatim,False,not found
+1 East Chang An Avenue,,,,,,,nominatim,False,not found
+1 Jiu Dao Wan Zhong Xiang Hutong,,,,,,,nominatim,False,not found
+10 Shique Hutong,,,,,,,nominatim,False,not found
+13th-century pagoda,,,,,,,nominatim,False,not found
+14th watch tower,,,,,,,nominatim,False,not found
+57 East Canal Street,,,,,,,nominatim,False,not found
+6th watch tower,,,,,,,nominatim,False,not found
+7-11,39.9203105,116.4260876,"7 11, 南水关胡同, 竹杆社区, Chaoyangmen Subdistrict, 首都功能核心区, Dongcheng District, Beijing, 100010, China",shop,convenience,shop,nominatim,True,
+7/11 store,,,,,,,nominatim,False,not found
+798 East Street,,,,,,,nominatim,False,not found
+798 arts district,39.9834915,116.4153614,"China Institute of Arts, Xiaoguan, Chaoyang District, Beijing, China",landuse,commercial,commercial,nominatim,True,
+ACE Cafe,39.9352032,116.4481178,"Ace Cafe London, San Li Tun Back Street, Sanlitun, Sanlitun Subdistrict, Chaoyang District, Beijing, 100600, China",amenity,cafe,amenity,nominatim,True,
+Abstinence Palace,39.8783322,116.4006656,"Palace of Abstinence, Danbi Bridge, 昭亨社区, Tiantan Subdistrict, 首都功能核心区, Dongcheng District, Beijing, 100010, China",tourism,attraction,tourism,nominatim,True,
+Academy of Military Science,,,,,,,nominatim,False,not found
+African country,,,,,,,nominatim,False,not found
+Air China,40.0645088,116.5542783,"Air China, 天纬五街, Konggang, Shunyi District, Beijing, 101312, China",building,yes,building,nominatim,True,
+Alba Café,39.9393098,116.3983685,"alba café, Gulou East Street, 钟楼湾社区, Andingmen Subdistrict, 首都功能核心区, Dongcheng District, Beijing, 100010, China",amenity,bar,amenity,nominatim,True,
+Alex,,,,,,,nominatim,False,not found
+Ali,39.922985,116.4501617,"Ali Cafe, 朝阳北路, Hujialou, Chaoyang District, Beijing, 100026, China",amenity,cafe,amenity,nominatim,True,
+Ali's,,,,,,,nominatim,False,not found
+Altar of Heaven and Earth (Tiantan),,,,,,,nominatim,False,not found
+Altar of Land and Grain,,,,,,,nominatim,False,not found
+America,39.9531638,116.4601918,"Embassy of the United States of America, 55, 安家楼路, Maizidian, Chaoyang District, Beijing, 100600, China",office,diplomatic,office,nominatim,False,foreign place (matched an embassy)
+America and Europe,,,,,,,nominatim,False,not found
+Amsterdam,,,,,,,nominatim,False,not found
+An'nei Street,39.923005,116.4127683,"Chaoyangmen Inner Street, 二条社区, Dongsi Subdistrict, 首都功能核心区, Dongcheng District, Beijing, 100010, China",highway,primary,primary,nominatim,True,
+Anci,40.3607927,116.6889025,"Yanqi, Beijing, 101422, China",place,town,town,nominatim,True,
+Andingmen Inner Street,39.9470248,116.4015862,"China Mobile, Inner Andingmen Street, 交北头条社区, Andingmen Subdistrict, 首都功能核心区, Dongcheng District, Beijing, 100010, China",office,telecommunication,office,nominatim,True,
+Annapolis,,,,,,,nominatim,False,not found
+Annei Street,,,,,,,nominatim,False,not found
+Annie's,39.9927997,116.4758429,"Annie’s, 阜安东路, 小望京, Wangjing, Chaoyang District, Beijing, 100102, China",amenity,restaurant,amenity,nominatim,True,
+Anshan,39.8868399,115.7796911,"Da'anshan, Fangshan District, Beijing, China",boundary,administrative,town,nominatim,True,
+Anzhen Gate,,,,,,,nominatim,False,not found
+Argentina,39.9428329,116.450037,"Embassy of the Republic of Argentina, Sanlitun East 5th Street, Sanlitun Subdistrict, Chaoyang District, Beijing, 100027, China",office,diplomatic,office,nominatim,False,foreign place (matched an embassy)
+Arrow Tower,,,,,,,nominatim,False,not found
+Ashura,,,,,,,nominatim,False,not found
+Atlanta,,,,,,,nominatim,False,not found
+Atomium,,,,,,,nominatim,False,not found
+"Austin, Texas",,,,,,,nominatim,False,not found
+Australia,39.9405953,116.4414933,"Embassy of Australia, 21, Dongzhimen Outer Street, Sanlitun, Dongzhimen Subdistrict, Sanlitun Subdistrict, Chaoyang District, Beijing, 100600, China",office,diplomatic,office,nominatim,False,foreign place (matched an embassy)
+Australian,39.9408267,116.3326487,"Australian animals, Yushuguan Bridge, Zhanlanlu Subdistrict, 首都功能核心区, Xicheng District, Beijing, 100044, China",building,yes,building,nominatim,True,
+BHG mall,40.1268397,116.6466154,"BHG Mall, 金街南路, 站前东街住宅楼, 建新, Shengli, Shunyi District, Beijing, China",shop,mall,shop,nominatim,True,
+BJ,39.9111036,116.4547882,"ATTA BJ, East 3rd Ring Road, Beijing Central Business District, Jianwai Subdistrict, Chaoyang District, Beijing, 100022, China",amenity,restaurant,amenity,nominatim,True,
+BLCU,,,,,,,nominatim,False,not found
+BRANEW,,,,,,,nominatim,False,not found
+BWYA,,,,,,,nominatim,False,not found
+Ba,39.9057136,116.3912972,"Beijing, China",boundary,administrative,city,nominatim,False,resolved to whole city
+Badaling Great Wall,40.3509393,116.0040454,"Badaling Great Wall, Badaling, Yanqing District, Beijing, China",highway,steps,road,nominatim,True,
+Badaling section,,,,,,,nominatim,False,not found
+Bahá'í Temple,,,,,,,nominatim,False,not found
+Bai Zuan,,,,,,,nominatim,False,not found
+Baihuashu Chu Hutong,,,,,,,nominatim,False,not found
+Baihuashu Shenhu Hutong,,,,,,,nominatim,False,not found
+Bairong Shopping Complex,,,,,,,nominatim,False,not found
+Baitasi stupa,,,,,,,nominatim,False,not found
+Baiyi Vegetarian,,,,,,,nominatim,False,not found
+Baiyun Road,39.9038613,116.3370669,"Baiyun Road, 月坛街道, Yuetan Subdistrict, 首都功能核心区, Xicheng District, Beijing, 100032, China",highway,secondary,secondary,nominatim,True,
+Baiyun Temple,,,,,,,nominatim,False,not found
+Baizhifang,39.8796153,116.3549643,"Baizhifang Subdistrict, Xicheng District, Beijing, 100032, China",boundary,administrative,suburb,nominatim,True,
+Baizhifang Bridge,,,,,,,nominatim,False,not found
+Baiziwan,39.8913756,116.4902447,"Baiziwan, Guangqu side road, 唐家坟, Wangsiying, Chaoyang District, Beijing, 100025, China",railway,station,railway,nominatim,True,
+Baker & Spice,39.9369704,116.4482343,"Baker & Spice, Xingfusancun Alley 4, Sanlitun Taikoo Li North, Sanlitun Subdistrict, Chaoyang District, Beijing, 100600, China",amenity,cafe,amenity,nominatim,True,
+Bakeshop,,,,,,,nominatim,False,not found
+Bali,,,,,,,nominatim,False,not found
+Bangladesh,,,,,,,nominatim,False,not found
+Baochang,,,,,,,nominatim,False,not found
+Baochi,,,,,,,nominatim,False,not found
+Baoding,39.8984284,116.4070971,"Baoding Center, Dongdamochang Street, 崇文门西大街社区, Chongwenmenwai Subdistrict, 首都功能核心区, Dongcheng District, Beijing, 100010, China",shop,department_store,shop,nominatim,True,
+Baodu Man,,,,,,,nominatim,False,not found
+Baodu Xiaobai Mao,,,,,,,nominatim,False,not found
+Baojian bar,,,,,,,nominatim,False,not found
+Baotou,,,,,,,nominatim,False,not found
+Baron Rozi,39.9805079,116.3683709,"Baron Rozi Restaurant Xinjiang Cuisine, 龙翔路, Huayuanlu Subdistrict, Haidian District, Beijing, 100191, China",amenity,restaurant,amenity,nominatim,True,
+Bayi Laoyou,,,,,,,nominatim,False,not found
+Bayi Laoyou Gonti branch,,,,,,,nominatim,False,not found
+Bei hai,39.9427373,116.3171644,"National Library of China, 33, Zhongguancun South Street, Beixiaguan, Haidian District, Beijing, 100081, China",amenity,library,amenity,nominatim,True,
+Beihang University,39.9809427,116.3409787,"Beihang University, 37, Xueyuan Road, Huayuanlu Subdistrict, Haidian District, Beijing, 100083, China",amenity,university,amenity,nominatim,True,
+Beihei North,,,,,,,nominatim,False,not found
+Beijing Capital International Airport,40.0802322,116.5938886,"Beijing Capital International Airport, 四纬路, Liqiao, Shunyi District, Beijing, 100621, China",aeroway,aerodrome,aeroway,nominatim,True,
+Beijing Chaoyang Station,39.9471173,116.5030124,"Beijing Chaoyang Station, Dongfeng, Chaoyang District, Beijing, China",landuse,railway,railway,nominatim,True,
+Beijing East Station,39.901096,116.478656,"Beijingdong, 东站货场北街, 原北京东站货场铁路职工住宅区, Shuangjing, Chaoyang District, Beijing, 100025, China",railway,station,railway,nominatim,True,
+Beijing Fengtai Station,39.8499954,116.2953417,"Beijing Fengtai, 4号, 正阳大街, Fengtai, Fengtai District, Beijing, 100071, China",railway,station,railway,nominatim,True,
+Beijing Jiaotong University,39.9504404,116.336069,"Beijing Jiaotong University main campus, 北交大南门路, Beixiaguan, Haidian District, Beijing, 100044, China",amenity,university,amenity,nominatim,True,
+Beijing North Station,39.9459061,116.3461866,"Beijingbei, Jiaotong University Road, Beixiaguan, Haidian District, Beijing, 100082, China",railway,station,railway,nominatim,True,
+Beijing South Railway Station,39.863469,116.3726836,"Beijing South Railway Station, 北京南站路, 东庄社区, You'anmen, Fengtai District, Beijing, 100067, China",railway,stop,railway,nominatim,True,
+Beijing South Station,39.8635548,116.3727527,"Beijing South, 北京南站路, 东庄社区, You'anmen, Fengtai District, Beijing, 100067, China",railway,station,railway,nominatim,True,
+Beijing Station,39.9011168,116.4210134,"Beijing, 崇文门东大街, 东花市北里西区社区, Donghuashi Subdistrict, 首都功能核心区, Dongcheng District, Beijing, 100010, China",railway,station,railway,nominatim,True,
+Beijing University of Aeronautics and Astronautics,39.9809427,116.3409787,"Beihang University, 37, Xueyuan Road, Huayuanlu Subdistrict, Haidian District, Beijing, 100083, China",amenity,university,amenity,nominatim,True,
+Beijing University of Posts and Telecommunications,39.960227,116.3519331,"Beijing University of Posts and Telecommunications, Xitucheng Road, Beitaipingzhuang, Haidian District, Beijing, 100088, China",amenity,university,amenity,nominatim,True,
+Beijing West Railway Station,39.8936695,116.3151027,"Beijingxi, 北京西站南广场, 太平桥东里社区, Taipingqiao, Fengtai District, Beijing, 100038, China",railway,station,railway,nominatim,True,
+Beijing West Station,39.8936695,116.3151027,"Beijingxi, 北京西站南广场, 太平桥东里社区, Taipingqiao, Fengtai District, Beijing, 100038, China",railway,station,railway,nominatim,True,
+Beijing-Hangzhou,,,,,,,nominatim,False,not found
+Beijing-Shenyang,23.2361245,113.4505189,"围墩高架桥, Beijing-Hong Kong-Macao Expressway, Changling, Huangpu District, Guangzhou City, Guangdong, 510091, China",bridge,yes,bridge,nominatim,False,outside Beijing
+Beijing-Tianjin,,,,,,,nominatim,False,not found
+Beijing-Tianjin-Hebei,,,,,,,nominatim,False,not found
+Beijing-Tianjin-Shijiazhuang,,,,,,,nominatim,False,not found
+Beijing-Zhangjiakou,40.2710042,115.928393,"Great Wall of China, 黄台子长城1段墙体, Liucun, Huailai County, Zhangjiakou, Hebei, China",historic,citywalls,historic,nominatim,False,outside Beijing
+Beijing-area,39.7948667,116.4998627,"Beijing Economic and Technological Development Area, 北京市高级别自动驾驶示范区（亦庄）, Daxing District, Beijing, 100176, China",place,suburb,suburb,nominatim,True,
+Beijing-ism,,,,,,,nominatim,False,not found
+Beijing-style,,,,,,,nominatim,False,not found
+Beiping,39.9178611,116.366769,"Beiping Library Former Site, 兵马司胡同, Financial Street Subdistrict, 首都功能核心区, Xicheng District, Beijing, 100032, China",tourism,museum,tourism,nominatim,True,
+Beiping City,,,,,,,nominatim,False,not found
+Beirut,,,,,,,nominatim,False,not found
+Beitucheng,39.9763987,116.3879263,"Beitucheng, 北辰路, Yayuncun, Chaoyang District, Beijing, 100011, China",railway,station,railway,nominatim,True,
+Bejing,39.9565753,116.4555531,"TRUE GO Hotel (Bejing Sanyuangiao Yansha), 35, Xiaoyun Road, 五里沟, Maizidian, Chaoyang District, Beijing, 100020, China",tourism,hotel,tourism,nominatim,True,
+Belgian,39.9263479,116.4493919,"Beer Mania Belgian Beer Bar & Restaurant, 16, Sanlitun South Road, Sanlitun Subdistrict, Chaoyang District, Beijing, 100020, China",amenity,restaurant,amenity,nominatim,True,
+Belgium,39.9417046,116.4500817,"Embassy of Belgium, 6, Sanlitun Road, Sanlitun, Sanlitun Subdistrict, Chaoyang District, Beijing, 100600, China",office,diplomatic,office,nominatim,False,foreign place (matched an embassy)
+Bergen,,,,,,,nominatim,False,not found
+Berlin,,,,,,,nominatim,False,not found
+Best Shop for Groceries,,,,,,,nominatim,False,not found
+Big Bell Temple,39.9678257,116.3319879,"Dazhong Temple, East Dazhongsi Road, Zhongguancun, Haidian District, Beijing, 100098, China",amenity,place_of_worship,amenity,nominatim,True,
+Bijia Mountain,,,,,,,nominatim,False,not found
+Binzhou,,,,,,,nominatim,False,not found
+Birmingham,,,,,,,nominatim,False,not found
+Biyun Temple,39.9945782,116.1953724,"Biyun Temple Road, 北辛村, 公主坟, Xiangshan, Haidian District, Beijing, 100094, China",highway,residential,residential,nominatim,True,
+Black Lane,,,,,,,nominatim,False,not found
+Black Sesame Kitchen,39.9229027,116.394633,"Black Sesame Kitchen, Xi Lao Hu Tong, 景山东街社区, Jingshan Subdistrict, 首都功能核心区, Dongcheng District, Beijing, 100009, China",amenity,restaurant,amenity,nominatim,True,
+Bodhi Vegetarian,,,,,,,nominatim,False,not found
+Bohai Sea,,,,,,,nominatim,False,not found
+Booth's Cake,,,,,,,nominatim,False,not found
+Boshan,,,,,,,nominatim,False,not found
+Brazil,39.9124166,116.4309751,"Embassy of Brazil, 27, Guanghua Road, Chaowai Subdistrict, Chaoyang District, Beijing, 100600, China",office,diplomatic,office,nominatim,False,foreign place (matched an embassy)
+Bridge Cafe,,,,,,,nominatim,False,not found
+Bridge Café,,,,,,,nominatim,False,not found
+Brisbane,,,,,,,nominatim,False,not found
+Britain,,,,,,,nominatim,False,not found
+Brittany,,,,,,,nominatim,False,not found
+Brussels,,,,,,,nominatim,False,not found
+Buddhist monasteries,,,,,,,nominatim,False,not found
+Buddhist temples and monasteries,,,,,,,nominatim,False,not found
+Building 1,39.9399688,116.4587677,"Building 1, South Guangchang Road, Maizidian, Chaoyang District, Beijing, 100125, China",building,yes,building,nominatim,True,
+Building 2,40.0056165,116.318562,"Building 2, Zhishan Road, 厢白旗小营, Qinghuayuan, Haidian District, Beijing, 100084, China",building,dormitory,building,nominatim,True,
+Building 3,40.005002,116.3180472,"Building 3, Zhishan Road, 厢白旗小营, Qinghuayuan, Haidian District, Beijing, 100084, China",building,dormitory,building,nominatim,True,
+Bunny Drop,39.9991761,116.3476606,"Bunny Drop, Qinghua East Road, 九间房, Xueyuanlu Subdistrict, Haidian District, Beijing, 100191, China",amenity,restaurant,amenity,nominatim,True,
+Bureau of Sacred Music,,,,,,,nominatim,False,not found
+Burger King,39.9122314,116.2722458,"Burger King, 69, 复兴路, Wanshoulu, Haidian District, Beijing, 100143, China",amenity,fast_food,amenity,nominatim,True,
+Běijīng Zhàn,39.8936695,116.3151027,"Beijingxi, 北京西站南广场, 太平桥东里社区, Taipingqiao, Fengtai District, Beijing, 100038, China",railway,station,railway,nominatim,True,
+CUC,39.910253,116.384489,"Municipal Guard Bureau, 81号, Nanchang Street, 北新华街社区, Xichang'anjie Subdistrict, 首都功能核心区, Xicheng District, Beijing, 100032, China",military,barracks,military,nominatim,True,
+Cafés,,,,,,,nominatim,False,not found
+Caihuying,39.8662594,116.3366819,"Caihuying, Lize Road, 丽湾社区, Taipingqiao, Fengtai District, Beijing, 100069, China",railway,station,railway,nominatim,True,
+Cairo,,,,,,,nominatim,False,not found
+Caishikou Stn,,,,,,,nominatim,False,not found
+Canada,,,,,,,nominatim,False,not found
+Canadian,39.9513518,116.4689861,"Canadian International School of Beijing, Liangmaqiao Road, 大亮马桥, Maizidian, Chaoyang District, Beijing, 100016, China",amenity,school,amenity,nominatim,True,
+Cangcang,,,,,,,nominatim,False,not found
+Cangzhou,,,,,,,nominatim,False,not found
+Caochangdi Art District,,,,,,,nominatim,False,not found
+Cape Town,,,,,,,nominatim,False,not found
+CapitaLand Boutique,,,,,,,nominatim,False,not found
+Capital,40.0802322,116.5938886,"Beijing Capital International Airport, 四纬路, Liqiao, Shunyi District, Beijing, 100621, China",aeroway,aerodrome,aeroway,nominatim,True,
+Capital Arena,,,,,,,nominatim,False,not found
+Capital Gymnasium,,,,,,,nominatim,False,not found
+Capital Normal University,39.9288664,116.3000545,"Capital Normal University, 105号, 西三环北路, Balizhuang, Haidian District, Beijing, 100048, China",amenity,university,amenity,nominatim,True,
+Capital Spirits Bar,39.93875,116.41926,"Capital Spirits, Daju Alley, 小菊社区, Beixinqiao Subdistrict, 首都功能核心区, Dongcheng District, Beijing, 100010, China",amenity,bar,amenity,nominatim,True,
+Capital Theatre,,,,,,,nominatim,False,not found
+Capitol Airport,,,,,,,nominatim,False,not found
+Car park,39.9720659,116.4162633,"Car Park, 樱花园南街, 樱花园小区, Hepingjie, Chaoyang District, Beijing, 100029, China",amenity,parking,amenity,nominatim,True,
+Catholic Church,39.7462246,116.3143855,"National Seminary of Catholic Church in China, Qingyuan North Road, Qingyuan, Daxing District, Beijing, 102617, China",amenity,college,amenity,nominatim,True,
+Cecelia,,,,,,,nominatim,False,not found
+Central Academy of Drama,39.9344821,116.3983925,"Central Academy of Drama (Dongcheng Campus), Dongmianhua Alley, Nanluoguxiang Lane, Jiaodaokou Subdistrict, 首都功能核心区, Dongcheng District, Beijing, 100010, China",amenity,college,amenity,nominatim,True,
+Central District 1,39.9095275,116.4579578,"Beijing Central Business District, Jianwai Subdistrict, Chaoyang District, Beijing, China",landuse,commercial,commercial,nominatim,True,
+Central District 2,39.9095275,116.4579578,"Beijing Central Business District, Jianwai Subdistrict, Chaoyang District, Beijing, China",landuse,commercial,commercial,nominatim,True,
+Central University of Finance and Economics,39.9581476,116.3362796,"Central University of Finance and Economics, 39号, South Xueyuan Road, Beixiaguan, Haidian District, Beijing, 100081, China",amenity,university,amenity,nominatim,True,
+Century Theater,,,,,,,nominatim,False,not found
+Chaha'er Street,,,,,,,nominatim,False,not found
+Chairman Mao Memorial Hall,39.9011108,116.3915419,"Chairman Mao Memorial Hall, East Guangchang Road, 正义路社区, Donghuamen Subdistrict, 首都功能核心区, Dongcheng District, Beijing, 100010, China",tourism,museum,tourism,nominatim,True,
+Chang'an Grand Theatre,,,,,,,nominatim,False,not found
+Changbai Mountains,,,,,,,nominatim,False,not found
+Changchun,39.891599,116.3581276,"Changchun Temple, 下斜街, Guanganmennei Subdistrict, 首都功能核心区, Xicheng District, Beijing, 100032, China",amenity,place_of_worship,amenity,nominatim,True,
+Changchun Street,39.8898824,116.3572206,"Changchun Street, Guanganmennei Subdistrict, 首都功能核心区, Xicheng District, Beijing, 100032, China",highway,secondary,secondary,nominatim,True,
+Changhong Bridge,39.9322191,116.4555744,"Changhong Bridge, East 3rd Ring Road, Sanlitun Subdistrict, Chaoyang District, Beijing, 100600, China",man_made,bridge,man_made,nominatim,True,
+Changling Mausoleum,,,,,,,nominatim,False,not found
+Changping Higher Education Park,,,,,,,nominatim,False,not found
+Changping North Railway Station,40.2300228,116.2269405,"Changpingbei, 北环路, 史家坑社区, Chengbei, Changping District, Beijing, 102249, China",railway,station,railway,nominatim,True,
+Changping North Station,40.2300228,116.2269405,"Changpingbei, 北环路, 史家坑社区, Chengbei, Changping District, Beijing, 102249, China",railway,station,railway,nominatim,True,
+Changsha,,,,,,,nominatim,False,not found
+Changshunzhai,,,,,,,nominatim,False,not found
+Changxindian,39.8251221,116.2044366,"Changxindian, Fengtai District, Beijing, China",boundary,administrative,suburb,nominatim,True,
+Changying,39.92433,116.5938947,"Changying, 常通路, 长楹龙湖天街, Changying, Chaoyang District, Beijing, 100024, China",railway,station,railway,nominatim,True,
+Changying Dazhang,,,,,,,nominatim,False,not found
+Changying Equator Roast Meat,,,,,,,nominatim,False,not found
+Changying Niuniu Market,,,,,,,nominatim,False,not found
+Changying Three Brothers,,,,,,,nominatim,False,not found
+Changying mosque,,,,,,,nominatim,False,not found
+Changyuan,40.4107493,116.5956341,"Changyuan, Beijing, 101405, China",place,village,village,nominatim,True,
+Chaoyang Dist,39.9204498,116.4369109,"Chaoyang District, Beijing, China",boundary,administrative,city,nominatim,False,"district (large area, no point)"
+Chaoyang Theatre,39.9210712,116.4564634,"Beijing Chaoyang Theater, 呼家楼街, Hujialou, Chaoyang District, Beijing, 100026, China",amenity,theatre,amenity,nominatim,True,
+Chaoyang/Dongcheng,39.931748,116.4299997,"Bank of China, Dongzhong Street, 工人体育馆社区, Dongzhimen Subdistrict, 首都功能核心区, Dongcheng District, Beijing, 100010, China",amenity,bank,amenity,nominatim,True,
+Chegongzhuang,39.9311554,116.3493426,"Chegongzhuang, 车公庄大街, Zhanlanlu Subdistrict, 首都功能核心区, Xicheng District, Beijing, 100032, China",railway,station,railway,nominatim,True,
+Chengde,39.2508498,117.6478138,"Tanggu-Chengde Expressway, 清河农场, Baizhifang Subdistrict, Xicheng District, Beijing, 100032, China",highway,motorway,motorway,nominatim,True,
+Chengdu,39.9281033,116.4618723,"Chengdu Wangma, Yaojiayuan Road, Tuanjiehu, Chaoyang District, Beijing, 100026, China",amenity,restaurant,amenity,nominatim,True,
+Cherry Alley,,,,,,,nominatim,False,not found
+Chicago,,,,,,,nominatim,False,not found
+Chicheng,,,,,,,nominatim,False,not found
+Chidao Yakiniku,,,,,,,nominatim,False,not found
+Chifeng,,,,,,,nominatim,False,not found
+China Agricultural University,40.025228,116.2745405,"中国农业大学西校区, 2号, 圆明园西路, 正黄旗, Malianwa, Haidian District, Beijing, 100093, China",amenity,university,amenity,nominatim,True,
+"China Agricultural University, Minzu University of China",,,,,,,nominatim,False,not found
+China Central Academy of Fine Arts,,,,,,,nominatim,False,not found
+China National Convention Center,39.9984707,116.3838387,"China National Convention Center, 规划四路, 老虎庙, Aoyuncun, Chaoyang District, Beijing, 100101, China",amenity,events_venue,amenity,nominatim,True,
+China Philharmonic,,,,,,,nominatim,False,not found
+China University of Political Science and Law,39.9640304,116.3449763,"China University of Political Science and Law, East Mingguang Road, Beitaipingzhuang, Haidian District, Beijing, 100088, China",amenity,university,amenity,nominatim,True,
+China Youth University for Political Sciences,,,,,,,nominatim,False,not found
+China proper,,,,,,,nominatim,False,not found
+Chinese nation,,,,,,,nominatim,False,not found
+Chinese uni,40.4090108,116.670567,"University of Chinese Academy of Sciences, YanQi Lake Campus, 380, Jing Jia Highway, Huaibei, Huairou District, Beijing, 101408, China",amenity,university,amenity,nominatim,True,
+Chongren Gate,,,,,,,nominatim,False,not found
+Chongwen,39.8938965,116.4227073,"北京市崇文小学, 东花市南里路, 富贵园, Donghuashi Subdistrict, 首都功能核心区, Dongcheng District, Beijing, 100010, China",amenity,school,amenity,nominatim,True,
+Chongwen District,39.8938965,116.4227073,"北京市崇文小学, 东花市南里路, 富贵园, Donghuashi Subdistrict, 首都功能核心区, Dongcheng District, Beijing, 100010, China",amenity,school,amenity,nominatim,True,
+Chunxiu Lu,39.9360943,116.4377795,"Chunxiu Street, Dongzhimen Subdistrict, Sanlitun Subdistrict, Chaoyang District, Beijing, 100020, China",highway,tertiary,tertiary,nominatim,True,
+Circular Mound Altar,39.8755769,116.4069574,"Circular Mound Altar, 具服台, 昭亨社区, Tiantan Subdistrict, 首都功能核心区, Dongcheng District, Beijing, 100010, China",tourism,attraction,tourism,nominatim,True,
+Cishou Temple,39.9267695,116.2892743,"Pagoda of Cishou Temple, 西八里庄路, Wanshoulu, Haidian District, Beijing, 100036, China",historic,monument,historic,nominatim,True,
+Coal Hill,39.9235271,116.3904844,"景山, Beijing, 100727, China",natural,peak,peak,nominatim,True,
+Communication University of China,39.9119073,116.5519053,"Communication University of China, Dingfuzhuang East Street, Sanjianfang, Chaoyang District, Beijing, 100024, China",amenity,university,amenity,nominatim,True,
+Contemporary MOMA,,,,,,,nominatim,False,not found
+Cornell,,,,,,,nominatim,False,not found
+Corner Tower,40.429065,116.5681784,"Jingmen;Dajiaolou (Great Corner Tower), Mu Tian Yu Great Wall, 雁栖镇, Huairou District, Beijing, 101405, China",man_made,tower,man_made,nominatim,True,
+Courtyard No. 46,39.9732442,116.3091729,"RDFZ Central Courtyard, 海淀南路北社区, Haidian, Haidian District, Beijing, 100872, China",place,square,square,nominatim,True,
+Crescent Moon,39.9286279,116.417448,"Crescent Moon Restaurant, Dongsi 6th Alley, 六条社区, Dongsi Subdistrict, 首都功能核心区, Dongcheng District, Beijing, 100010, China",amenity,restaurant,amenity,nominatim,True,
+Croatia,,,,,,,nominatim,False,not found
+Cuiwei Pavilion,,,,,,,nominatim,False,not found
+Cut Restaurant,,,,,,,nominatim,False,not found
+DD Mart,,,,,,,nominatim,False,not found
+Da Changying Restaurant,,,,,,,nominatim,False,not found
+Da Dong Duck Restaurant,39.9138657,116.4151611,"Da Dong Roast Duck Restaurant, Jinbao Street, 大雅宝社区, Jianguomen Subdistrict, 首都功能核心区, Dongcheng District, Beijing, 100010, China",amenity,restaurant,amenity,nominatim,True,
+Dada,39.939022,116.3951675,"Dada, Gulou East Street, 钟楼湾社区, Andingmen Subdistrict, 首都功能核心区, Dongcheng District, Beijing, 100010, China",amenity,nightclub,amenity,nominatim,True,
+Dadu,39.9743386,116.3976272,"Yuan Dadu City Wall Ruins Park, Jian'an Donglu, Yayuncun, Chaoyang District, Beijing, 100011, China",emergency,designated,emergency,nominatim,True,
+Dahongmen,39.8429511,116.3944459,"Dahongmen, 南苑路, 苗圃西里社区, Dahongmen Subdistrict, Fengtai District, Beijing, 100068, China",railway,station,railway,nominatim,True,
+Dahongmen wholesale market,,,,,,,nominatim,False,not found
+Dahui Temple,,,,,,,nominatim,False,not found
+Daidu,,,,,,,nominatim,False,not found
+Dajue Temple,40.0512317,116.0993577,"Dajue Temple, 大觉寺路, Xugezhuang, Sujiatuo, Haidian District, Beijing, 100194, China",amenity,place_of_worship,amenity,nominatim,True,
+Dali Courtyard,39.9399471,116.3986102,"Dali Courtyard, 小经厂胡同, 分司厅社区, Andingmen Subdistrict, 首都功能核心区, Dongcheng District, Beijing, 100010, China",amenity,restaurant,amenity,nominatim,True,
+Dalian,39.9266809,116.4029995,"Zuolinyoushe Dalian Huoshao, Meishouguanhou Street, 皇城根北街社区, Jingshan Subdistrict, 首都功能核心区, Dongcheng District, Beijing, 100010, China",amenity,restaurant,amenity,nominatim,True,
+Daliushu Road,39.9536104,116.3296016,"Daliushu Road, Beixiaguan, Haidian District, Beijing, 100081, China",highway,secondary,secondary,nominatim,True,
+Damascus,,,,,,,nominatim,False,not found
+Dandong,,,,,,,nominatim,False,not found
+Daohuwoshan Mountain,,,,,,,nominatim,False,not found
+Daokou Financial College,,,,,,,nominatim,False,not found
+Dashanzi Art District,39.9828103,116.4904841,"798 Art District, 七星路, 王爷坟, Jiuxianqiao, Chaoyang District, Beijing, 100015, China",tourism,attraction,tourism,nominatim,True,
+Dashanzi area,,,,,,,nominatim,False,not found
+Dashilan Street,39.8945357,116.3902448,"Dashilan Street, Dashilanr Subdistrict, 首都功能核心区, Xicheng District, Beijing, 100032, China",highway,pedestrian,pedestrian,nominatim,True,
+Dashilar Commercial Street,,,,,,,nominatim,False,not found
+Dastan,,,,,,,nominatim,False,not found
+Datong,,,,,,,nominatim,False,not found
+Datonglu Dong,,,,,,,nominatim,False,not found
+Datun Road East,,,,,,,nominatim,False,not found
+Datunludong,,,,,,,nominatim,False,not found
+Dave's studio,,,,,,,nominatim,False,not found
+Dawang,39.9069757,116.4719932,"DAWANG Bridge, Jingtong Expressway, Balizhuang, Chaoyang District, Beijing, 100022, China",man_made,bridge,man_made,nominatim,True,
+Daxing Airport Station,39.5133607,116.4105556,"Daxing Airport, 66号, 今荣街, Yufa, Daxing District, Beijing, 102602, China",railway,station,railway,nominatim,False,outside Beijing
+Daxing District,39.725413,116.3354417,"Daxing District, Beijing, China",boundary,administrative,city,nominatim,False,"district (large area, no point)"
+Dayali,40.0985015,116.5388972,"Dayali Roast Duck, 裕安路, Konggang, Shunyi District, Beijing, 101318, China",amenity,restaurant,amenity,nominatim,True,
+Daystar Academy,39.9382484,116.4499713,"DayStar Academy, Sanlitun Dongsijie, Sanlitun, Sanlitun Subdistrict, Chaoyang District, Beijing, 100600, China",amenity,school,amenity,nominatim,True,
+Dazhong Temple,39.9678257,116.3319879,"Dazhong Temple, East Dazhongsi Road, Zhongguancun, Haidian District, Beijing, 100098, China",amenity,place_of_worship,amenity,nominatim,True,
+Decathalon,,,,,,,nominatim,False,not found
+Dengshikou,39.9154103,116.4118355,"Dengshikou, 干面胡同, 史家社区, Chaoyangmen Subdistrict, 首都功能核心区, Dongcheng District, Beijing, 100010, China",railway,station,railway,nominatim,True,
+Denver,,,,,,,nominatim,False,not found
+Deshengmen,39.9483826,116.3728403,"Deshengmen Tower, Deshengmendong Binhe Road, Desheng Subdistrict, 首都功能核心区, Xicheng District, Beijing, 100032, China",building,yes,building,nominatim,True,
+Deshengmen Arrow Tower,,,,,,,nominatim,False,not found
+Detroit,,,,,,,nominatim,False,not found
+Detroiter,,,,,,,nominatim,False,not found
+Dezhou,39.8773667,116.3686589,"Dezhou Braised Chicken, Taoranting Road, 黑窑厂社区, Taoranting Subdistrict, 首都功能核心区, Xicheng District, Beijing, 100032, China",amenity,restaurant,amenity,nominatim,True,
+DiDi's Market,,,,,,,nominatim,False,not found
+Dian'anmen,39.8684209,116.370289,"侨园饭店, 东庄社区, You'anmen, Fengtai District, Beijing, China",landuse,construction,construction,nominatim,True,
+Dianmen,39.9319474,116.4008567,"East Dianmen Street, 吉祥社区, Jingshan Subdistrict, 首都功能核心区, Dongcheng District, Beijing, 100010, China",highway,primary,primary,nominatim,True,
+Din Tai Fung,39.9182048,116.4429386,"Din Tai Fung, 芳草地北巷, Chaowai Subdistrict, Chaoyang District, Beijing, 100004, China",amenity,restaurant,amenity,nominatim,True,
+Ding Tai Fung,39.9182048,116.4429386,"Din Tai Fung, 芳草地北巷, Chaowai Subdistrict, Chaoyang District, Beijing, 100004, China",amenity,restaurant,amenity,nominatim,True,
+Dintaifung,,,,,,,nominatim,False,not found
+Ditan,39.9514564,116.409788,"Temple of Earth, West Hepingli Street, 和平里社区, Hepingli Subdistrict, 首都功能核心区, Dongcheng District, Beijing, 100010, China",historic,temple,historic,nominatim,True,
+Doko Bar,,,,,,,nominatim,False,not found
+Dominican Republic,,,,,,,nominatim,False,not found
+Dong'an,39.5449858,116.3414499,"Dong'an, Beijing, China",place,village,village,nominatim,True,
+Dong'an Market,,,,,,,nominatim,False,not found
+Dong'anmen Avenue,,,,,,,nominatim,False,not found
+Dongbei,39.9351337,116.432991,"Dongbei Xiangcun Renjia, Shizipo Street, 十字坡社区, Dongzhimen Subdistrict, 首都功能核心区, Dongcheng District, Beijing, 100010, China",amenity,restaurant,amenity,nominatim,True,
+Dongdan District,39.9093008,116.4111162,"Agricultural Bank of China, 9, Dongdan Santiao, 王府井社区, Donghuamen Subdistrict, 首都功能核心区, Dongcheng District, Beijing, 100730, China",amenity,bank,amenity,nominatim,True,
+Dongdaqiao,39.921482,116.4455603,"Dongdaqiao, 朝阳北路, Hujialou, Chaoyang District, Beijing, 100004, China",railway,station,railway,nominatim,True,
+Donghu Port,,,,,,,nominatim,False,not found
+Donghuamen,39.9146633,116.4010966,"Donghuamen Subdistrict, 首都功能核心区, Dongcheng District, Beijing, 100010, China",boundary,administrative,suburb,nominatim,True,
+Dongjiao District,39.9958667,116.5101829,"China Railway Museum(Dongjiao Site), 4, Nanchun Road, Cuigezhuang, Chaoyang District, Beijing, 100015, China",tourism,museum,tourism,nominatim,True,
+Dongjiao Minxiang,,,,,,,nominatim,False,not found
+Dongjiaomin Alley,39.9012095,116.4033573,"Dongjiaomin Alley, 正义路社区, Donghuamen Subdistrict, 首都功能核心区, Dongcheng District, Beijing, 100010, China",highway,unclassified,unclassified,nominatim,True,
+Dongjiaomin Lane,,,,,,,nominatim,False,not found
+Donglaishun,,,,,,,nominatim,False,not found
+Dongling Mountain,,,,,,,nominatim,False,not found
+Dongmao,,,,,,,nominatim,False,not found
+Dongmen Cang,,,,,,,nominatim,False,not found
+Dongshisiti Street,,,,,,,nominatim,False,not found
+Dongsi Fourth Street,,,,,,,nominatim,False,not found
+Dongsi North Road,,,,,,,nominatim,False,not found
+Dongsi North Street,39.9270594,116.4109562,"China Construction Bank, North Dongsi Street, 魏家社区, Jingshan Subdistrict, 首都功能核心区, Dongcheng District, Beijing, 100010, China",amenity,atm,amenity,nominatim,True,
+Dongsishitiao Stn,,,,,,,nominatim,False,not found
+Dongtang,,,,,,,nominatim,False,not found
+Dongyue Temple,39.9234183,116.4377719,"Dongyue Temple, 141, Outer Chaoyangmen Street, Chaowai Subdistrict, Chaoyang District, Beijing, 100020, China",amenity,place_of_worship,amenity,nominatim,True,
+Dongzhimen South Street,,,,,,,nominatim,False,not found
+Dongzhimen area,,,,,,,nominatim,False,not found
+Dongzhimen metro,,,,,,,nominatim,False,not found
+Dormition of the Most Holy Theotokos Church,,,,,,,nominatim,False,not found
+Douban,39.9246544,116.4257027,"Douban Alley, 豆瓣社区, Dongsi Subdistrict, 首都功能核心区, Dongcheng District, Beijing, 100010, China",highway,tertiary,tertiary,nominatim,True,
+Douban Hutong,39.9246544,116.4257027,"Douban Alley, 豆瓣社区, Dongsi Subdistrict, 首都功能核心区, Dongcheng District, Beijing, 100010, China",highway,tertiary,tertiary,nominatim,True,
+Drum and Bell Tower,,,,,,,nominatim,False,not found
+Duanmen,39.9090023,116.3911812,"Gate of Uprightness, 玉带桥, 南池子社区, Donghuamen Subdistrict, 首都功能核心区, Dongcheng District, Beijing, 100010, China",building,gatehouse,building,nominatim,True,
+Duck de Chine,39.9304296,116.4524081,"Duck de Chine, Gongrentiyuchang North Road, Sanlitun, Sanlitun Subdistrict, Chaoyang District, Beijing, 100600, China",amenity,restaurant,amenity,nominatim,True,
+Dōngzhímén Chángtú Qìchēzhàn,,,,,,,nominatim,False,not found
+East Asia,39.9805082,116.3026525,"Bank of East Asia, Caihefang Road, 中关村核心区, 海淀南路北社区, Haidian, Haidian District, Beijing, 100872, China",amenity,bank,amenity,nominatim,True,
+East Canal Street,,,,,,,nominatim,False,not found
+East Germany,,,,,,,nominatim,False,not found
+East Main Street,,,,,,,nominatim,False,not found
+Ecuador,,,,,,,nominatim,False,not found
+Edmonton,,,,,,,nominatim,False,not found
+Element Fresh,39.9713597,116.2893421,"element fresh, 万柳华府北街, 倒座庙社区, Haidian, Haidian District, Beijing, 100080, China",amenity,restaurant,amenity,nominatim,True,
+Elements,39.9281143,116.4604108,"Fruit Elements, Yaojiayuan Road, Tuanjiehu, Chaoyang District, Beijing, 100026, China",shop,yes,shop,nominatim,True,
+England,,,,,,,nominatim,False,not found
+English Tea Room,,,,,,,nominatim,False,not found
+English Tearoom,,,,,,,nominatim,False,not found
+English Tearooms,,,,,,,nominatim,False,not found
+Equator Barbecue,,,,,,,nominatim,False,not found
+Erlanggang,,,,,,,nominatim,False,not found
+Erlian,,,,,,,nominatim,False,not found
+Erlianhaote City,,,,,,,nominatim,False,not found
+Ernest's Bistro,,,,,,,nominatim,False,not found
+Exhibition center station,40.068903,116.5493705,"China International Exhibition Center, Jingshen Highway, Konggang, Shunyi District, Beijing, 101312, China",railway,station,railway,nominatim,True,
+Exit A,39.9075196,116.452999,"Exit A, Jianguomen Outer Avenue, Beijing Central Business District, Jianwai Subdistrict, Chaoyang District, Beijing, 100022, China",railway,subway_entrance,railway,nominatim,True,
+Exit D,39.9214501,116.4726076,"Exit D, North Chaoyang Road, Liulitun, Chaoyang District, Beijing, 100025, China",railway,subway_entrance,railway,nominatim,True,
+Fan Yang,39.8119555,116.3057695,"樊羊路87号院, Huaxiang, Fengtai District, Beijing, China",landuse,residential,residential,nominatim,True,
+Fangcaodi International School,,,,,,,nominatim,False,not found
+Fangshan District,39.7467162,116.1370192,"Fangshan District, Beijing, China",boundary,administrative,city,nominatim,False,"district (large area, no point)"
+Fangshan Yunju Temple,,,,,,,nominatim,False,not found
+Fangshen Restaurant,,,,,,,nominatim,False,not found
+Fangzhuang,39.8646354,116.4339348,"Fangzhuang, 紫芳路, Fangzhuang, Fengtai District, Beijing, 100078, China",railway,station,railway,nominatim,True,
+Faroe Islands,,,,,,,nominatim,False,not found
+Fayan Temple,,,,,,,nominatim,False,not found
+Fayuan Temple,39.8835089,116.3638081,"Fa Yuan Temple, Xizhuan Hutong, Niujie, 首都功能核心区, Xicheng District, Beijing, 100032, China",amenity,place_of_worship,amenity,nominatim,True,
+Feiteler Matie,,,,,,,nominatim,False,not found
+Fengning,,,,,,,nominatim,False,not found
+Fengrun,39.7980361,118.1315521,"Tangshan Fengrun, Beijing-Harbin Expressway, Fengrun, Fengrun District, Tangshan, Hebei, China",highway,motorway_junction,highway,nominatim,False,outside Beijing
+Fengshan,40.1736505,116.2701569,"Fengshan Bridge, 南丰路, 大洼, Nanshao, Changping District, Beijing, 102206, China",man_made,bridge,man_made,nominatim,True,
+Fengtai District,39.8571176,116.2804172,"Fengtai District, Beijing, China",boundary,administrative,city,nominatim,False,"district (large area, no point)"
+Fengtai Railway Station,39.8496396,116.2975967,"Fengtai Railway Station, 东管头南街, Xincun, Fengtai District, Beijing, 100071, China",railway,station,railway,nominatim,True,
+Fengtai Softball Stadium,39.8651326,116.2698431,"Fengtai Main Softball Field, 丰体南路, 大井社区, Wulidian, Fengtai District, Beijing, 100071, China",leisure,stadium,leisure,nominatim,True,
+Fensihui Hutong,,,,,,,nominatim,False,not found
+Fifth Avenue,,,,,,,nominatim,False,not found
+Finland,39.9125429,116.4542119,"Embassy of Finland, 1, Guanghua Road, Beijing Central Business District, Hujialou, Chaoyang District, Beijing, 100020, China",office,diplomatic,office,nominatim,False,foreign place (matched an embassy)
+First Embassy District,,,,,,,nominatim,False,not found
+Florida,,,,,,,nominatim,False,not found
+Fly-Chicken,,,,,,,nominatim,False,not found
+Forbidden Palace,,,,,,,nominatim,False,not found
+Fragrant Hills Park,39.9894,116.1813774,"Fragrant Hills Park, Xiangshan, Haidian District, Beijing, China",leisure,nature_reserve,nature_reserve,nominatim,True,
+France,39.9515609,116.4629645,"Embassy of France, Liangmaqiao Road, 麦子店, Maizidian, Chaoyang District, Beijing, 100016, China",office,diplomatic,office,nominatim,False,foreign place (matched an embassy)
+Franklin & Marshall College,,,,,,,nominatim,False,not found
+French Concession,,,,,,,nominatim,False,not found
+Fu Jen Catholic University,,,,,,,nominatim,False,not found
+Fuhua Zhengxing Folk Restaurant,,,,,,,nominatim,False,not found
+Furen University,39.9346912,116.3783202,"Original site of Furen University, Shichahai Subdistrict, 首都功能核心区, Xicheng District, Beijing, 100032, China",boundary,protected_area,protected_area,nominatim,True,
+Furongji,39.9419948,116.3931598,"Furongji, 63, Baochao Hutong, 宝钞南社区, Andingmen Subdistrict, 首都功能核心区, Dongcheng District, Beijing, 100010, China",amenity,restaurant,amenity,nominatim,True,
+Furongji restaurant,39.9419948,116.3931598,"Furongji, 63, Baochao Hutong, 宝钞南社区, Andingmen Subdistrict, 首都功能核心区, Dongcheng District, Beijing, 100010, China",amenity,restaurant,amenity,nominatim,True,
+Fusheng Canteen,,,,,,,nominatim,False,not found
+Fushun,,,,,,,nominatim,False,not found
+Fuxingmen,39.905948,116.3505107,"Fuxingmen, Fuxingmen Bridge, 月坛街道, Financial Street Subdistrict, 首都功能核心区, Xicheng District, Beijing, 100032, China",railway,station,railway,nominatim,True,
+Fuyu Girls' School,,,,,,,nominatim,False,not found
+Fuzhou,33.2265995,117.8922501,"Postal Savings Bank of China, Beijing-Fuzhou National Road, Shuangzhongmiao, Wuhe County, Bengbu, Anhui, China",amenity,bank,amenity,nominatim,False,outside Beijing
+Galaxy SOHO,39.9192764,116.4272671,"Galaxy SOHO, 南水关胡同, 竹杆社区, Chaoyangmen Subdistrict, 首都功能核心区, Dongcheng District, Beijing, 100010, China",building,commercial,building,nominatim,True,
+Gaojing,39.9125235,116.5326405,"Gaojing, Beijing, 100123, China",place,village,village,nominatim,True,
+Gdansk,,,,,,,nominatim,False,not found
+German,39.916829,116.4489833,"South German Bakery, 景华北街, Beijing Central Business District, Hujialou, Chaoyang District, Beijing, 100004, China",shop,bakery,shop,nominatim,True,
+German Centre,39.9456402,116.4597766,"Sino-German Agricultural Centre, 55, West Maizidian Street, 麦子店, Maizidian, Chaoyang District, Beijing, 100125, China",office,association,office,nominatim,True,
+Germany,39.9406159,116.4453512,"Embassy of Germany, 三里屯西五街, Sanlitun Subdistrict, Chaoyang District, Beijing, 100027, China",office,diplomatic,office,nominatim,False,foreign place (matched an embassy)
+Ghana,39.9411698,116.4498401,"Embassy of the Republic of Ghana in Beijing, Sanlitun Road, Sanlitun, Sanlitun Subdistrict, Chaoyang District, Beijing, 100027, China",office,diplomatic,office,nominatim,False,foreign place (matched an embassy)
+Global Village,39.9882992,116.3115745,"Zhongguanyuan Global Village Peking University, Zhongguancun North Street, 海淀路社区, Haidian, Haidian District, Beijing, 100871, China",tourism,hotel,tourism,nominatim,True,
+Golmud,,,,,,,nominatim,False,not found
+Gongji,,,,,,,nominatim,False,not found
+Gongti East Road,,,,,,,nominatim,False,not found
+Gongti Stadium,,,,,,,nominatim,False,not found
+Gongtibeilu,,,,,,,nominatim,False,not found
+Gongzhufen,39.9061762,116.3041253,"Gongzhufen, West 3rd Ring Road, Yangfangdian, Haidian District, Beijing, 100862, China",railway,station,railway,nominatim,True,
+Grand Canal,39.8695988,116.7406891,"Grand Canal Forest Park, Tongzhou District, Beijing, China",leisure,park,park,nominatim,True,
+Grand Palace,,,,,,,nominatim,False,not found
+Great Leap Burgers,,,,,,,nominatim,False,not found
+Great Wall of China,40.4778906,116.1760098,"Great Wall of China, 南山环线, Yongning, Yanqing District, Beijing, China",historic,citywalls,historic,nominatim,True,
+Great Wolf Lodge,,,,,,,nominatim,False,not found
+Greek Freak,,,,,,,nominatim,False,not found
+Groundless,,,,,,,nominatim,False,not found
+Gu'an,40.1200362,117.158531,"Angucun, Beijing, China",place,village,village,nominatim,True,
+Guam,,,,,,,nominatim,False,not found
+Guang'an Street,39.8698916,116.3448245,"Guanganmen South Street, 菜园街社区, 首都功能核心区, Xicheng District, Beijing, 100032, China",highway,tertiary,tertiary,nominatim,True,
+Guangfu Restaurant,,,,,,,nominatim,False,not found
+Guanghua School of Management,39.9942236,116.3072055,"Guanghua School of Management, 成府园西路, 成府, Yanyuan, Haidian District, Beijing, 100871, China",building,yes,building,nominatim,True,
+Guanghua Temple,,,,,,,nominatim,False,not found
+Guangji Temple,39.923229,116.3661537,"Guangji Temple, Xinjiekou Subdistrict, 首都功能核心区, Xicheng District, Beijing, 100032, China",landuse,religious,religious,nominatim,True,
+Guangju Zhai,,,,,,,nominatim,False,not found
+Guangming Bridge,,,,,,,nominatim,False,not found
+Guangyang Commandery,,,,,,,nominatim,False,not found
+Guangyang District,,,,,,,nominatim,False,not found
+Guangzhou,23.1116412,113.237096,"Guangzhou Metro Line 6, Yanyuxi, Beijing, Yuexiu District, Guangzhou City, Guangdong, 510115, China",railway,subway,railway,nominatim,False,outside Beijing
+Gubei Watertown,,,,,,,nominatim,False,not found
+Gubeikou,40.6904909,117.1571049,"Gubeikou, Miyun District, Beijing, China",boundary,administrative,town,nominatim,True,
+Gui Street,39.9397039,116.4232023,"Inner Dongzhimen Street, 北新仓社区, Beixinqiao Subdistrict, 首都功能核心区, Dongcheng District, Beijing, 100010, China",highway,primary,primary,nominatim,True,
+Guijie Street,,,,,,,nominatim,False,not found
+Guilin,39.9051178,116.459721,"GuiLin Rice Noodles, 通惠河北路, Beijing Central Business District, Jianwai Subdistrict, Chaoyang District, Beijing, 100022, China",amenity,fast_food,amenity,nominatim,True,
+Guishunzhai,,,,,,,nominatim,False,not found
+Guiyang,26.671728,106.7223839,"Chengdu-Guiyang Highspeed Railway, Beijing E Rd, Wudang, Guiyang, Guizhou, China",tunnel,yes,tunnel,nominatim,False,outside Beijing
+Gulou Noodles Takeout,,,,,,,nominatim,False,not found
+Gulou Street,39.9539915,116.388929,"Outer Gulou Street, 安德里社区, Hepingli Subdistrict, 首都功能核心区, Dongcheng District, Beijing, 100010, China",highway,secondary,secondary,nominatim,True,
+Gulou neighborhood,,,,,,,nominatim,False,not found
+Guo Zhao,40.2096679,116.5126512,"赵全营公交枢纽站, Zhaoquanying, Shunyi District, Beijing, China",landuse,brownfield,brownfield,nominatim,True,
+GuoShuHao,,,,,,,nominatim,False,not found
+Guolin Home-style Restaurant,39.9686838,116.4052361,"Guolin Home Style Food, 胜古北路, Hepingli Subdistrict, Hepingjie, Chaoyang District, Beijing, 100029, China",amenity,restaurant,amenity,nominatim,True,
+Guyuan,,,,,,,nominatim,False,not found
+Gymnasium,39.9308455,116.4360146,"Workers’ Gymnasium, West Gongrentiyuchang Road, Dongzhimen Subdistrict, 首都功能核心区, Dongcheng District, Beijing, 100020, China",leisure,sports_centre,leisure,nominatim,True,
+HK,39.9962744,116.3016001,"PKU-HK PolyU China Social Work Research Center, 海淀三山五园绿道, 水磨, 青龙桥街道, Haidian District, Beijing, 100871, China",building,bungalow,building,nominatim,True,
+HKU,,,,,,,nominatim,False,not found
+Hadian,,,,,,,nominatim,False,not found
+Haidian Park,39.9843777,116.2890525,"Haidian Park, Haidian, Haidian District, Beijing, China",leisure,park,park,nominatim,True,
+Hailiye,,,,,,,nominatim,False,not found
+Haiti,,,,,,,nominatim,False,not found
+Haiyou Hotel,,,,,,,nominatim,False,not found
+Haiyun Cang,,,,,,,nominatim,False,not found
+Halal Snack Shop,,,,,,,nominatim,False,not found
+Hall of the Five Hundred Arhats,,,,,,,nominatim,False,not found
+Hamleys,39.9121286,116.4032203,"Hamleys, 大阮府胡同, 南池子社区, Donghuamen Subdistrict, 首都功能核心区, Dongcheng District, Beijing, 100010, China",shop,toys,shop,nominatim,True,
+Hangzhou,39.9411133,116.4254077,"Hangzhou Xiaochi, 东羊管胡同, 民安社区, Beixinqiao Subdistrict, 首都功能核心区, Dongcheng District, Beijing, 100010, China",amenity,restaurant,amenity,nominatim,True,
+Hanlin Academy,,,,,,,nominatim,False,not found
+Hanoi,,,,,,,nominatim,False,not found
+Harbin,39.8684821,116.5280742,"Jingha Expressway, 马房寺, 双合村, Wangsiying, Chaoyang District, Beijing, 100023, China",highway,motorway,motorway,nominatim,True,
+Hatsune,39.9103906,116.454847,"Hana by Hatsune, China World Mall, North Building, East 3rd Ring Road, Beijing Central Business District, Jianwai Subdistrict, Chaoyang District, Beijing, 100022, China",amenity,restaurant,amenity,nominatim,True,
+Hebei,39.8187101,115.9318284,"Hebei, Fangshan District, Beijing, China",boundary,administrative,town,nominatim,True,
+Hefei,,,,,,,nominatim,False,not found
+Henan,39.8163533,115.9320782,"Henan, Beijing, China",place,village,village,nominatim,True,
+Hengchang Ruiji,,,,,,,nominatim,False,not found
+Henjiu Yiqian,,,,,,,nominatim,False,not found
+Hepingmen,39.8986925,116.3777751,"Hepingmen, Xuanwumen East Avenue, 未英社区, Xichang'anjie Subdistrict, 首都功能核心区, Xicheng District, Beijing, 100032, China",railway,station,railway,nominatim,True,
+Hepingmen Stn,,,,,,,nominatim,False,not found
+Hexingzhai Halal Restaurant,,,,,,,nominatim,False,not found
+Heyi Gate,,,,,,,nominatim,False,not found
+Heyuan Park,,,,,,,nominatim,False,not found
+Hezhou Restaurant,,,,,,,nominatim,False,not found
+Hijaz,,,,,,,nominatim,False,not found
+Hohhot,,,,,,,nominatim,False,not found
+Hong Bin Lau,,,,,,,nominatim,False,not found
+Hongliu,,,,,,,nominatim,False,not found
+Hongluo Temple,40.3843289,116.6203918,"Hongluo Temple, 雁栖镇, Huairou District, Beijing, China",leisure,nature_reserve,nature_reserve,nominatim,True,
+Hongqiao,39.88487,116.4143502,"Hongqiao Pearl Market, 天坛东路, 体育总局社区, Tiyuguanlu Subdistrict, 首都功能核心区, Dongcheng District, Beijing, 100010, China",shop,mall,shop,nominatim,True,
+Hongqiao Market,39.88487,116.4143502,"Hongqiao Pearl Market, 天坛东路, 体育总局社区, Tiyuguanlu Subdistrict, 首都功能核心区, Dongcheng District, Beijing, 100010, China",shop,mall,shop,nominatim,True,
+Hongqiao Pearl Market,39.88487,116.4143502,"Hongqiao Pearl Market, 天坛东路, 体育总局社区, Tiyuguanlu Subdistrict, 首都功能核心区, Dongcheng District, Beijing, 100010, China",shop,mall,shop,nominatim,True,
+Hotan Canteen,,,,,,,nominatim,False,not found
+Hougmen Bridge,,,,,,,nominatim,False,not found
+Houhai Bar Street,,,,,,,nominatim,False,not found
+Houhai后海 lake,,,,,,,nominatim,False,not found
+Housahyu,,,,,,,nominatim,False,not found
+House of Knowledge,,,,,,,nominatim,False,not found
+House of Knowledge International Kindergarten,,,,,,,nominatim,False,not found
+House of Knowledge School,,,,,,,nominatim,False,not found
+Houshayu Market,,,,,,,nominatim,False,not found
+Houshayu Park,,,,,,,nominatim,False,not found
+Houyuan'ensi Hutong,39.9370602,116.3996289,"Houyuan'ensi Alley, Nanluoguxiang Lane, Jiaodaokou Subdistrict, 首都功能核心区, Dongcheng District, Beijing, 100010, China",highway,service,road,nominatim,True,
+Huairou,40.3154808,116.626028,"Huairou District, Beijing, China",boundary,administrative,city,nominatim,False,"district (large area, no point)"
+Huairou District,40.3154808,116.626028,"Huairou District, Beijing, China",boundary,administrative,city,nominatim,False,"district (large area, no point)"
+Huairou North Station,40.4079923,116.6868685,"Huairoubei, 京通铁路西侧路, Huaibei, Huairou District, Beijing, 101408, China",railway,station,railway,nominatim,True,
+Huairou North railway station,40.4079923,116.6868685,"Huairoubei, 京通铁路西侧路, Huaibei, Huairou District, Beijing, 101408, China",railway,station,railway,nominatim,True,
+Huamei School,,,,,,,nominatim,False,not found
+Huangcun,39.7418679,116.3340995,"Huangcun, Beijing, 102617, China",place,town,town,nominatim,True,
+Huangcun Railway Station,39.7215041,116.3266134,"Huangcun Railway Station, Linxiao North Road, Linxiaolu, Xingfeng, Daxing District, Beijing, 102617, China",railway,stop,railway,nominatim,True,
+Huangcun Station,39.7193124,116.3248517,"Huangcun, Xingwang Road, Linxiaolu, Xingfeng, Daxing District, Beijing, 102617, China",railway,station,railway,nominatim,True,
+Huanghuacheng,40.4074995,116.3386528,"黄花城村, Beijing, China",place,village,village,nominatim,True,
+Huangtudian,40.0691902,116.342306,"Huangtudian, Tongcheng Street, Longzeyuan, Changping District, Beijing, 100096, China",railway,station,railway,nominatim,True,
+Huangtudian Railway station,40.0691902,116.342306,"Huangtudian, Tongcheng Street, Longzeyuan, Changping District, Beijing, 100096, China",railway,station,railway,nominatim,True,
+Huangtudian station,40.0691902,116.342306,"Huangtudian, Tongcheng Street, Longzeyuan, Changping District, Beijing, 100096, China",railway,station,railway,nominatim,True,
+Huangyaguang Changcheng,,,,,,,nominatim,False,not found
+Huawai meat pie shop,,,,,,,nominatim,False,not found
+Huguang Guild Hall,,,,,,,nominatim,False,not found
+Huguang Huguang Theatre,,,,,,,nominatim,False,not found
+Huguosi Street,39.9337244,116.3701167,"Huguosi Street, Shichahai Subdistrict, 首都功能核心区, Xicheng District, Beijing, 100032, China",highway,residential,residential,nominatim,True,
+Huguosi Temple,,,,,,,nominatim,False,not found
+Hui Muslim,,,,,,,nominatim,False,not found
+Hui Muslim cemetery,,,,,,,nominatim,False,not found
+Hui Muslims,,,,,,,nominatim,False,not found
+Hui People,40.901191,116.6153437,"China Post, 喇碾路, 雕窝, 喇叭沟门满族乡, Huairou District, Beijing, 101414, China",amenity,post_office,amenity,nominatim,True,
+Huimin,23.1285929,113.2576214,"Huimin Primary School (Zhongshanwu Campus), Lianxin Road, Beijing, Yuexiu District, Guangzhou City, Guangdong, 510030, China",amenity,school,amenity,nominatim,False,outside Beijing
+Hujialou Stn,39.922216,116.4536661,"Hujialou Station Line 6 & 10 E, 朝阳北路, Hujialou, Chaoyang District, Beijing, 100026, China",railway,subway_entrance,railway,nominatim,True,
+Hunan,40.4499453,115.9773522,"Hunan, Beijing, 102100, China",place,village,village,nominatim,True,
+Huo,39.7997118,116.4038666,"中国运载火箭技术研究院, 1, 南大红门路, 三角地第一社区, Donggaodi, Fengtai District, Beijing, 100076, China",amenity,research_institute,amenity,nominatim,True,
+Huoyin,,,,,,,nominatim,False,not found
+Huoying Metro Station,,,,,,,nominatim,False,not found
+Huoying subway station,40.0704232,116.3526286,"Huoying Subway Station, Huangping Road, Longzeyuan, Changping District, Beijing, 100096, China",highway,bus_stop,highway,nominatim,True,
+Hutong,39.8943268,116.3942732,"Hutong, 鲜鱼口街, 大江社区, Qianmen Subdistrict, 首都功能核心区, Dongcheng District, Beijing, 100010, China",tourism,attraction,tourism,nominatim,True,
+Hutong section,,,,,,,nominatim,False,not found
+Hutongs,,,,,,,nominatim,False,not found
+Hyde Academy,,,,,,,nominatim,False,not found
+ID Mall,39.9603392,116.4888376,"Gold Long Shopping Mall, Jiuxianqiao, Chaoyang District, Beijing, China",landuse,retail,retail,nominatim,True,
+IKEA,39.97618,116.4572519,"IKEA, 宜居南路, 东坝河, Wangjing, Chaoyang District, Beijing, 101102, China",shop,furniture,shop,nominatim,True,
+IMAX theater,,,,,,,nominatim,False,not found
+Ili,,,,,,,nominatim,False,not found
+Imperial Academy,,,,,,,nominatim,False,not found
+Imperial Ancestral Temple,39.9099786,116.3936277,"Imperial Ancestral Temple, 玉带桥, 南池子社区, Donghuamen Subdistrict, 首都功能核心区, Dongcheng District, Beijing, 100010, China",amenity,place_of_worship,amenity,nominatim,True,
+Imperial City,29.6555136,91.1181724,"Imperial Stele Inscriptions of the Pacification of Tibet, Central Beijing Road, 丹杰林社区, Jêbumgang Subdistrict, Chengguan District, Lhasa, Xizang, 850000, China",historic,memorial,historic,nominatim,False,outside Beijing
+Imperial City walls,,,,,,,nominatim,False,not found
+Imperial Vault of Heaven,39.8771396,116.4069214,"Imperial Vault of Heaven, Danbi Bridge, 昭亨社区, Tiantan Subdistrict, 首都功能核心区, Dongcheng District, Beijing, 100010, China",tourism,attraction,tourism,nominatim,True,
+Incheon,,,,,,,nominatim,False,not found
+Indian Food House,,,,,,,nominatim,False,not found
+Indigo Playground,,,,,,,nominatim,False,not found
+Indonesia,39.9394332,116.4537468,"Embassy of Indonesia, Dongzhimen Outer Street, Sanlitun, Sanlitun Subdistrict, Chaoyang District, Beijing, 100027, China",office,diplomatic,office,nominatim,False,foreign place (matched an embassy)
+Inner City,40.7322081,114.075477,"Great Wall of China, Beijing-Lhasa Expressway, Toudaogou, Datongyao, Xinghe County, Ulanqab City, Inner Mongolia, 012000, China",historic,citywalls,historic,nominatim,False,outside Beijing
+Inner Left Districts 1 through 4,,,,,,,nominatim,False,not found
+Inner Mongolia,40.7322081,114.075477,"Great Wall of China, Beijing-Lhasa Expressway, Toudaogou, Datongyao, Xinghe County, Ulanqab City, Inner Mongolia, 012000, China",historic,citywalls,historic,nominatim,False,outside Beijing
+Inner Right Districts 1 through 4,,,,,,,nominatim,False,not found
+International Culture Exchange Building,,,,,,,nominatim,False,not found
+International Exchange College,,,,,,,nominatim,False,not found
+International Exhibition Center,40.0688967,116.549457,"China International Exhibition Center, Jingshen Highway, Konggang, Shunyi District, Beijing, 101312, China",railway,stop,railway,nominatim,True,
+Jade Garden,,,,,,,nominatim,False,not found
+Japan,39.9728584,116.4206919,"China-Japan Friendship Hospital, 樱花巷, Hepingjie, Chaoyang District, Beijing, 100029, China",amenity,hospital,amenity,nominatim,True,
+Japanese Bento Box,,,,,,,nominatim,False,not found
+Jazz-ya,,,,,,,nominatim,False,not found
+Ji,39.8931589,116.4004911,"Ji, North Lucaoyuan Hutong, 大江社区, Qianmen Subdistrict, 首都功能核心区, Dongcheng District, Beijing, 100010, China",tourism,hotel,tourism,nominatim,True,
+Ji City,40.2529874,115.9347849,"Great Wall of China, Liucun, Changping District, Beijing, Hebei, China",highway,path,road,nominatim,True,
+Jia San,39.84787,116.1400943,"北京善美佳亿散热器有限公司, Fengtai District, Beijing, China",landuse,industrial,industrial,nominatim,True,
+Jia San Baozi,,,,,,,nominatim,False,not found
+Jiagedaqi,,,,,,,nominatim,False,not found
+Jiande Gate,,,,,,,nominatim,False,not found
+Jiang Hu He Feng,39.7745933,116.1504715,"南宫铁匠营东, 南宫迎宾路, 王庄, Wangzuo Town, Fengtai District, Beijing, 100074, China",highway,bus_stop,highway,nominatim,True,
+Jiangsu,39.9092478,116.3398804,"Bank of Jiangsu, 27 Theater Road, 月坛街道, Yuetan Subdistrict, 首都功能核心区, Xicheng District, Beijing, 100032, China",amenity,bank,amenity,nominatim,True,
+Jiangtai,39.9694941,116.4840447,"Jiangtai, Jiuxianqiao Road, Jiangtai, Chaoyang District, Beijing, 101102, China",railway,station,railway,nominatim,True,
+Jiangtai Rd,39.9758637,116.4766514,"Jiangtai Road, Jiuxianqiao, Chaoyang District, Beijing, 101102, China",highway,secondary,secondary,nominatim,True,
+Jianguomen Bei Ave,39.9063176,116.4191413,"China Post (Beijing Jian Nei Da Jie Post Office), Jianguomen Inner Avenue, 苏州社区, Jianguomen Subdistrict, 首都功能核心区, Dongcheng District, Beijing, 100010, China",amenity,post_office,amenity,nominatim,True,
+Jianxin Zhai,,,,,,,nominatim,False,not found
+Jiaodaokou,39.9342778,116.3947378,"Jiaodaokou Subdistrict, 首都功能核心区, Dongcheng District, Beijing, 100010, China",boundary,administrative,suburb,nominatim,True,
+Jiaolou,,,,,,,nominatim,False,not found
+Jicheng,,,,,,,nominatim,False,not found
+Jietai Temple,39.8684023,116.0797991,"Jietai Temple, Qiupo, Yongding, Mentougou District, Beijing, China",landuse,religious,religious,nominatim,True,
+Jilin,43.4924272,124.8649064,"Research Institute of Pomology, Jilin Academy of Agricultural Sciences, Beijing-Harbin Expressway, Weizigou, Gongzhuling City, Changchun City, Jilin, 130000, China",office,research,office,nominatim,False,outside Beijing
+Jinan,,,,,,,nominatim,False,not found
+Jing-Jin-Ji,40.0022512,116.5629353,"Jinzhan, Chaoyang District, Beijing, China",boundary,administrative,town,nominatim,True,
+Jingguang Bridge,,,,,,,nominatim,False,not found
+Jingjue Temple,,,,,,,nominatim,False,not found
+Jingxi Hotel,39.9055255,116.3128607,"Jingxi Hotel, Fuxing Road, Yangfangdian, Haidian District, Beijing, 100862, China",tourism,hotel,tourism,nominatim,True,
+Jingzhao,,,,,,,nominatim,False,not found
+Jingzhao Administrative District,,,,,,,nominatim,False,not found
+Jingzhao District,,,,,,,nominatim,False,not found
+Jining,,,,,,,nominatim,False,not found
+Jinling,40.3236354,116.1897006,"Jinling Shan, Beijing, China",natural,peak,peak,nominatim,True,
+Jinling Yingtian Prefecture,,,,,,,nominatim,False,not found
+Jinmaozhai,,,,,,,nominatim,False,not found
+Jinmaozhai Xilepu Fried Snacks,,,,,,,nominatim,False,not found
+Jinshan Park,,,,,,,nominatim,False,not found
+Jinshanling,40.6775206,117.2306164,"Great Wall of China, Gubeikou, Miyun District, Beijing, Hebei, China",highway,footway,road,nominatim,True,
+Jinshifang Street Mosque,,,,,,,nominatim,False,not found
+Jinying Meatball Soup,,,,,,,nominatim,False,not found
+Jinzhou,40.9085164,120.9869342,"Jinzhougang/Nanpiao/Jinzhou Development Zone;Nanpiao, Beijing-Harbin Expressway, Nanpiao District, Huludao City, Liaoning, China",highway,motorway_junction,highway,nominatim,False,outside Beijing
+Jishuitan,39.9462372,116.3658244,"Jishuitan, 新街口北大街, 西里一区社区, Xinjiekou Subdistrict, 首都功能核心区, Xicheng District, Beijing, 100032, China",railway,station,railway,nominatim,True,
+Jiulongshan Heshenghui,,,,,,,nominatim,False,not found
+Jiuxianqiao,39.963118,116.4854603,"Jiuxianqiao, Chaoyang District, Beijing, 100015, China",boundary,administrative,suburb,nominatim,True,
+Jizhou,,,,,,,nominatim,False,not found
+Johnny Rockets,,,,,,,nominatim,False,not found
+Jordan,39.9441589,116.4529989,"Embassy of Jordan, Sanlitun East 6th Street, Sanlitun Subdistrict, Chaoyang District, Beijing, 100125, China",office,diplomatic,office,nominatim,False,foreign place (matched an embassy)
+Jordanian,,,,,,,nominatim,False,not found
+Ju Ma Amusement Park,,,,,,,nominatim,False,not found
+Juer Hutong,,,,,,,nominatim,False,not found
+Juesheng Temple,,,,,,,nominatim,False,not found
+Juyong,40.3542316,116.0074249,"Juyong Outer Garrison, 八达岭路, Badaling, Yanqing District, Beijing, China",man_made,tower,man_made,nominatim,True,
+K-12,39.9057136,116.3912972,"Beijing, China",boundary,administrative,city,nominatim,False,resolved to whole city
+KTV,39.9256285,116.432843,"KTV, Chaowai North Street, Chaowai Subdistrict, Chaoyang District, Beijing, 100001, China",amenity,nightclub,amenity,nominatim,True,
+KTV booth,,,,,,,nominatim,False,not found
+KTVs,,,,,,,nominatim,False,not found
+Kaifeng,40.0029639,116.322252,"Humanities and Social Sciences Library (Kaifeng Building), Xuetang Road, 紫荆学生公寓, Qinghuayuan, Haidian District, Beijing, 100084, China",amenity,library,amenity,nominatim,True,
+Kaiyizhai,,,,,,,nominatim,False,not found
+Kakak Halal Meat Shop,,,,,,,nominatim,False,not found
+Karmen Spanish Restaurant,,,,,,,nominatim,False,not found
+Kashgar,,,,,,,nominatim,False,not found
+Kashmir,,,,,,,nominatim,False,not found
+Kavkaz,39.9174407,116.4373351,"Kavkaz, Shenlu Street, Chaowai Subdistrict, Chaoyang District, Beijing, 100004, China",amenity,restaurant,amenity,nominatim,True,
+Kazakhstan,39.9441681,116.4518034,"Embassy of Kazakhstan, Sanlitun East 6th Street, Sanlitun Subdistrict, Chaoyang District, Beijing, 100125, China",office,diplomatic,office,nominatim,False,foreign place (matched an embassy)
+Kenya,39.9426209,116.4457556,"Embassy of Kenya, Santilun West Sixth Street, Sanlitun Subdistrict, Chaoyang District, Beijing, 100027, China",office,diplomatic,office,nominatim,False,foreign place (matched an embassy)
+Ketchikan,,,,,,,nominatim,False,not found
+Keystone Academy,,,,,,,nominatim,False,not found
+Khanbali,,,,,,,nominatim,False,not found
+Khanbaliq,,,,,,,nominatim,False,not found
+Korean pork belly BBQ place,,,,,,,nominatim,False,not found
+Korean store,,,,,,,nominatim,False,not found
+Korean students,,,,,,,nominatim,False,not found
+Koreatown,,,,,,,nominatim,False,not found
+Kowloon,,,,,,,nominatim,False,not found
+Kuancheng,,,,,,,nominatim,False,not found
+Kunanchun Folk Restaurant,,,,,,,nominatim,False,not found
+Kunming,39.994437,116.2679808,"Kunming Lake, 青龙桥街道, Haidian District, Beijing, China",water,lake,lake,nominatim,True,
+Kyiv,,,,,,,nominatim,False,not found
+LTL Mandarin School Beijing,,,,,,,nominatim,False,not found
+Ladies' Street,,,,,,,nominatim,False,not found
+Lahore,,,,,,,nominatim,False,not found
+Lahore Restaurant,,,,,,,nominatim,False,not found
+Laiguangying,40.0191988,116.4607871,"Laiguangying, 来广营西路, Laiguangying, Chaoyang District, Beijing, 100102, China",railway,station,railway,nominatim,True,
+Landmarks,,,,,,,nominatim,False,not found
+Langfang,39.8960382,116.3897792,"Langfang Toutiao, Dashilanr Subdistrict, 首都功能核心区, Xicheng District, Beijing, 100032, China",highway,residential,residential,nominatim,True,
+Langfang ( Hebei ),,,,,,,nominatim,False,not found
+Langfang City,,,,,,,nominatim,False,not found
+Lantern,39.9385564,116.3690826,"Red Lantern House, Zhengjue Alley, Shichahai Subdistrict, 首都功能核心区, Xicheng District, Beijing, 100032, China",tourism,hostel,tourism,nominatim,True,
+Lao Jin Ji Fried Snacks,,,,,,,nominatim,False,not found
+Lao She Teahouse,39.8982866,116.3872584,"Lao She's Teahouse, 前门西后河沿街, Dashilanr Subdistrict, 首都功能核心区, Xicheng District, Beijing, 100032, China",amenity,restaurant,amenity,nominatim,True,
+Laomao Mountain,,,,,,,nominatim,False,not found
+Las Vegas,,,,,,,nominatim,False,not found
+LeSports Center,,,,,,,nominatim,False,not found
+Leling,,,,,,,nominatim,False,not found
+Lhasa,29.6549413,91.1184733,"Lhasa Zhol Pillar, Central Beijing Road, 丹杰林社区, Jêbumgang Subdistrict, Chengguan District, Lhasa, Xizang, 850000, China",historic,memorial,historic,nominatim,False,outside Beijing
+Liangguang Road,,,,,,,nominatim,False,not found
+Liangmahe,,,,,,,nominatim,False,not found
+Liangmaqiao metro station,,,,,,,nominatim,False,not found
+Liangxiang,39.7400814,116.151463,"Liangxiang, 京电路, Gongchen, Fangshan District, Beijing, 102488, China",railway,stop,railway,nominatim,True,
+Liangxiang University Town,39.7219726,116.1702924,"Liangxiang University Town, 长虹东路, Gongchen, Fangshan District, Beijing, 102488, China",railway,stop,railway,nominatim,True,
+Liangxiang railway station,39.7401245,116.1504813,"Liangxiang, 京电路, Gongchen, Fangshan District, Beijing, 102401, China",railway,station,railway,nominatim,True,
+Lianhuachi E. Road,39.8961018,116.3333873,"Lianhuachi East Road, Guanganmenwai Subdistrict, 首都功能核心区, Xicheng District, Beijing, 100032, China",highway,trunk,trunk,nominatim,True,
+Liaoning,39.844695,116.35961,"Liaoning Jiaozi 东北饺子馆, 嘉和路, Majiapu, Fengtai District, Beijing, 100068, China",amenity,restaurant,amenity,nominatim,True,
+Liaoyang,,,,,,,nominatim,False,not found
+Liberia,,,,,,,nominatim,False,not found
+Lidu area,,,,,,,nominatim,False,not found
+Liechtenstein,,,,,,,nominatim,False,not found
+Lili Yangke,,,,,,,nominatim,False,not found
+Lindong,,,,,,,nominatim,False,not found
+Lingguang Temple of Badachu,,,,,,,nominatim,False,not found
+Lingjing Hutong,39.9147796,116.3672738,"Lingjing Hutong, 西单北大街, 西单北社区, Xichang'anjie Subdistrict, 首都功能核心区, Xicheng District, Beijing, 100032, China",railway,station,railway,nominatim,True,
+Lingyue Temple,,,,,,,nominatim,False,not found
+Linhe,40.4658357,116.0243469,"Linhe, Beijing, 102100, China",place,village,village,nominatim,True,
+Linxia,,,,,,,nominatim,False,not found
+Lisbon,,,,,,,nominatim,False,not found
+Liudaokou,39.9995994,116.3466443,"Liudaokou, Qinghua East Road, Xueyuanlu Subdistrict, Haidian District, Beijing, 100083, China",railway,stop,railway,nominatim,True,
+Liufang,39.9568025,116.4266211,"Liufang, Dongtucheng Road, Hepingjie, Chaoyang District, Beijing, 100028, China",railway,station,railway,nominatim,True,
+Liulichang,39.8940251,116.3758606,"Liulichang Street, 琉璃厂文化街, Chunshu Subdistrict, 首都功能核心区, Xicheng District, Beijing, 100032, China",highway,unclassified,unclassified,nominatim,True,
+Liulichang Ancient Cultural Street,,,,,,,nominatim,False,not found
+Liulihe,39.596202,116.0355934,"Liulihe, 岳琉路, Liulihe, Fangshan District, Beijing, 102403, China",railway,station,railway,nominatim,True,
+Liulihe Town,,,,,,,nominatim,False,not found
+Lixian,39.555011,116.4316117,"Lixian, 大礼路, Lixian, Daxing District, Beijing, 102602, China",railway,station,railway,nominatim,True,
+Liyuan Theatre,,,,,,,nominatim,False,not found
+Lize Business District,39.8662759,116.3256029,"Lize Business District, 金泽东路, 金鹏天润社区, Taipingqiao, Fengtai District, Beijing, 100073, China",railway,station,railway,nominatim,True,
+Lizheng Gate,,,,,,,nominatim,False,not found
+Llama Temple,,,,,,,nominatim,False,not found
+Local Restaurant,39.9302772,116.4509987,"The Local, Sanlitun South Road, Sanlitun, Sanlitun Subdistrict, Chaoyang District, Beijing, 100600, China",amenity,restaurant,amenity,nominatim,True,
+Locomotive Square,,,,,,,nominatim,False,not found
+Long Distance Bus Stations,,,,,,,nominatim,False,not found
+Long Tan Hu Park,39.8780017,116.4232453,"Longtanxihu Park, Tiyuguanlu Subdistrict, 首都功能核心区, Dongcheng District, Beijing, 100010, China",leisure,park,park,nominatim,True,
+Longqing,,,,,,,nominatim,False,not found
+Longtan Lake,,,,,,,nominatim,False,not found
+Longxianghui,,,,,,,nominatim,False,not found
+Longxianghui Takeout,,,,,,,nominatim,False,not found
+Longyan Tea Shop,,,,,,,nominatim,False,not found
+Lotus Pool Park,,,,,,,nominatim,False,not found
+Lu,39.9550289,116.6193483,"路, 北京东北燃气热电中心, Jinzhan, Chaoyang District, Beijing, 100024, China",highway,unclassified,unclassified,nominatim,True,
+Lu City,23.1284072,113.2607221,"Industrial and Commercial Bank of China, 70, Zhongshan 5th Road, Beijing, Yuexiu District, Guangzhou City, Guangdong, 510030, China",amenity,bank,amenity,nominatim,False,outside Beijing
+Luanping,40.7075989,117.1504563,"Great Wall of China, 京沈线, 下二寨, Luanping County, Chengde, Hebei, China",historic,citywalls,historic,nominatim,False,outside Beijing
+Luhe Middle School,,,,,,,nominatim,False,not found
+Luoyang,,,,,,,nominatim,False,not found
+Lüzu Temple,40.6916945,117.1520566,"Luzu Temple, 河火路, Gubeikou, Miyun District, Beijing, China",amenity,place_of_worship,amenity,nominatim,True,
+MBBS,,,,,,,nominatim,False,not found
+Ma Ahong's,,,,,,,nominatim,False,not found
+Ma Ji,40.6867444,117.2150679,"Great Wall of China, Gubeikou, Miyun District, Beijing, Hebei, China",highway,path,road,nominatim,True,
+Ma's Handmade Dumplings,,,,,,,nominatim,False,not found
+Macau,39.9138077,116.4073219,"Delegation of Macao Special Administrative Region in Beijing, Jinyu Hutong, 王府井社区, Donghuamen Subdistrict, 首都功能核心区, Dongcheng District, Beijing, 100010, China",office,diplomatic,office,nominatim,True,
+Madrid,,,,,,,nominatim,False,not found
+Mahmuti,,,,,,,nominatim,False,not found
+Mai Lian Shiguang,,,,,,,nominatim,False,not found
+Malacca Legend,,,,,,,nominatim,False,not found
+Malls at Oriental Plaza,39.9079042,116.4083015,"The Malls at Oriental Plaza, 经贸部通道, 台基厂社区, Donghuamen Subdistrict, 首都功能核心区, Dongcheng District, Beijing, 100010, China",shop,mall,shop,nominatim,True,
+Manchuria,,,,,,,nominatim,False,not found
+Mancoffee,,,,,,,nominatim,False,not found
+Manila,,,,,,,nominatim,False,not found
+Mannelkepis statue,,,,,,,nominatim,False,not found
+Manzhouli,,,,,,,nominatim,False,not found
+Manzhouli City,,,,,,,nominatim,False,not found
+Maquanying,40.0325513,116.4983103,"Maquanying, 香江北路, Cuigezhuang, Chaoyang District, Beijing, 100103, China",railway,station,railway,nominatim,True,
+Marco Polo Bridge,39.849026,116.2128823,"Marco Polo Bridge, Wanping, Fengtai District, Beijing, 100072, China",highway,pedestrian,pedestrian,nominatim,True,
+Masala Pakistani Restaurant,,,,,,,nominatim,False,not found
+MasterCard Center at Wukesong,,,,,,,nominatim,False,not found
+Mathilde,,,,,,,nominatim,False,not found
+McDonalds,39.9481721,116.4708669,"McDonalds, 安家楼村路, 窑口, Maizidian, Chaoyang District, Beijing, 100016, China",amenity,fast_food,amenity,nominatim,True,
+Mei Lanfang Grand Theatre,,,,,,,nominatim,False,not found
+Mei Zui Tang,29.6625335,91.0829599,"CMGD COFFE, 188号, West Beijing Road, 加措社区, Gündêling Subdistrict, Chengguan District, Lhasa, Xizang, 850000, China",amenity,cafe,amenity,nominatim,False,outside Beijing
+Mentoucheng area,,,,,,,nominatim,False,not found
+Mentougou,39.9389127,116.09504,"Mentougou District, Beijing, 102399, China",boundary,administrative,city,nominatim,False,"district (large area, no point)"
+Mentougou District,39.9389127,116.09504,"Mentougou District, Beijing, 102399, China",boundary,administrative,city,nominatim,False,"district (large area, no point)"
+Metro Nanluoguxiang,,,,,,,nominatim,False,not found
+Metro Train Station,,,,,,,nominatim,False,not found
+Metro stop,,,,,,,nominatim,False,not found
+Miaoying Temple,39.9235561,116.3570374,"Miaoying Temple, 171, 阜成门内大街, 安平巷社区, Xinjiekou Subdistrict, 首都功能核心区, Xicheng District, Beijing, 100032, China",amenity,place_of_worship,amenity,nominatim,True,
+Middlebury College,,,,,,,nominatim,False,not found
+Military Museum of the Chinese People's Revolution,39.9083591,116.3178611,"Military Museum of the Chinese People's Revolution, 9, Fuxing Road, Yangfangdian, Haidian District, Beijing, 100038, China",tourism,museum,tourism,nominatim,True,
+Milu Yuan,39.7746336,116.4565919,"Milu Park, Yizhuang, Daxing District, Beijing, China",leisure,nature_reserve,nature_reserve,nominatim,True,
+Ming Dynasty City Wall Site Park,,,,,,,nominatim,False,not found
+Ming Tombs,40.2386353,116.2018465,"Ming Tombs, 涧头环路, 涧头村, 东坟地, Shisanling, Changping District, Beijing, 102249, China",railway,station,railway,nominatim,True,
+Ministry of Rites,,,,,,,nominatim,False,not found
+Mix,40.3540174,116.8288385,"the mix c, 顺密路, Gulou, Miyun District, Beijing, 101500, China",building,commercial,building,nominatim,True,
+Miyun,40.3751032,116.8371838,"Miyun District, Beijing, China",boundary,administrative,city,nominatim,False,"district (large area, no point)"
+Miyun District,40.3751032,116.8371838,"Miyun District, Beijing, China",boundary,administrative,city,nominatim,False,"district (large area, no point)"
+Miyun Kunanchun Folk Restaurant,,,,,,,nominatim,False,not found
+Miyun Mosque,,,,,,,nominatim,False,not found
+Miyun North Station,,,,,,,nominatim,False,not found
+Miyun North railway station,,,,,,,nominatim,False,not found
+Miyun Reservoir,40.5132909,116.8885833,"Miyun Reservoir, Beijing, China",water,reservoir,reservoir,nominatim,True,
+Modernista,39.9431072,116.3934617,"Modernista, Baochao Hutong, 宝钞南社区, Andingmen Subdistrict, 首都功能核心区, Dongcheng District, Beijing, 100010, China",amenity,bar,amenity,nominatim,True,
+Monument to the People's Martyrs,40.4667512,116.5185062,"Monument to the People's Martyrs, 八西路, Qianzhazi, 雁栖镇, Huairou District, Beijing, China",historic,memorial,historic,nominatim,True,
+Moscow,39.9390629,116.3368444,"Moscow, 135, Yushuguan Bridge, Zhanlanlu Subdistrict, 首都功能核心区, Xicheng District, Beijing, 100044, China",amenity,restaurant,amenity,nominatim,True,
+Moti Mahal,,,,,,,nominatim,False,not found
+Mount Haitou,,,,,,,nominatim,False,not found
+Mount Miaofeng,,,,,,,nominatim,False,not found
+Mozambique,,,,,,,nominatim,False,not found
+Mrs. Shan's Green Cow Café,,,,,,,nominatim,False,not found
+Mudanyuan Branch,,,,,,,nominatim,False,not found
+Mughal Darbar,,,,,,,nominatim,False,not found
+Mughals,,,,,,,nominatim,False,not found
+Mujiaoyu,,,,,,,nominatim,False,not found
+Mumbai,,,,,,,nominatim,False,not found
+Muslim Ya Erliji Restaurant,,,,,,,nominatim,False,not found
+Mutianyu Great Wall,40.4345154,116.5605754,"Mutianyu Great Wall, Bohai, Huairou District, Beijing, 101405, China",leisure,nature_reserve,nature_reserve,nominatim,True,
+Muxiyuan Long Distance Bus Station,,,,,,,nominatim,False,not found
+NCPA,,,,,,,nominatim,False,not found
+NUO Hotel Building,,,,,,,nominatim,False,not found
+Nan Culture Exhibition Hall,,,,,,,nominatim,False,not found
+Nan Douya Mosque,39.9264487,116.4262601,"Nandouya Mosque, Dongmencang Alley, 豆瓣社区, Dongsi Subdistrict, 首都功能核心区, Dongcheng District, Beijing, 100010, China",amenity,place_of_worship,amenity,nominatim,True,
+Nanchang Street,39.9170001,116.3850109,"Nanchang Street, 北新华街社区, Xichang'anjie Subdistrict, 首都功能核心区, Xicheng District, Beijing, 100032, China",highway,tertiary,tertiary,nominatim,True,
+Nanjing,39.9087525,116.3516183,"Bank of Nanjing, 10, Fuxingmenbeishuncheng Street, Beijing Financial Street, Financial Street Subdistrict, 首都功能核心区, Xicheng District, Beijing, 100032, China",amenity,bank,amenity,nominatim,True,
+Nanjing City,32.0616702,118.7901099,"Nanjing Paleontological Museum, 39, East Beijing Road, Xuanwumen, Xuanwu District, Nanjing City, Jiangsu, 210008, China",tourism,museum,tourism,nominatim,False,outside Beijing
+Nanjing Road,39.8970026,116.2908455,"Bank of Nanjing, 28, Wanshou Road, Wanshoulu, Haidian District, Beijing, 100858, China",amenity,bank,amenity,nominatim,True,
+Nanking,,,,,,,nominatim,False,not found
+Nankou station,40.2380421,116.123183,"Nankou, 南口东大街, Nankou, Changping District, Beijing, 102202, China",railway,station,railway,nominatim,True,
+Nanluoguoxiang,,,,,,,nominatim,False,not found
+Nanmen Cang,,,,,,,nominatim,False,not found
+Nanning,,,,,,,nominatim,False,not found
+Nantang Cathedral,,,,,,,nominatim,False,not found
+Nanxin Cang,,,,,,,nominatim,False,not found
+Nanxincang Cultural District,,,,,,,nominatim,False,not found
+Nanxincang Leisure and Culture District,,,,,,,nominatim,False,not found
+Nanyuan Airport,39.7821595,116.387675,"Nanyuan Air Base, 警备东路, 西洼地社区, Nanyuan, Fengtai District, Beijing, 100076, China",aeroway,aerodrome,aeroway,nominatim,True,
+Nanyuan District,39.8031874,116.3991659,"China Unicom, 南苑东路, 东新华社区, Nanyuan, Fengtai District, Beijing, 100076, China",office,telecommunication,office,nominatim,True,
+National Art Museum of China,39.9238348,116.4027108,"National Art Museum of China, 1, May 4th Street, 皇城根北街社区, Jingshan Subdistrict, 首都功能核心区, Dongcheng District, Beijing, 100010, China",tourism,museum,tourism,nominatim,True,
+National Center for the Performing Arts,,,,,,,nominatim,False,not found
+National Tennis Center,40.0190144,116.3721905,"National Tennis Center, 速滑馆北路, Aoyuncun, Chaoyang District, Beijing, 100192, China",leisure,sports_centre,leisure,nominatim,True,
+Nestorian Christian church,,,,,,,nominatim,False,not found
+Netherlands,39.9375025,116.4508456,"Embassy of the Netherlands, Sanlitun Zhongjie, Sanlitun, Sanlitun Subdistrict, Chaoyang District, Beijing, 100600, China",office,diplomatic,office,nominatim,False,foreign place (matched an embassy)
+New Delhi,,,,,,,nominatim,False,not found
+New World Underground Supermarket,,,,,,,nominatim,False,not found
+New World at Chongwenmen,,,,,,,nominatim,False,not found
+New York,40.3565136,116.8067094,"NEW YORK SHARON, Shilipu, Miyun District, Beijing, China",landuse,industrial,industrial,nominatim,True,
+New York City,,,,,,,nominatim,False,not found
+New York Pizza,,,,,,,nominatim,False,not found
+New Zealand,39.9141482,116.4425117,"Embassy of New Zealand, 1, Ritan Dongertiao, Chaowai Subdistrict, Chaoyang District, Beijing, 100600, China",office,diplomatic,office,nominatim,False,foreign place (matched an embassy)
+Nine Road Pizzeria,,,,,,,nominatim,False,not found
+Nine-Dragon Cypress,39.9142094,116.437625,"Nine Dragon Cypress, Altar of the Sun, Chaowai Subdistrict, Chaoyang District, Beijing, 100004, China",natural,tree,natural,nominatim,True,
+Nine-Faced Painting Mountain,,,,,,,nominatim,False,not found
+Ningbo,39.8956064,116.4067117,"Bank of Ningbo, East Xinglong Street, 新怡家园社区, Chongwenmenwai Subdistrict, 首都功能核心区, Dongcheng District, Beijing, 100010, China",amenity,bank,amenity,nominatim,True,
+Niujie neighborhood,,,,,,,nominatim,False,not found
+Niujie snack street,,,,,,,nominatim,False,not found
+Niujie 牛街,39.8833663,116.3571112,"China Construction Bank, 11-5, 牛街, Niujie, 首都功能核心区, Xicheng District, Beijing, 100032, China",amenity,bank,amenity,nominatim,True,
+No.74 Wangfujing Street,39.9198442,116.4046601,"Wangfujing Street, 多福巷社区, Donghuamen Subdistrict, 首都功能核心区, Dongcheng District, Beijing, 100010, China",highway,secondary,secondary,nominatim,True,
+North Cathedral at Xishiku,,,,,,,nominatim,False,not found
+North China,40.0881244,116.3035388,"North China Electric Power University - Beijing Campus, Sanhezhuang North Street, Shigezhuang, Changping District, Beijing, 102208, China",amenity,university,amenity,nominatim,True,
+North Korea,39.9178051,116.4387805,"Embassy of North Korea, Shenlu Street, Chaowai Subdistrict, Chaoyang District, Beijing, 100004, China",office,diplomatic,office,nominatim,False,foreign place (matched an embassy)
+Northeast China,,,,,,,nominatim,False,not found
+Northeastern China,,,,,,,nominatim,False,not found
+Northern Suburbs,,,,,,,nominatim,False,not found
+Norway,39.9342048,116.4548043,"Embassy of Norway, 东三环北路, Sanlitun Subdistrict, Chaoyang District, Beijing, 100600, China",office,diplomatic,office,nominatim,False,foreign place (matched an embassy)
+Old Delhi,,,,,,,nominatim,False,not found
+Old Navy,,,,,,,nominatim,False,not found
+Old Summer Palace,40.0050249,116.2947969,"Old Summer Palace Park, 28, Haidian District, Beijing, 100084, China",leisure,park,park,nominatim,True,
+Olympic Water Park,,,,,,,nominatim,False,not found
+One Yuan Restaurant,,,,,,,nominatim,False,not found
+Orchard,,,,,,,nominatim,False,not found
+Orchid hotel,39.9419519,116.3930523,"The Orchid Hotel, 65, Baochao Hutong, 宝钞南社区, Andingmen Subdistrict, 首都功能核心区, Dongcheng District, Beijing, 100010, China",tourism,hotel,tourism,nominatim,True,
+Oriental Pioneer Theater,,,,,,,nominatim,False,not found
+Oslo,,,,,,,nominatim,False,not found
+Oumeihui,,,,,,,nominatim,False,not found
+Outer City,,,,,,,nominatim,False,not found
+Ox,39.9894163,116.2734196,"Bronze Ox, 东堤, 青龙桥街道, Haidian District, Beijing, 100091, China",tourism,attraction,tourism,nominatim,True,
+Oxford,,,,,,,nominatim,False,not found
+Oxford Street,,,,,,,nominatim,False,not found
+Oyster Uncle,,,,,,,nominatim,False,not found
+PEK airport,40.0802322,116.5938886,"Beijing Capital International Airport, 四纬路, Liqiao, Shunyi District, Beijing, 100621, China",aeroway,aerodrome,aeroway,nominatim,True,
+PF Changs,,,,,,,nominatim,False,not found
+Paddy's,39.9394556,116.4405153,"Paddy O'Shea's, Dongzhimen Outer Street, Sanlitun, Sanlitun Subdistrict, Chaoyang District, Beijing, 100027, China",amenity,pub,amenity,nominatim,True,
+Pagoda of Cishou Temple,39.9267695,116.2892743,"Pagoda of Cishou Temple, 西八里庄路, Wanshoulu, Haidian District, Beijing, 100036, China",historic,monument,historic,nominatim,True,
+Pagoda of Tianning Temple,,,,,,,nominatim,False,not found
+Pakistani,,,,,,,nominatim,False,not found
+Pakistani restaurant,,,,,,,nominatim,False,not found
+Palace City,23.1296296,113.2644092,"Archaeological Site Museum of Nanyue Palace, 316, Zhongshan 4th Road, Beijing, Yuexiu District, Guangzhou City, Guangdong, 510030, China",tourism,museum,tourism,nominatim,False,outside Beijing
+Palestine,39.9362367,116.4546208,"Embassy of Palestina, Sanlitun Dongsanjie, Sanlitun, Sanlitun Subdistrict, Chaoyang District, Beijing, 100600, China",office,diplomatic,office,nominatim,False,foreign place (matched an embassy)
+Panda Express,,,,,,,nominatim,False,not found
+Paris,39.9372319,116.3895432,"Paris Baguette, Outer Di'anmen Street, Shichahai, Shichahai Subdistrict, 首都功能核心区, Xicheng District, Beijing, 100032, China",shop,bakery,shop,nominatim,True,
+Pass By Bar,,,,,,,nominatim,False,not found
+Pearl Market,39.88487,116.4143502,"Hongqiao Pearl Market, 天坛东路, 体育总局社区, Tiyuguanlu Subdistrict, 首都功能核心区, Dongcheng District, Beijing, 100010, China",shop,mall,shop,nominatim,True,
+Peking Chamber,39.9499232,116.3945997,"Peking Chamber, Ande Road, 安德路社区, Hepingli Subdistrict, 首都功能核心区, Dongcheng District, Beijing, 100010, China",amenity,restaurant,amenity,nominatim,True,
+Peking Duck Restaurant,39.9278306,116.4561301,"Peking Duck, East 3rd Ring Road North, Tuanjiehu, Chaoyang District, Beijing, 100026, China",amenity,restaurant,amenity,nominatim,True,
+Peking Union College of Medicine,,,,,,,nominatim,False,not found
+Peking Union Medical College Hospital,39.9110517,116.409643,"Peking Union Medical College Hospital, 1, 帅府园胡同, 王府井社区, Donghuamen Subdistrict, 首都功能核心区, Dongcheng District, Beijing, 100730, China",amenity,hospital,amenity,nominatim,True,
+Peking campus,40.1750746,116.1593872,"Peking University (New Yanyuan Campus), 行政楼环形道, Machikou, Changping District, Beijing, 102205, China",amenity,university,amenity,nominatim,True,
+Peninsula Beijing Hotel,,,,,,,nominatim,False,not found
+Philippines,39.9111554,116.4335718,"Embassy of the Republic of the Philippines, Guanghua Road, Chaowai Subdistrict, Chaoyang District, Beijing, 100721, China",office,diplomatic,office,nominatim,False,foreign place (matched an embassy)
+Pianyi Fang,,,,,,,nominatim,False,not found
+Ping'an Street,39.9323165,116.3664868,"Ping'anli, Xingjiekou South Street, Xinjiekou Subdistrict, 首都功能核心区, Xicheng District, Beijing, 100032, China",railway,station,railway,nominatim,True,
+Pinggu,40.1390433,117.1146953,"Pinggu District, Beijing, China",boundary,administrative,city,nominatim,False,"district (large area, no point)"
+Pinggu District,40.1390433,117.1146953,"Pinggu District, Beijing, China",boundary,administrative,city,nominatim,False,"district (large area, no point)"
+Pingliang,,,,,,,nominatim,False,not found
+Pingyao,,,,,,,nominatim,False,not found
+Pingze Gate,,,,,,,nominatim,False,not found
+Pingzemen,,,,,,,nominatim,False,not found
+Pizza Hut,39.999345,116.4576535,"Pizza Hut, 湖光北街辅路, 侯家庄, Wangjing, Chaoyang District, Beijing, 100102, China",amenity,restaurant,amenity,nominatim,True,
+Poland,39.9112176,116.4362018,"Embassy of Poland, 1, Ritan Road, Jianwai Subdistrict, Chaoyang District, Beijing, 100600, China",office,diplomatic,office,nominatim,False,foreign place (matched an embassy)
+Poly Cinema,,,,,,,nominatim,False,not found
+Poly Theater,39.9331789,116.4295024,"Poly Theatre, Dongzhong Jie, 东环社区, Dongzhimen Subdistrict, 首都功能核心区, Dongcheng District, Beijing, 100010, China",amenity,theatre,amenity,nominatim,True,
+Portugal,39.9421648,116.4510048,"Embassy of Portugal in Beijing, Sanlitun East 5th Street, Sanlitun Subdistrict, Chaoyang District, Beijing, 100027, China",office,diplomatic,office,nominatim,False,foreign place (matched an embassy)
+Prague,,,,,,,nominatim,False,not found
+Prince Gong Mansion,39.935255,116.380112,"Prince Kung's Mansion, 17, Qianhai West Street, Shichahai Subdistrict, 首都功能核心区, Xicheng District, Beijing, 100032, China",tourism,museum,tourism,nominatim,True,
+Prince Gong's Mansion,,,,,,,nominatim,False,not found
+Princeton,,,,,,,nominatim,False,not found
+Puerto Rico,,,,,,,nominatim,False,not found
+Pull & Bear,,,,,,,nominatim,False,not found
+Pure Lotur,,,,,,,nominatim,False,not found
+Pure Lotus,,,,,,,nominatim,False,not found
+Pyongyang,,,,,,,nominatim,False,not found
+QMex,,,,,,,nominatim,False,not found
+Qianhai Hutong,,,,,,,nominatim,False,not found
+Qianmen Arrow Tower,,,,,,,nominatim,False,not found
+Qianmen Building,,,,,,,nominatim,False,not found
+Qianmen Dajie Pedestrian Street,,,,,,,nominatim,False,not found
+Qianmen District,39.8984617,116.3941512,"China Railway Mesuem, 前门2号通道, 正义路社区, Qianmen Subdistrict, 首都功能核心区, Dongcheng District, Beijing, 100010, China",tourism,museum,tourism,nominatim,True,
+Qianmen Gate,,,,,,,nominatim,False,not found
+Qianmen Mosque,,,,,,,nominatim,False,not found
+Qianmen Shao Zhu Hutong,,,,,,,nominatim,False,not found
+Qianmen area,,,,,,,nominatim,False,not found
+Qianmen-Dashilar area,,,,,,,nominatim,False,not found
+Qiaofu Fangcaodi,,,,,,,nominatim,False,not found
+Qiaozhuang East railway station,,,,,,,nominatim,False,not found
+Qihua Gate,,,,,,,nominatim,False,not found
+Qingdao,,,,,,,nominatim,False,not found
+Qinghe,40.0400025,116.3090931,"Qinghe, 京新高速, Qinghe, Haidian District, Beijing, 100085, China",railway,station,railway,nominatim,True,
+Qinghe Railway Station,40.0400025,116.3090931,"Qinghe, 京新高速, Qinghe, Haidian District, Beijing, 100085, China",railway,station,railway,nominatim,True,
+Qinghe Station,40.0400164,116.3090657,"Qinghe Station, Shangdi East Road, Shangdi, Haidian District, Beijing, 100193, China",building,train_station,building,nominatim,True,
+Qingnian Lu,39.9318536,116.5113508,"青年路, Pingfang, Chaoyang District, Beijing, 100123, China",highway,secondary,secondary,nominatim,True,
+Qingxiangge,,,,,,,nominatim,False,not found
+Qingyi Garden,,,,,,,nominatim,False,not found
+Qinhuangdao,40.0884919,119.4132223,"Great Wall of China, Beijing–Qinhuangdao Expressway, Duzhuang, Haigang District, Qinhuangdao, Hebei, China",historic,citywalls,historic,nominatim,False,outside Beijing
+Qiqihar,,,,,,,nominatim,False,not found
+Qixing E Street,,,,,,,nominatim,False,not found
+RUC,,,,,,,nominatim,False,not found
+"Raleigh, NC",,,,,,,nominatim,False,not found
+Ramo,,,,,,,nominatim,False,not found
+Red Brick Art Museum,40.041094,116.4937864,"Red brick art museum, 顺白路, Cuigezhuang, Chaoyang District, Beijing, 100103, China",tourism,gallery,tourism,nominatim,True,
+Red Square Pizza,,,,,,,nominatim,False,not found
+Red Theatre,,,,,,,nominatim,False,not found
+Redfort,,,,,,,nominatim,False,not found
+Redfort Indian restaurant,,,,,,,nominatim,False,not found
+Regular institutions of higher education,,,,,,,nominatim,False,not found
+Ren-Min University,40.0145557,116.2539029,"中国人民解放军国防大学, 天秀路, 青龙桥街道, Haidian District, Beijing, 100093, China",amenity,university,amenity,nominatim,True,
+Renmin,39.9031911,116.3914249,"Monument to the People's Heroes, East Guangchang Road, 正义路社区, Donghuamen Subdistrict, 首都功能核心区, Dongcheng District, Beijing, 100010, China",historic,monument,historic,nominatim,True,
+Renmin University of China,39.9695397,116.3071291,"Renmin University of China, 59号, Zhongguancun Main Street, Zhongguancun, Haidian District, Beijing, 100872, China",amenity,university,amenity,nominatim,True,
+Republic of China,39.9217378,116.4303757,"Ministry of Foreign Affairs of the People's Republic of China, 吉市口路, Chaowai Subdistrict, Chaoyang District, Beijing, 100001, China",office,government,office,nominatim,True,
+Republican China,,,,,,,nominatim,False,not found
+Residence of Soong Ching-ling,,,,,,,nominatim,False,not found
+Rita's Water Ice,,,,,,,nominatim,False,not found
+Ritz-Carlton Resort,,,,,,,nominatim,False,not found
+Rome,40.1015001,116.5096677,"Rome Lake, Houshayu, Shunyi District, Beijing, China",natural,water,water,nominatim,True,
+Roubingwan,,,,,,,nominatim,False,not found
+Rug,39.9304907,116.4507915,"The Rug, Sanlitun South Road, Sanlitun, Sanlitun Subdistrict, Chaoyang District, Beijing, 100600, China",amenity,cafe,amenity,nominatim,True,
+Rumi's Secret,,,,,,,nominatim,False,not found
+Rungesheng,,,,,,,nominatim,False,not found
+Runqiyuan Tea House,,,,,,,nominatim,False,not found
+Russia,,,,,,,nominatim,False,not found
+Russian,39.946337,116.4243165,"Russian Embassy Compound, 4, North Dongzhimen Middle Street, 北新仓社区, Beixinqiao Subdistrict, 首都功能核心区, Dongcheng District, Beijing, 100600, China",office,diplomatic,office,nominatim,False,foreign place (matched an embassy)
+Ruzhou,,,,,,,nominatim,False,not found
+Sacrificial Site,,,,,,,nominatim,False,not found
+Sandaochuan,,,,,,,nominatim,False,not found
+Sanduhe Village,,,,,,,nominatim,False,not found
+Sandy Beach,39.9228098,116.398733,"Sandy Beach Intersection West, May 4th Street, 东厂社区, Donghuamen Subdistrict, 首都功能核心区, Dongcheng District, Beijing, 100010, China",highway,bus_stop,highway,nominatim,True,
+Sanlihe Park,,,,,,,nominatim,False,not found
+Sanlitun SOHO,39.9309202,116.4474348,"Sanlitun SOHO, Sanlitun Subdistrict, Chaoyang District, Beijing, China",landuse,retail,retail,nominatim,True,
+Sanlitun Taiko lee,,,,,,,nominatim,False,not found
+Sanlitun neighborhood,,,,,,,nominatim,False,not found
+Sanlitun subdistrict,39.9362307,116.4408423,"Sanlitun Subdistrict, Chaoyang District, Beijing, China",boundary,administrative,suburb,nominatim,True,
+Sanlitun village,,,,,,,nominatim,False,not found
+Sanya,,,,,,,nominatim,False,not found
+Sanyuan Qiao,39.9597061,116.4514799,"Sanyuan Qiao, Airport Expressway, Niuwangmiao, Zuojiazhuang, Chaoyang District, Beijing, 100016, China",railway,station,railway,nominatim,True,
+Sanyuanqiao Station,,,,,,,nominatim,False,not found
+Saveurs de Coree,,,,,,,nominatim,False,not found
+Schindler's Tankstelle,,,,,,,nominatim,False,not found
+School of Labor and Human Resources,,,,,,,nominatim,False,not found
+School of Life Science,,,,,,,nominatim,False,not found
+Schools,,,,,,,nominatim,False,not found
+Scotland,,,,,,,nominatim,False,not found
+Second Embassy District,,,,,,,nominatim,False,not found
+Senior Dinning Room,,,,,,,nominatim,False,not found
+Seoul,39.9955335,116.4714461,"Seoul 798, FuAnXiLu, 小望京, Wangjing, Chaoyang District, Beijing, 100102, China",amenity,restaurant,amenity,nominatim,True,
+Seven-Star Stone,,,,,,,nominatim,False,not found
+Seventeen-Arch Bridge,,,,,,,nominatim,False,not found
+Shaanxi,39.930786,116.4488479,"Shaanxi Noodle King, B1-4, Sanlitun South Road, Sanlitun, Sanlitun Subdistrict, Chaoyang District, Beijing, 100600, China",amenity,restaurant,amenity,nominatim,True,
+Shacheng,,,,,,,nominatim,False,not found
+Shahe Higher Education Park,,,,,,,nominatim,False,not found
+Shandong,,,,,,,nominatim,False,not found
+Shangdao Coffee,,,,,,,nominatim,False,not found
+Shangdu,40.4385085,115.9767159,"Shangdu Shoufu Jiayuan, Beijing, 102100, China",place,village,village,nominatim,True,
+Shanghai School,31.2326792,121.4531119,"Shanghai Aiguo School, West Beijing Road, Zhangjiazhai, Wangjiashe, Shimen Erlu, Jing'an District, Shanghai, 200431, China",amenity,school,amenity,nominatim,False,outside Beijing
+Shangjing,,,,,,,nominatim,False,not found
+Shanhaiguan,40.0223104,119.7441192,"Great Wall of China, Beijing-Harbin Expressway, 孟家沟, Mengjiang, Shanhaiguan District, Qinhuangdao, Hebei, China",historic,citywalls,historic,nominatim,False,outside Beijing
+Shanshui Tianyuan Ethnic Restaurant,,,,,,,nominatim,False,not found
+Shanxi,39.9335669,116.4462246,"Shanxi Noodle Shop, YAXIU West Road, Sanlitun, Sanlitun Subdistrict, Chaoyang District, Beijing, 100600, China",amenity,restaurant,amenity,nominatim,True,
+Shaojiu Hutong,,,,,,,nominatim,False,not found
+Shaoyaoju,39.9759527,116.4297381,"Shaoyaoju, 京承高速, 龙道村, Taiyanggong, Chaoyang District, Beijing, 100029, China",railway,station,railway,nominatim,True,
+Shengyin Courtyard,,,,,,,nominatim,False,not found
+Shengyin Temple,,,,,,,nominatim,False,not found
+Shenlu Jie,39.9187041,116.4377053,"Shenlu Street, Chaowai Subdistrict, Chaoyang District, Beijing, 100004, China",highway,unclassified,unclassified,nominatim,True,
+Shenlu Street,39.9187041,116.4377053,"Shenlu Street, Chaowai Subdistrict, Chaoyang District, Beijing, 100004, China",highway,unclassified,unclassified,nominatim,True,
+Shenmu,,,,,,,nominatim,False,not found
+Shenwumen,39.9209365,116.3905732,"Gate of Divine Might, Eastern Outer Wall, 智德社区, Donghuamen Subdistrict, 首都功能核心区, Dongcheng District, Beijing, 100010, China",historic,city_gate,historic,nominatim,True,
+Shenyang,40.1837816,116.3595543,"Shenyang J-8, 英雄大道, 大汤山, Xiaotangshan, Changping District, Beijing, China",historic,aircraft,historic,nominatim,True,
+Shibao Street,,,,,,,nominatim,False,not found
+Shichaihai park,,,,,,,nominatim,False,not found
+Shidu Scenic Area,,,,,,,nominatim,False,not found
+Shidu Town,,,,,,,nominatim,False,not found
+Shifang Pujue Temple,,,,,,,nominatim,False,not found
+Shijia Hutong,39.8926184,116.3901834,"Shijia Hutong, Dashilanr Subdistrict, 首都功能核心区, Xicheng District, Beijing, 100032, China",highway,service,road,nominatim,True,
+Shijiazhuang,,,,,,,nominatim,False,not found
+Shijingshan District,39.9046102,116.216797,"Shijingshan District, Beijing, China",boundary,administrative,city,nominatim,False,"district (large area, no point)"
+Shilihe,39.8647129,116.4525595,"Shilihe, East 3rd Ring Road, 饮马井, Shibalidian, Chaoyang District, Beijing, 100122, China",railway,station,railway,nominatim,True,
+Shine Hills,40.0863841,116.5311977,"Shine Hills (Southern Zone), Konggang, Shunyi District, Beijing, China",landuse,retail,retail,nominatim,True,
+Shixia,40.303327,115.9475198,"Shixia, Beijing, China",place,village,village,nominatim,True,
+Shizisi,39.743108,115.9015062,"Shizisi Temple, 金祖山登山步道, 新房子, Zhoukoudian, Fangshan District, Beijing, China",amenity,place_of_worship,amenity,nominatim,True,
+Shizuishan,,,,,,,nominatim,False,not found
+Shopping Centres,,,,,,,nominatim,False,not found
+Shougang,39.9097054,116.1455043,"Big Air Shougang, Gucheng, Shijingshan District, Beijing, China",landuse,winter_sports,winter_sports,nominatim,True,
+Shuangqing Villa,,,,,,,nominatim,False,not found
+Shun,40.1487504,116.6538745,"Shunyi District, Beijing, China",boundary,administrative,city,nominatim,False,"district (large area, no point)"
+Shuncheng Gate,,,,,,,nominatim,False,not found
+Shunyi Olympic Rowing-Canoeing Park,40.1825897,116.6866038,"Shunyi Olympic Rowing-Canoeing Park, 白马路辅路, Shuangfeng, Shunyi District, Beijing, 101300, China",leisure,sports_centre,leisure,nominatim,True,
+Shunyi West Railway Station,40.1787983,116.4853413,"Shunyixi, 大庆-广州高速公路, Gaoliying, Shunyi District, Beijing, China",railway,station,railway,nominatim,True,
+Sichuan,39.9329602,116.4379478,"Sichuan, Chunxiu Street, Dongzhimen Subdistrict, Sanlitun Subdistrict, Chaoyang District, Beijing, 100020, China",amenity,restaurant,amenity,nominatim,True,
+Sichuan province,,,,,,,nominatim,False,not found
+Siheyuans,,,,,,,nominatim,False,not found
+Sihui Station,39.9075722,116.4893819,"Sihui, Jianguo Road, Gaobeidian, Chaoyang District, Beijing, 100025, China",railway,station,railway,nominatim,True,
+Silk Street,39.908119,116.4435002,"Silk Street Market, Jianwai Subdistrict, Chaoyang District, Beijing, China",landuse,retail,retail,nominatim,True,
+Simatai,39.7814288,115.6252288,"Simatai, Beijing, China",place,village,village,nominatim,True,
+Simatai Great Wall,40.6568736,117.2827717,"Simatai Great Wall, Gubeikou, Miyun District, Beijing, Hebei, China",leisure,nature_reserve,nature_reserve,nominatim,True,
+Sinology Institute,,,,,,,nominatim,False,not found
+Sirteen,,,,,,,nominatim,False,not found
+Smith College,,,,,,,nominatim,False,not found
+Songjiazhuang station,39.8443821,116.4219287,"Songjiazhuang, Shiliuzhuang Street, 鲁能·钓鱼台·美高梅公馆, Shiliuzhuang, Fengtai District, Beijing, 100075, China",railway,station,railway,nominatim,True,
+Songshan Nature Reserve,40.5233477,115.7890649,"Beijing Songshan National Nature Reserve, Beijing, Hebei, China",leisure,nature_reserve,nature_reserve,nominatim,True,
+South Africa,39.9405412,116.451847,"Embassy of South Africa, Sanlitun East Street, Sanlitun, Sanlitun Subdistrict, Chaoyang District, Beijing, 100027, China",office,diplomatic,office,nominatim,False,foreign place (matched an embassy)
+South Drum Tower Street,,,,,,,nominatim,False,not found
+South German Bakery,39.9353626,116.4426354,"South German Bakery, Xingfucun Middle Road, Sanlitun, Sanlitun Subdistrict, Chaoyang District, Beijing, 100027, China",shop,bakery,shop,nominatim,True,
+Southern City,23.1343734,113.2592511,"Southern Gate Tower, Dongfeng Middle Road, Hongqiao, Yuexiu District, Guangzhou City, Guangdong, 510030, China",building,gatehouse,building,nominatim,False,outside Beijing
+Southwest Associated University,,,,,,,nominatim,False,not found
+Soviet Union,,,,,,,nominatim,False,not found
+Spain,39.9408531,116.4484675,"Embassy of Spain, 三里屯西五街, Sanlitun Subdistrict, Chaoyang District, Beijing, 100027, China",office,diplomatic,office,nominatim,False,foreign place (matched an embassy)
+Spring Scenery Park,,,,,,,nominatim,False,not found
+Square,40.0059016,116.4659712,"Square, 鞑子坟, Donghu, Chaoyang District, Beijing, 100102, China",place,square,square,nominatim,True,
+St. Joseph's,39.9159425,116.4059366,"St. Joseph's Wangfujing Cathedral, 74, Wangfujing Street, 韶九社区, Donghuamen Subdistrict, 首都功能核心区, Dongcheng District, Beijing, 100010, China",amenity,place_of_worship,amenity,nominatim,True,
+St. Joseph's (DongTang),,,,,,,nominatim,False,not found
+Stanford,39.9964271,116.3035673,"Stanford Center, 5号, Yi He Yuan Road, 一顷园, 青龙桥街道, Haidian District, Beijing, 100091, China",office,research,office,nominatim,True,
+Stanford Center,39.9964271,116.3035673,"Stanford Center, 朗润园北路, 成府, Yanyuan, Haidian District, Beijing, 100871, China",office,research,office,nominatim,True,
+Starlight Salon at Euro plaza,,,,,,,nominatim,False,not found
+States,39.9531638,116.4601918,"Embassy of the United States of America, 55, 安家楼路, Maizidian, Chaoyang District, Beijing, 100600, China",office,diplomatic,office,nominatim,False,foreign place (matched an embassy)
+Steak House,40.6500244,117.2668813,"Watch Tower Steak House, 汤市街, Beijing WTown, Gubeikou, Miyun District, Beijing, China",amenity,restaurant,amenity,nominatim,True,
+Stone Man Peak,,,,,,,nominatim,False,not found
+Stone Within a Stone,,,,,,,nominatim,False,not found
+Sultan,,,,,,,nominatim,False,not found
+Suqing Gate,,,,,,,nominatim,False,not found
+Suwon,,,,,,,nominatim,False,not found
+Suzhou,39.9612484,116.3015319,"Suzhou Qiao, 万泉河路, 万泉庄北社区, 合建楼社区, Haidian, Haidian District, Beijing, 100872, China",railway,station,railway,nominatim,True,
+Suzie Wong,,,,,,,nominatim,False,not found
+Switzerland,39.9431247,116.4534327,"Embassy of Switzerland, Sanlitun East 6th Street, Sanlitun Subdistrict, Chaoyang District, Beijing, 100125, China",office,diplomatic,office,nominatim,False,foreign place (matched an embassy)
+Sydney,39.8078321,116.2844542,"Sydney Opera House, 葆台路, Huaxiang, Fengtai District, Beijing, 100070, China",tourism,attraction,tourism,nominatim,True,
+Syrian pastry shop,,,,,,,nominatim,False,not found
+THU,40.0802322,116.5938886,"Beijing Capital International Airport, 四纬路, Liqiao, Shunyi District, Beijing, 100621, China",aeroway,aerodrome,aeroway,nominatim,True,
+Table Mountain,,,,,,,nominatim,False,not found
+Tacheng,,,,,,,nominatim,False,not found
+Taco Bar,39.9310965,116.4509131,"The Taco Bar, Gongrentiyuchang North Road, Sanlitun, Sanlitun Subdistrict, Chaoyang District, Beijing, 100600, China",amenity,restaurant,amenity,nominatim,True,
+Taihang Mountains,,,,,,,nominatim,False,not found
+Taikoo Lee,,,,,,,nominatim,False,not found
+Taipei,,,,,,,nominatim,False,not found
+Taisui's statue,,,,,,,nominatim,False,not found
+Taiwan,39.9034896,116.2307231,"Beijing Taiwan Street, Babaoshan, Shijingshan District, Beijing, China",landuse,retail,retail,nominatim,True,
+Taiye Pond,,,,,,,nominatim,False,not found
+Taiyro,,,,,,,nominatim,False,not found
+Taiyuan,39.8738723,116.4118694,"Taiyuan Gate, East Yongdingmen Street, 昭亨社区, Tiantan Subdistrict, 首都功能核心区, Dongcheng District, Beijing, 100010, China",building,gate,building,nominatim,True,
+Tan,39.8799066,116.4028716,"Temple of Heaven, 首都功能核心区, Dongcheng District, Beijing, 100010, China",leisure,park,plot,nominatim,True,
+Tanggu,39.2137619,117.6475396,"Tanggu-Chengde Expressway, 清河农场, Baizhifang Subdistrict, Xicheng District, Beijing, 100032, China",highway,motorway,motorway,nominatim,True,
+Tanghe Halal Restaurant,,,,,,,nominatim,False,not found
+Tangshan,39.7980361,118.1315521,"Tangshan Fengrun, Beijing-Harbin Expressway, Fengrun, Fengrun District, Tangshan, Hebei, China",highway,motorway_junction,highway,nominatim,False,outside Beijing
+Tanzhe Temple,39.9028434,116.0244727,"Tanzhe Temple, Tanzhesi, Mentougou District, Beijing, China",leisure,park,park,nominatim,True,
+Taobao,,,,,,,nominatim,False,not found
+Temple of Agriculture,,,,,,,nominatim,False,not found
+Temple of Earth (Ditan),,,,,,,nominatim,False,not found
+Temple of the Moon (Yuetan),,,,,,,nominatim,False,not found
+Temple of the Sun (Ritan),,,,,,,nominatim,False,not found
+Tenrenfu tea houses,,,,,,,nominatim,False,not found
+Terminal 1,40.0805106,116.5823169,"首都机场T2西区卫星厅, 航管南路, Shoudujichang, Chaoyang District, Beijing, 100621, China",aeroway,terminal,aeroway,nominatim,True,
+Terminal 2,40.0787258,116.5883951,"Terminal 2, 出租车专用道, Shoudujichang, Chaoyang District, Beijing, 100621, China",aeroway,terminal,aeroway,nominatim,True,
+Terminal 3,40.0567073,116.6089184,"Terminal 3, 四经路, Tianzhu, Shunyi District, Beijing, 100621, China",aeroway,terminal,aeroway,nominatim,True,
+Thailand,40.3541212,116.0052969,"China-Thailand Friendship Monument, （非成熟路线）, Badaling, Yanqing District, Beijing, China",historic,memorial,historic,nominatim,True,
+Third Embassy District,,,,,,,nominatim,False,not found
+Thirteen Ming Tombs,,,,,,,nominatim,False,not found
+Three Mountains and Five Gardens,,,,,,,nominatim,False,not found
+Tianamen West,,,,,,,nominatim,False,not found
+Tianamen square,39.8968891,116.3949113,"True Go Tianamen Square, 2, Changxiang Ertiao, 大江社区, Qianmen Subdistrict, 首都功能核心区, Dongcheng District, Beijing, 100010, China",tourism,hotel,tourism,nominatim,True,
+Tiananmen Gate Tower,,,,,,,nominatim,False,not found
+Tianchang Temple,,,,,,,nominatim,False,not found
+Tianchi Lake,,,,,,,nominatim,False,not found
+Tiandi Theatre,,,,,,,nominatim,False,not found
+Tianjin,40.0344509,115.6051676,"Tianjin Pass, Zhaitang, Mentougou District, Beijing, China",natural,saddle,saddle,nominatim,True,
+Tianjin city,,,,,,,nominatim,False,not found
+Tianmi Bakery,,,,,,,nominatim,False,not found
+Tianning Pagoda,,,,,,,nominatim,False,not found
+Tianning Temple,39.8935443,116.3397781,"Tianning Temple, Guanganmenwai Subdistrict, 首都功能核心区, Xicheng District, Beijing, 100032, China",landuse,religious,religious,nominatim,True,
+Tianqiao Acrobatics Theatre,,,,,,,nominatim,False,not found
+Tianqiao Mosque,,,,,,,nominatim,False,not found
+Tianshou Mountain,,,,,,,nominatim,False,not found
+Tiantan East Gate Station,,,,,,,nominatim,False,not found
+Tiantan Tiantan Park,39.8799066,116.4028716,"Temple of Heaven, 首都功能核心区, Dongcheng District, Beijing, 100010, China",leisure,park,plot,nominatim,True,
+Tiantandongmen Stn,,,,,,,nominatim,False,not found
+Tibet,39.986552,116.4077851,"Tibet Hotel, 北四环东路, Xiaoguan, Chaoyang District, Beijing, 100101, China",tourism,hotel,tourism,nominatim,True,
+Tibetan Buddhist Temple,,,,,,,nominatim,False,not found
+Tibetan district,40.0040637,116.3701159,"Institute of Tibetan Plateau Research, ITP CAS, Lincui Road, 侯庄, Aoyuncun, Chaoyang District, Beijing, 100191, China",office,research,office,nominatim,True,
+Tieling,42.2828499,123.8731623,"Tieling Service Area, Beijing-Harbin Expressway, Longshan, Yinzhou District, Tieling City, Liaoning, China",highway,services,highway,nominatim,False,outside Beijing
+Timekeepers,,,,,,,nominatim,False,not found
+Toast restaurant,39.9416479,116.3932853,"Toast by the Orchid, Baochao Hutong, 宝钞南社区, Andingmen Subdistrict, 首都功能核心区, Dongcheng District, Beijing, 100010, China",amenity,restaurant,amenity,nominatim,True,
+Tong,39.9841106,116.4666395,"SCB, 7, 阜通东大街辅路, 西八间房, Wangjing, Chaoyang District, Beijing, 100102, China",building,office,building,nominatim,True,
+Tongjiao Temple,39.9428776,116.4200187,"Tongjiao Temple, Min'an Street, 民安社区, Beixinqiao Subdistrict, 首都功能核心区, Dongcheng District, Beijing, 100010, China",amenity,place_of_worship,amenity,nominatim,True,
+Tongliao,,,,,,,nominatim,False,not found
+Tongxian,,,,,,,nominatim,False,not found
+Tongzhou Canal Park,,,,,,,nominatim,False,not found
+Tongzhou City,,,,,,,nominatim,False,not found
+Tongzhou District,39.9069176,116.6516918,"Tongzhou District, Beijing, China",boundary,administrative,city,nominatim,False,"district (large area, no point)"
+Tongzhou West Station,39.9034825,116.6207504,"Tongzhouxi, 红果园路, Yangzhuang, Tongzhou District, Beijing, 101101, China",railway,station,railway,nominatim,True,
+Tongzhou West railway station,39.9034825,116.6207504,"Tongzhouxi, 红果园路, Yangzhuang, Tongzhou District, Beijing, 101101, China",railway,station,railway,nominatim,True,
+Tower 14,40.4405428,116.5601401,"Tower 14, Mu Tian Yu Great Wall, 雁栖镇, Huairou District, Beijing, 101405, China",man_made,tower,man_made,nominatim,True,
+Tower 20,40.4481318,116.5538441,"Tower 20, Great Wall of China, 雁栖镇, Huairou District, Beijing, China",man_made,tower,man_made,nominatim,True,
+Tower 3B,,,,,,,nominatim,False,not found
+Tsinghua Universities,40.0022905,116.320963,"Tsinghua University, 30, Shuangqing Road, Dongsheng, Haidian District, Beijing, 100084, China",amenity,university,amenity,nominatim,True,
+Tsinghua office,,,,,,,nominatim,False,not found
+Tuanjiehu Park,39.9244956,116.4585005,"Tuanjiehu Park, Tuanjiehu, Chaoyang District, Beijing, China",leisure,park,park,nominatim,True,
+Tucheng,,,,,,,nominatim,False,not found
+Turkish restaurant,39.9180807,116.4375673,"Desert Rose Turkish restaurant, Shenlu Street, Chaowai Subdistrict, Chaoyang District, Beijing, 100004, China",amenity,restaurant,amenity,nominatim,True,
+Twenty-Eight Scenic Spots,,,,,,,nominatim,False,not found
+U.K,,,,,,,nominatim,False,not found
+U.S,39.8535213,116.3166795,"Dongguantou South, 东管头南街, Taipingqiao, Fengtai District, Beijing, 100070, China",railway,station,railway,nominatim,True,
+UCAS,40.4090108,116.670567,"University of Chinese Academy of Sciences, YanQi Lake Campus, 380, Jing Jia Highway, Huaibei, Huairou District, Beijing, 101408, China",amenity,university,amenity,nominatim,True,
+UCEAP,,,,,,,nominatim,False,not found
+UK,39.9211975,116.4255217,"UK visa application centre, 南水关胡同, 竹杆社区, Chaoyangmen Subdistrict, 首都功能核心区, Dongcheng District, Beijing, 100010, China",office,diplomatic,office,nominatim,True,
+USA,,,,,,,nominatim,False,not found
+Ukraine,39.9441364,116.4508736,"Embassy of Ukraine, Sanlitun East 6th Street, Sanlitun Subdistrict, Chaoyang District, Beijing, 100125, China",office,diplomatic,office,nominatim,False,foreign place (matched an embassy)
+Ulaanbaatar,,,,,,,nominatim,False,not found
+Uni,39.9467477,116.3073015,"China Institutes of Contemporary International Relations, South Minzu University Road, Zizhuyuan, Haidian District, Beijing, 100048, China",office,government,office,nominatim,True,
+Universities,,,,,,,nominatim,False,not found
+University of Chicago,,,,,,,nominatim,False,not found
+University of Chinese Academy of Sciences,39.907697,116.2440577,"University of Chinese Academy of Sciences (Yuquanlu Campus), 19号甲, Yuquan Road, Laoshan, Shijingshan District, Beijing, 100049, China",amenity,university,amenity,nominatim,True,
+University of Chinese Academy of Social Sciences,39.7386832,116.1737414,"University of Chinese Academy of Social Sciences, 11号, 长于大街, Gongchen, Fangshan District, Beijing, 102488, China",amenity,university,amenity,nominatim,True,
+University of Colorado,,,,,,,nominatim,False,not found
+University of Colorado Denver,,,,,,,nominatim,False,not found
+University of International Business and Economics,39.977598,116.4215242,"University of International Business and Economics, 惠中大道, 慧忠庵, Xiaoguan, Chaoyang District, Beijing, 100029, China",amenity,university,amenity,nominatim,True,
+University of Puerto Rico,,,,,,,nominatim,False,not found
+University of Science and Technology,39.9902333,116.3531753,"University of Science and Technology Beijing, 30号, Xueyuan Road, Xueyuanlu Subdistrict, Haidian District, Beijing, 100083, China",amenity,university,amenity,nominatim,True,
+University of the Chinese Academy of Sciences,,,,,,,nominatim,False,not found
+Urumqi,,,,,,,nominatim,False,not found
+Usyd,,,,,,,nominatim,False,not found
+Vajra Throne Pagoda,,,,,,,nominatim,False,not found
+Vajra Throne of Zhenjue Temple,,,,,,,nominatim,False,not found
+Vancouver,,,,,,,nominatim,False,not found
+Vics,,,,,,,nominatim,False,not found
+Vietnam,39.911637,116.4396711,"Embassy of Vietnam, Guanghua Road, Chaowai Subdistrict, Chaoyang District, Beijing, 100004, China",office,diplomatic,office,nominatim,False,foreign place (matched an embassy)
+Vix,,,,,,,nominatim,False,not found
+Wall,40.3808564,116.0058917,"Great Wall of China, Dayushu, Yanqing District, Beijing, China",military,cordon,military,nominatim,True,
+WanLi,39.6277739,116.1967651,"Wanli, Beijing, China",place,village,village,nominatim,True,
+Wangfujing Department Store,,,,,,,nominatim,False,not found
+Wangjing subway station,39.9946013,116.44612,"Subway Wangjing west Station, 湖光中街, 南湖渠, Wangjing, Chaoyang District, Beijing, 100102, China",highway,bus_stop,highway,nominatim,True,
+Wanning Bridge,,,,,,,nominatim,False,not found
+Wanping,39.8390794,116.2315862,"Wanping, Fengtai District, Beijing, China",boundary,administrative,suburb,nominatim,True,
+Wanshou Road,39.914549,116.2890063,"Wanshou Road, Wanshoulu, Haidian District, Beijing, 100036, China",highway,primary,primary,nominatim,True,
+Wanshou Temple,,,,,,,nominatim,False,not found
+Warsaw,,,,,,,nominatim,False,not found
+Watchtower Lamps,,,,,,,nominatim,False,not found
+Weihai,,,,,,,nominatim,False,not found
+Weixian,,,,,,,nominatim,False,not found
+Wenming Gate,,,,,,,nominatim,False,not found
+West Tucheng Road,,,,,,,nominatim,False,not found
+Western Mahua,39.8948016,116.4129866,"Western Mahua, 手帕胡同, 西花市南里西区社区, Chongwenmenwai Subdistrict, 首都功能核心区, Dongcheng District, Beijing, 100010, China",amenity,restaurant,amenity,nominatim,True,
+Western Mahua Beef Noodle,,,,,,,nominatim,False,not found
+Western countries,,,,,,,nominatim,False,not found
+Western style cafe,,,,,,,nominatim,False,not found
+White Cloud Temple,,,,,,,nominatim,False,not found
+Workers' Stadium and Workers' Arena,,,,,,,nominatim,False,not found
+World Trade Center Tower III,39.9109754,116.4523655,"World Trade Center Tower III, East Jintong Road, Beijing Central Business District, Jianwai Subdistrict, Chaoyang District, Beijing, 100026, China",building,yes,building,nominatim,True,
+Wright Room,,,,,,,nominatim,False,not found
+Wudaokou area,,,,,,,nominatim,False,not found
+Wudinghou Street,39.9171442,116.3544328,"Wudinghou Street, Beijing Financial Street, Financial Street Subdistrict, 首都功能核心区, Xicheng District, Beijing, 100032, China",highway,secondary,secondary,nominatim,True,
+Wuhan,,,,,,,nominatim,False,not found
+Wukesong Gymnasium,,,,,,,nominatim,False,not found
+Wumen,39.9121168,116.3915912,"Meridian Gate, Eastern Outer Wall, 智德社区, Donghuamen Subdistrict, 首都功能核心区, Dongcheng District, Beijing, 100010, China",historic,city_gate,historic,nominatim,True,
+Wusi Avenue,,,,,,,nominatim,False,not found
+Xi'an,39.7870462,115.8822127,"Xi'an, Beijing, China",place,village,village,nominatim,True,
+Xiamen,39.9744846,116.3328478,"Xiamen Commerce Hotel, Yingxia Street, Zhongguancun, Haidian District, Beijing, 100098, China",tourism,hotel,tourism,nominatim,True,
+Xian,40.464327,116.1408488,"Great Wall of China, （非成熟路线）, Yongning, Yanqing District, Beijing, China",historic,citywalls,historic,nominatim,True,
+Xiangshan Park,39.9894,116.1813774,"Fragrant Hills Park, Xiangshan, Haidian District, Beijing, China",leisure,nature_reserve,nature_reserve,nominatim,True,
+Xiangshui Lake,,,,,,,nominatim,False,not found
+Xianhui Supermarket,,,,,,,nominatim,False,not found
+Xiaoxi Mountain,,,,,,,nominatim,False,not found
+Xiayunling,39.7281907,115.7409748,"Xiayunling, Fangshan District, Beijing, China",boundary,administrative,town,nominatim,True,
+Xibahe Nanlu,39.9506032,116.4286612,"South Xibahe Road, Dongzhimen Subdistrict, Xiangheyuan, Chaoyang District, Beijing, 100028, China",highway,tertiary,tertiary,nominatim,True,
+Xicheng Dist,39.9108672,116.3599221,"Xicheng District, Beijing, 100032, China",boundary,administrative,city,nominatim,False,"district (large area, no point)"
+Xidan Commercial Street,,,,,,,nominatim,False,not found
+Xidan District,39.9017891,116.3686126,"Industrial and Commercial Bank of China, Xuanwumen Inner Avenue, 未英社区, Xichang'anjie Subdistrict, 首都功能核心区, Xicheng District, Beijing, 100032, China",amenity,bank,amenity,nominatim,True,
+Xiguan City,,,,,,,nominatim,False,not found
+Xihai,39.9450516,116.3705816,"Xihai Lake, Shichahai Subdistrict, 首都功能核心区, Xicheng District, Beijing, 100032, China",water,lake,lake,nominatim,True,
+Xihongmen Huiju Shopping Center,,,,,,,nominatim,False,not found
+Xihuamen,39.9135364,116.3867093,"West Glorious Gate, Eastern Outer Wall, 智德社区, Donghuamen Subdistrict, 首都功能核心区, Dongcheng District, Beijing, 100010, China",building,yes,building,nominatim,True,
+Xihuang Temple,,,,,,,nominatim,False,not found
+Xihuangchenggen Street,39.9236914,116.3710065,"North Xihuangchenggen Street, Shichahai Subdistrict, 首都功能核心区, Xicheng District, Beijing, 100032, China",highway,tertiary,tertiary,nominatim,True,
+Xijiao,39.9586736,116.2537586,"Beijing Xijiao Airbase, Xing Shi Kou Road, 佟家坟, Sijiqing, Haidian District, Beijing, 100143, China",aeroway,aerodrome,aeroway,nominatim,True,
+Xilaishun,,,,,,,nominatim,False,not found
+Xilin,,,,,,,nominatim,False,not found
+Xinfadi Station,39.8225567,116.3402526,"Xinfadi, 京开高速辅路, Huaxiang, Fengtai District, Beijing, 100076, China",railway,station,railway,nominatim,True,
+Xingfucun,39.9350843,116.4409385,"Xingfucun Middle Road, Sanlitun, Sanlitun Subdistrict, Chaoyang District, Beijing, 100020, China",highway,residential,residential,nominatim,True,
+Xingjing,,,,,,,nominatim,False,not found
+Xinglong,40.4151975,117.2279675,"Great Wall of China, 密兴路, Dachengzi, Xinglong County, Chengde, Hebei, China",historic,citywalls,historic,nominatim,False,outside Beijing
+Xingyuan Dadu,,,,,,,nominatim,False,not found
+Xingyuan Zhai Ethnic Restaurant,,,,,,,nominatim,False,not found
+Xinhua Department Store,39.9463369,116.3651225,"Xinhua Department Store, 德胜门西大街, 西里一区社区, Xinjiekou Subdistrict, 首都功能核心区, Xicheng District, Beijing, 100032, China",shop,clothes,shop,nominatim,True,
+Xinhua Gate,39.9063193,116.3797082,"Xinhua Gate, West Chang'an Street, 北新华街社区, Xichang'anjie Subdistrict, 首都功能核心区, Xicheng District, Beijing, 100032, China",building,yes,building,nominatim,True,
+Xining,,,,,,,nominatim,False,not found
+Xinjiang Building,,,,,,,nominatim,False,not found
+Xinjiekou Musical Instrument Street,,,,,,,nominatim,False,not found
+Xinjiekou North Street,39.9414518,116.3662026,"North Xingjiekou Street, 西里一区社区, Xinjiekou Subdistrict, 首都功能核心区, Xicheng District, Beijing, 100032, China",highway,primary,primary,nominatim,True,
+Xinjiekou South Street,39.9342176,116.3666248,"China Post, Xingjiekou South Street, Xinjiekou Subdistrict, 首都功能核心区, Xicheng District, Beijing, 100032, China",amenity,post_box,amenity,nominatim,True,
+Xinjieku,,,,,,,nominatim,False,not found
+Xinyuezhai,,,,,,,nominatim,False,not found
+Xiong'an,39.9037459,116.3953896,"National Museum of China, 16, East Chang'an Street, 南池子社区, Donghuamen Subdistrict, 首都功能核心区, Dongcheng District, Beijing, 100006, China",tourism,museum,tourism,nominatim,True,
+Xiong'an New Area,,,,,,,nominatim,False,not found
+Xisi Beijie,,,,,,,nominatim,False,not found
+Xitang,,,,,,,nominatim,False,not found
+Xizhimen Station,39.9459061,116.3461866,"Beijingbei, Jiaotong University Road, Beixiaguan, Haidian District, Beijing, 100082, China",railway,station,railway,nominatim,True,
+Xizhimen subway station,,,,,,,nominatim,False,not found
+Xuanwu,39.8906468,116.356107,"Xuanwu Hospital of the Capital Medical University, Changchun Street, Guanganmennei Subdistrict, 首都功能核心区, Xicheng District, Beijing, 100032, China",amenity,hospital,amenity,nominatim,True,
+Xuanwu District,39.8906468,116.356107,"Xuanwu Hospital of the Capital Medical University, Changchun Street, Guanganmennei Subdistrict, 首都功能核心区, Xicheng District, Beijing, 100032, China",amenity,hospital,amenity,nominatim,True,
+Xuzhou,,,,,,,nominatim,False,not found
+Xuǎnyíng,,,,,,,nominatim,False,not found
+Yan,40.4267059,116.0553299,"Great Wall of China, 东红山路, Jingzhuang, Yanqing District, Beijing, China",historic,citywalls,historic,nominatim,True,
+Yangjinglong Vegetarian,,,,,,,nominatim,False,not found
+Yangshan Hill,,,,,,,nominatim,False,not found
+Yangzhou,,,,,,,nominatim,False,not found
+Yanjiao,,,,,,,nominatim,False,not found
+Yanjing,39.8777623,116.3825838,"North Yanjing Street, Tianqiao Subdistrict, 首都功能核心区, Xicheng District, Beijing, 100032, China",highway,unclassified,unclassified,nominatim,True,
+Yanlanlou Takeout,,,,,,,nominatim,False,not found
+Yanle Hutong,,,,,,,nominatim,False,not found
+Yanqi lake,40.3961209,116.6707789,"Yanqi Lake, 雁栖镇, Huairou District, Beijing, China",water,reservoir,reservoir,nominatim,True,
+Yanqing,40.4568127,115.9705791,"Yanqing District, Beijing, 102100, China",boundary,administrative,city,nominatim,False,"district (large area, no point)"
+Yanqing District,40.4568127,115.9705791,"Yanqing District, Beijing, 102100, China",boundary,administrative,city,nominatim,False,"district (large area, no point)"
+Yanshan,39.7477611,115.9521142,"燕山, 燕山中路, 凤凰亭, Dongfeng, Fangshan District, Beijing, 102400, China",railway,station,railway,nominatim,True,
+Yanshan District,39.7477611,115.9521142,"燕山, 燕山中路, 凤凰亭, Dongfeng, Fangshan District, Beijing, 102400, China",railway,station,railway,nominatim,True,
+Yanshan Mountains,,,,,,,nominatim,False,not found
+Yantai,,,,,,,nominatim,False,not found
+Yaojiayuan Subway Station,,,,,,,nominatim,False,not found
+Yazi Bridge,,,,,,,nominatim,False,not found
+Yaziqiao,,,,,,,nominatim,False,not found
+Yenching,39.9900022,116.301427,"Yenching Academy of Peking University, 5号, 颐和园路, 稻香园北社区, Haidian, Haidian District, Beijing, 100871, China",office,educational_institution,office,nominatim,True,
+Yenching Academy,39.9900022,116.301427,"Yenching Academy of Peking University, 5号, 颐和园路, 稻香园北社区, Haidian, Haidian District, Beijing, 100871, China",office,educational_institution,office,nominatim,True,
+Yenching University,39.9900022,116.301427,"Yenching Academy of Peking University, 5号, 颐和园路, 稻香园北社区, Haidian, Haidian District, Beijing, 100871, China",office,educational_institution,office,nominatim,True,
+Yijinzhai,,,,,,,nominatim,False,not found
+Yiliu Hutong,,,,,,,nominatim,False,not found
+Yin's,39.9656962,116.3536977,"Publisher of People's Education Press, 44, 北三环中路, Beitaipingzhuang, Haidian District, Beijing, 100088, China",man_made,works,man_made,nominatim,True,
+Yinchuan,,,,,,,nominatim,False,not found
+Yingtian,,,,,,,nominatim,False,not found
+Yingxian,,,,,,,nominatim,False,not found
+Yishun Halal Snack Shop,,,,,,,nominatim,False,not found
+Yiwu,,,,,,,nominatim,False,not found
+Yixuan Dumpling Restaurant,,,,,,,nominatim,False,not found
+Yizhuang,39.7988549,116.4758632,"Yizhuang, Daxing District, Beijing, China",boundary,administrative,town,nominatim,True,
+Yizhuang Station,39.8117636,116.5962891,"Yizhuang, Jingjin Expressway, 桂家坟, Taihu, Tongzhou District, Beijing, 100023, China",railway,station,railway,nominatim,True,
+Yongdingmen Gate,,,,,,,nominatim,False,not found
+Yongdingmen Station,39.8647562,116.3930393,"Outer Yongdingmen, 永定门外大街, 管村社区, Yongdingmenwai Subdistrict, 首都功能核心区, Dongcheng District, Beijing, 100010, China",railway,station,railway,nominatim,True,
+Yonghe Palace,39.9455793,116.4110049,"Lama Temple, Xilou Hutong, 前永康社区, Beixinqiao Subdistrict, 首都功能核心区, Dongcheng District, Beijing, 100010, China",amenity,place_of_worship,amenity,nominatim,True,
+Yonghegong (Lama Temple),39.9455793,116.4110049,"Lama Temple, Xilou Hutong, 前永康社区, Beixinqiao Subdistrict, 首都功能核心区, Dongcheng District, Beijing, 100010, China",amenity,place_of_worship,amenity,nominatim,True,
+Yonghegong Inner Street,,,,,,,nominatim,False,not found
+Yonghegong branch,,,,,,,nominatim,False,not found
+Yongqing,,,,,,,nominatim,False,not found
+Yongshun Fried Chicken,,,,,,,nominatim,False,not found
+York,40.3565136,116.8067094,"NEW YORK SHARON, Shilipu, Miyun District, Beijing, China",landuse,industrial,industrial,nominatim,True,
+Youdu,,,,,,,nominatim,False,not found
+Youyi Lu,40.0646089,116.2686222,"Youyi Road, 邓家庄, Xibeiwang, Haidian District, Beijing, 100193, China",highway,secondary,secondary,nominatim,True,
+Youzhou,,,,,,,nominatim,False,not found
+Youzhou City,,,,,,,nominatim,False,not found
+Yuan Dadu,39.9743386,116.3976272,"Yuan Dadu City Wall Ruins Park, Jian'an Donglu, Yayuncun, Chaoyang District, Beijing, 100011, China",emergency,designated,emergency,nominatim,True,
+Yuan Dynasty Wall Bar Street,,,,,,,nominatim,False,not found
+Yuangda Street,,,,,,,nominatim,False,not found
+Yuanping,,,,,,,nominatim,False,not found
+YueTan,39.9135891,116.3384921,"Yuetan Subdistrict, 首都功能核心区, Xicheng District, Beijing, 100032, China",boundary,administrative,suburb,nominatim,True,
+YueTan Gymnasium,,,,,,,nominatim,False,not found
+Yulin,39.867035,116.3481346,"玉林西路, 玉林里社区, You'anmen, Fengtai District, Beijing, 100069, China",highway,tertiary,tertiary,nominatim,True,
+Yunju Temple,39.608227,115.7678483,"Yunju Temple, 老虎塔登山步道, Dashiwo, Fangshan District, Beijing, China",amenity,place_of_worship,amenity,nominatim,True,
+Yunnan,39.9338572,116.4389309,"Yunnan, Xingfucun Middle Road, Sanlitun, Sanlitun Subdistrict, Chaoyang District, Beijing, 100020, China",amenity,restaurant,amenity,nominatim,True,
+Yuxian,,,,,,,nominatim,False,not found
+Zamyn-Uud,,,,,,,nominatim,False,not found
+Zashuguan,,,,,,,nominatim,False,not found
+Zayton,,,,,,,nominatim,False,not found
+Zhang Zizhong Road,39.9319579,116.4067932,"Zhang Zizhong Road, 汪芝麻社区, Jingshan Subdistrict, 首都功能核心区, Dongcheng District, Beijing, 100010, China",highway,primary,primary,nominatim,True,
+Zhangji,,,,,,,nominatim,False,not found
+Zhangjiakou,40.2710042,115.928393,"Great Wall of China, 黄台子长城1段墙体, Liucun, Huailai County, Zhangjiakou, Hebei, China",historic,citywalls,historic,nominatim,False,outside Beijing
+Zhaogongkou Passenger Terminal,,,,,,,nominatim,False,not found
+Zhaomiao Temple,,,,,,,nominatim,False,not found
+Zhaoxian Pagoda,,,,,,,nominatim,False,not found
+ZhazhaBistro,,,,,,,nominatim,False,not found
+Zhejiang,,,,,,,nominatim,False,not found
+Zhengding Airport station,,,,,,,nominatim,False,not found
+Zhengyang Gate,,,,,,,nominatim,False,not found
+Zhengyangmen,39.8992142,116.3916168,"Zhengyangmen, Qianmen East Street, 正义路社区, Donghuamen Subdistrict, 首都功能核心区, Dongcheng District, Beijing, 100010, China",historic,city_gate,historic,nominatim,True,
+Zhengyuan Mosque,,,,,,,nominatim,False,not found
+Zhengzhou,,,,,,,nominatim,False,not found
+Zhihua Temple,39.9163468,116.4260974,"Temple of Wisdom Attained (Zhìhuà sì), 5, Lumicang Hutong, 大方家社区, Chaoyangmen Subdistrict, 首都功能核心区, Dongcheng District, Beijing, 100010, China",amenity,place_of_worship,amenity,nominatim,True,
+Zhongdu,,,,,,,nominatim,False,not found
+Zhongdu City,,,,,,,nominatim,False,not found
+Zhongdu Daxing Prefecture,,,,,,,nominatim,False,not found
+Zhongguancun Startup Street,,,,,,,nominatim,False,not found
+Zhongguanyuan Global Village,39.9882992,116.3115745,"Zhongguanyuan Global Village Peking University, Zhongguancun North Street, 海淀路社区, Haidian, Haidian District, Beijing, 100871, China",tourism,hotel,tourism,nominatim,True,
+Zhonghua Gate,,,,,,,nominatim,False,not found
+Zhonghuamen,,,,,,,nominatim,False,not found
+Zhongshan Music Hall,,,,,,,nominatim,False,not found
+Zhongshan Park,39.9091198,116.3869068,"Zhongshan garden, Donghuamen Subdistrict, 首都功能核心区, Dongcheng District, Beijing, 100010, China",leisure,park,park,nominatim,True,
+Zhoukoudian,39.6797024,115.9456128,"Zhoukoudian, Fangshan District, Beijing, China",boundary,administrative,town,nominatim,True,
+Zhoukoudian District,39.6797024,115.9456128,"Zhoukoudian, Fangshan District, Beijing, China",boundary,administrative,town,nominatim,True,
+Zhoukoudian Site,39.6881029,115.9243701,"Peking Man Site at Zhoukoudian, 京周路, Zhoukoudian, Fangshan District, Beijing, 102400, China",historic,archaeological_site,historic,nominatim,True,
+Zhuhai,22.202342,113.5747018,"港珠澳邊檢西廣場 Praça Oeste Fronteiriça de Hong Kong-Zhuhai-Macau, Beijing-Hong Kong-Macau Expressway, HZMB Macao Port Administration Area, Macau, 059000, China",building,yes,building,nominatim,False,outside Beijing
+Zhuo,40.4580596,115.8604537,"Xi Zhuojiaying, Beijing, China",place,village,village,nominatim,True,
+Zhuo Shi Fang,39.7324633,116.1742823,"卓秀北街, Gongchen, Fangshan District, Beijing, 102445, China",highway,secondary,secondary,nominatim,True,
+Zhuozhou,,,,,,,nominatim,False,not found
+Ziguang,39.919096,116.3796226,"紫光阁, Wenjin Street, 西黄城根南街社区, Xichang'anjie Subdistrict, 首都功能核心区, Xicheng District, Beijing, 100032, China",amenity,conference_centre,amenity,nominatim,True,
+Ziguangyuan,,,,,,,nominatim,False,not found
+Zixin Road,,,,,,,nominatim,False,not found
+Zizhu Yuan,39.9426282,116.2977264,"Zizhu Garden, Zizhuyuan, Haidian District, Beijing, China",landuse,residential,residential,nominatim,True,
+ancient China,39.9221015,116.379031,"National Library of China Ancient Books Library, Wenjin Street, Shichahai Subdistrict, 首都功能核心区, Xicheng District, Beijing, 100032, China",amenity,library,amenity,nominatim,True,
+exit C,39.9066988,116.4700024,"Exit C, Jianguo Road, Beijing Central Business District, Jianwai Subdistrict, Chaoyang District, Beijing, 100022, China",railway,subway_entrance,railway,nominatim,True,
+exit E,39.9092111,116.4713675,"Exit E, Xidawang Road, Beijing Central Business District, Jianwai Subdistrict, Chaoyang District, Beijing, 100026, China",railway,subway_entrance,railway,nominatim,True,
+host country,,,,,,,nominatim,False,not found
+rural China,39.9331167,116.4576852,"Ministry of Agriculture and Rural Affairs of the People's Republic of China, 农展馆南路, Maizidian, Chaoyang District, Beijing, 100600, China",office,government,office,nominatim,True,
+south China,40.6034602,117.3437507,"Dachongyu Great Wall South, 北火道, Miaolingliang, Xinchengzi, Miyun District, Beijing, China",historic,citywalls,historic,nominatim,True,
+southern China,23.1343734,113.2592511,"Southern Gate Tower, Dongfeng Middle Road, Hongqiao, Yuexiu District, Guangzhou City, Guangdong, 510030, China",building,gatehouse,building,nominatim,False,outside Beijing
+supermarket,39.9277226,116.4514815,"Jin San Yuan Gen Min Supermarket, Baijiazhuang Road, Sanlitun Subdistrict, Chaoyang District, Beijing, 100600, China",shop,supermarket,shop,nominatim,True,
+underground point P1,,,,,,,nominatim,False,not found

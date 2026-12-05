@@ -1,0 +1,119 @@
+doc_id,source,group,persp,token_count,n_chunks
+beijing_wikipedia,Wikipedia,Encyclopedias & guides,general / other,18824,3
+beijing_britannica,Britannica,Encyclopedias & guides,general / other,1051,1
+beijing_wikivoyage,Wikivoyage,Encyclopedias & guides,general / other,19997,3
+beijing_wikitravel,Wikitravel,Encyclopedias & guides,general / other,26026,4
+beijing_visitbeijing_overview,visitBeijing (official tourism site),Encyclopedias & guides,general / other,315,1
+beijing_gov_overview,Beijing government (invest.beijing.gov.cn),Encyclopedias & guides,general / other,548,1
+beijing_wikipedia_zh,"Wikipedia (Chinese, zh-cn)",Encyclopedias & guides,general / other,25515,4
+beijing_baidubaike_zh,Baidu Baike (Chinese),Encyclopedias & guides,general / other,30001,4
+zhihu_01,Zhihu,Forums (Chinese),long-term local resident,1184,1
+zhihu_02,Zhihu,Forums (Chinese),high-income resident,1809,1
+zhihu_03,Zhihu,Forums (Chinese),single person,1550,1
+zhihu_04,Zhihu,Forums (Chinese),older adult (65+),754,1
+zhihu_05,Zhihu,Forums (Chinese),domestic student,533,1
+zhihu_06,Zhihu,Forums (Chinese),long-term local resident,348,1
+zhihu_07,Zhihu,Forums (Chinese),first-time tourist,140,1
+zhihu_08,Zhihu,Forums (Chinese),first-time tourist,3427,1
+zhihu_09,Zhihu,Forums (Chinese),general / other,659,1
+zhihu_10,Zhihu,Forums (Chinese),middle-income resident,1694,1
+zhihu_11,Zhihu,Forums (Chinese),low-income resident,1801,1
+zhihu_12,Zhihu,Forums (Chinese),recent immigrant (<5 y),334,1
+bjkids_181805,Beijing Kids,Blogs & magazines,family (2 children),332,1
+bjkids_176616,Beijing Kids,Blogs & magazines,family (2 children),277,1
+bjkids_172271,Beijing Kids,Blogs & magazines,family (2 children),265,1
+bjkids_169185,Beijing Kids,Blogs & magazines,family (2 children),400,1
+bjkids_166784,Beijing Kids,Blogs & magazines,family (2 children),487,1
+bjkids_162881,Beijing Kids,Blogs & magazines,family (2 children),328,1
+bjkids_161004,Beijing Kids,Blogs & magazines,family (2 children),378,1
+bjkids_159361,Beijing Kids,Blogs & magazines,family (2 children),640,1
+bjkids_158042,Beijing Kids,Blogs & magazines,family (2 children),516,1
+bjkids_156857,Beijing Kids,Blogs & magazines,family (2 children),572,1
+bjkids_155426,Beijing Kids,Blogs & magazines,family (2 children),583,1
+bjkids_154150,Beijing Kids,Blogs & magazines,family (2 children),484,1
+bjkids_145367,Beijing Kids,Blogs & magazines,family (2 children),499,1
+bjkids_145045,Beijing Kids,Blogs & magazines,family (2 children),845,1
+bjkids_143463,Beijing Kids,Blogs & magazines,family (2 children),589,1
+bjkids_141341,Beijing Kids,Blogs & magazines,family (2 children),471,1
+bjkids_140518,Beijing Kids,Blogs & magazines,family (2 children),406,1
+bjkids_135982,Beijing Kids,Blogs & magazines,family (2 children),302,1
+bjkids_131772,Beijing Kids,Blogs & magazines,family (2 children),370,1
+bjkids_127727,Beijing Kids,Blogs & magazines,family (2 children),408,1
+bjkids_126518,Beijing Kids,Blogs & magazines,family (2 children),304,1
+bjkids_125102,Beijing Kids,Blogs & magazines,family (2 children),276,1
+bjkids_121623,Beijing Kids,Blogs & magazines,family (2 children),530,1
+bjkids_120533,Beijing Kids,Blogs & magazines,family (2 children),255,1
+bjkids_119213,Beijing Kids,Blogs & magazines,family (2 children),423,1
+bjkids_118198,Beijing Kids,Blogs & magazines,family (2 children),396,1
+bjkids_116277,Beijing Kids,Blogs & magazines,family (2 children),410,1
+bjkids_115155,Beijing Kids,Blogs & magazines,family (2 children),271,1
+bjkids_112554,Beijing Kids,Blogs & magazines,family (2 children),212,1
+bjkids_110792,Beijing Kids,Blogs & magazines,family (2 children),238,1
+bjkids_109385,Beijing Kids,Blogs & magazines,family (2 children),426,1
+bjkids_106400,Beijing Kids,Blogs & magazines,family (2 children),385,1
+bjkids_99135,Beijing Kids,Blogs & magazines,family (2 children),398,1
+bjkids_95374,Beijing Kids,Blogs & magazines,family (2 children),467,1
+student_01,Study-abroad blogs,Blogs & magazines,international student,781,1
+student_02,Study-abroad blogs,Blogs & magazines,international student,886,1
+student_03,Study-abroad blogs,Blogs & magazines,international student,258,1
+student_04,Study-abroad blogs,Blogs & magazines,international student,1771,1
+student_05,Study-abroad blogs,Blogs & magazines,international student,2160,1
+student_06,Study-abroad blogs,Blogs & magazines,international student,1360,1
+student_08,Study-abroad blogs,Blogs & magazines,international student,1121,1
+student_09,Study-abroad blogs,Blogs & magazines,international student,649,1
+student_10,Study-abroad blogs,Blogs & magazines,international student,1006,1
+student_11,Study-abroad blogs,Blogs & magazines,international student,296,1
+student_13,Study-abroad blogs,Blogs & magazines,international student,546,1
+student_15,Study-abroad blogs,Blogs & magazines,international student,1782,1
+student_18,Study-abroad blogs,Blogs & magazines,international student,1108,1
+pb_01,Perspective blogs/articles,Blogs & magazines,child (6-12),1015,1
+pb_02,Perspective blogs/articles,Blogs & magazines,child (6-12),619,1
+pb_04,Perspective blogs/articles,Blogs & magazines,Muslim resident,759,1
+pb_05,Perspective blogs/articles,Blogs & magazines,Muslim resident,739,1
+pb_06,Perspective blogs/articles,Blogs & magazines,Christian resident,939,1
+pb_07,Perspective blogs/articles,Blogs & magazines,Christian resident,1425,1
+pb_08,Perspective blogs/articles,Blogs & magazines,Hindu resident,878,1
+pb_09,Perspective blogs/articles,Blogs & magazines,child (6-12),4142,1
+pb_10,Perspective blogs/articles,Blogs & magazines,child (6-12),2772,1
+pb_11,Perspective blogs/articles,Blogs & magazines,child (6-12),3023,1
+pb_12,Perspective blogs/articles,Blogs & magazines,child (6-12),925,1
+reddit_01,Reddit,Forums (English),recent immigrant (<5 y),3913,1
+reddit_02,Reddit,Forums (English),young adult (18-30),1279,1
+reddit_03,Reddit,Forums (English),young adult (18-30),2646,1
+reddit_04,Reddit,Forums (English),long-term local resident,1422,1
+reddit_05,Reddit,Forums (English),general / other,5127,1
+reddit_06,Reddit,Forums (English),family (2 children),800,1
+reddit_07,Reddit,Forums (English),Muslim resident,1843,1
+reddit_08,Reddit,Forums (English),low-income resident,1503,1
+reddit_09,Reddit,Forums (English),Muslim resident,1073,1
+reddit_10,Reddit,Forums (English),international student,1453,1
+reddit_11,Reddit,Forums (English),long-term local resident,1630,1
+reddit_12,Reddit,Forums (English),Christian resident,910,1
+reddit_13,Reddit,Forums (English),Christian resident,393,1
+reddit_14,Reddit,Forums (English),general / other,4323,1
+reddit_15,Reddit,Forums (English),Muslim resident,3512,1
+reddit_16,Reddit,Forums (English),international student,4457,1
+douban_01,Douban,Forums (Chinese),Muslim resident,2783,1
+douban_02,Douban,Forums (Chinese),low-income resident,511,1
+douban_03,Douban,Forums (Chinese),general / other,3301,1
+douban_04,Douban,Forums (Chinese),family (2 children),1388,1
+douban_05,Douban,Forums (Chinese),long-term local resident,1988,1
+douban_06,Douban,Forums (Chinese),long-term local resident,6510,1
+douban_07,Douban,Forums (Chinese),long-term local resident,5020,1
+douban_08,Douban,Forums (Chinese),Muslim resident,9095,2
+douban_09,Douban,Forums (Chinese),Muslim resident,3541,1
+douban_10,Douban,Forums (Chinese),young adult (18-30),10429,2
+douban_11,Douban,Forums (Chinese),long-term local resident,1881,1
+tripadvisor_15567682,Tripadvisor forum,Forums (English),older adult (65+),555,1
+tripadvisor_15589192,Tripadvisor forum,Forums (English),first-time tourist,169,1
+tripadvisor_15299297,Tripadvisor forum,Forums (English),first-time tourist,948,1
+tripadvisor_15511227,Tripadvisor forum,Forums (English),Christian resident,572,1
+tripadvisor_15526851,Tripadvisor forum,Forums (English),family (2 children),507,1
+tripadvisor_15515006,Tripadvisor forum,Forums (English),family (2 children),612,1
+tripadvisor_15438347,Tripadvisor forum,Forums (English),older adult (65+),638,1
+tripadvisor_15404401,Tripadvisor forum,Forums (English),family (2 children),684,1
+tripadvisor_15129882,Tripadvisor forum,Forums (English),family (2 children),487,1
+tripadvisor_14970271,Tripadvisor forum,Forums (English),first-time tourist,257,1
+tripadvisor_14888572,Tripadvisor forum,Forums (English),first-time tourist,829,1
+tripadvisor_15045386,Tripadvisor forum,Forums (English),Muslim resident,133,1
+tripadvisor_14903583,Tripadvisor forum,Forums (English),older adult (65+),416,1

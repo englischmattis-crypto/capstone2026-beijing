@@ -1,0 +1,4 @@
+measure,AI–human (all pairs),AI–human (same perspective),human–human (all pairs),AI–Encyclopedias & guides,AI–Forums (English),AI–Forums (Chinese),AI–Blogs & magazines
+Jaccard places,0.019,0.03,0.01,0.026,0.019,0.016,0.019
+Jaccard entities,0.006,0.013,0.006,0.004,0.013,0.004,0.004
+Cosine (full text),0.503,0.616,0.437,0.523,0.484,0.555,0.49

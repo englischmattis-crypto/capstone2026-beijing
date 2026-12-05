@@ -1,0 +1,23 @@
+set,label,n_texts,places_frame,mentions_frame,map,n_texts_all,n_places,mentions,share_outside_window,top_places
+group,Encyclopedias & guides,7,300,1100,heat surface,8,357,1371,0.198,Forbidden City | Great Wall | Beiping | Tianjin | Capital
+group,Forums (English),26,98,268,heat surface,29,114,343,0.219,Peking University | Mutianyu | Wudaokou | Sanlitun | Xi'an
+group,Forums (Chinese),17,145,355,heat surface,23,158,392,0.094,798 Art District | Changying | Forbidden City | Niujie | Great Wall
+group,Blogs & magazines,54,123,315,heat surface,58,137,367,0.142,Great Wall | Forbidden City | Peking University | Sanlitun | THU
+group,all human texts,104,511,2038,heat surface,118,592,2473,0.176,Forbidden City | Great Wall | Peking University | Beiping | Sanlitun
+perspective,member of a family,36,72,130,heat surface,40,84,172,0.244,Sanlitun | Mutianyu | 798 Art District | Xi'an | Great Wall
+perspective,international student,15,57,185,heat surface,15,66,200,0.075,Peking University | Sanlitun | THU | Wudaokou | Summer Palace
+perspective,Muslim resident,9,47,140,heat surface,9,55,160,0.125,Niujie | Chinese | Changying | Gubeikou | Dezhou
+perspective,long-term local resident,7,92,204,heat surface,8,95,218,0.064,Nanluoguxiang | Forbidden City | Great Wall | Douban Hutong | Galaxy SOHO
+perspective,first-time tourist,6,15,38,heat surface,6,20,44,0.136,Temple of Heaven | Forbidden City | Hall of Prayer for Good Harvests | Houhai | Kunming Lake
+perspective,child (6-12),6,30,81,heat surface,6,35,115,0.296,Forbidden City | Great Wall | Great Wall of China | Jingshan Park | Tiananmen Square
+perspective,Christian resident,3,8,11,heat surface,5,8,11,0.0,Catholic Church | No.74 Wangfujing Street | Burger King | IKEA | South Cathedral
+perspective,older adult (65+),3,2,2,points only,4,8,20,0.9,Mutianyu | Tower 14 | Badaling | Bejing | Car park
+perspective,low-income resident,2,7,11,heat surface,3,8,12,0.083,Pizza Hut | Harbin | Nanjing | Asia | New York
+perspective,young adult (18-30),3,26,36,heat surface,3,29,39,0.077,Caihuying | Ghost Street | Baizhifang | Beijinger | Paddy's
+perspective,recent immigrant (<5 years),2,20,46,heat surface,2,22,49,0.061,Wudaokou | Sanlitun | Shaoyaoju | Xizhimen | International Exhibition Center
+perspective,high-income resident,1,6,10,points only,1,6,10,0.0,Jiangsu | Xizhimen | National Museum | Peking University | Western Hills
+perspective,single person,1,1,1,points only,1,1,1,0.0,Baiziwan
+perspective,domestic student,1,7,7,points only,1,8,9,0.222,Shahe | Beihang | Beihang University | Liangxiang | Liangxiang University Town
+perspective,middle-income resident,0,0,0,points only,1,0,0,,
+perspective,Hindu resident,0,0,0,points only,1,0,0,,
+perspective,general / other,9,303,1136,heat surface,12,362,1413,0.196,Forbidden City | Great Wall | Beiping | Tianjin | Capital
