@@ -1,17 +1,17 @@
 configuration,perspective,mean_jaccard_place,mean_jaccard_entity
-Gemini medium,single person,0.1773778,0.08666666597127914
-Gemini medium,family (2 children),0.17838845,0.03611110895872116
-Gemini medium,domestic student,0.30022392,0.1666666716337204
-Gemini medium,international student,0.21373768,0.3226190507411957
-Gemini medium,child (6-12),0.18817793,0.07000000029802322
-Gemini medium,young adult (18-30),0.28325853,0.03703703731298447
-Gemini medium,older adult (65+),0.2229991,0.13333334028720856
-Gemini medium,first-time tourist,0.36609945,0.23333334922790527
-Gemini medium,recent immigrant (<5 y),0.24479926,0.0555555559694767
-Gemini medium,long-term local resident,0.18876019,0.03333333507180214
-Gemini medium,low-income resident,0.2069633,0.06666667014360428
-Gemini medium,middle-income resident,0.16621166,0.1428571492433548
-Gemini medium,high-income resident,0.23797914,0.07000000029802322
-Gemini medium,Christian resident,0.23890504,0.23825398087501526
-Gemini medium,Muslim resident,0.2079257,0.11301948875188828
-Gemini medium,Hindu resident,0.24915764,0.34218254685401917
+Gemini medium,single person,0.17737781954887216,0.08666666666666666
+Gemini medium,family (2 children),0.17838845365161154,0.03611111111111111
+Gemini medium,domestic student,0.30022390535161436,0.16666666666666666
+Gemini medium,international student,0.21373768130734075,0.3226190476190476
+Gemini medium,child (6-12),0.1881779331779332,0.06999999999999999
+Gemini medium,young adult (18-30),0.2832585139318885,0.037037037037037035
+Gemini medium,older adult (65+),0.22299908424908424,0.13333333333333333
+Gemini medium,first-time tourist,0.3660994560994561,0.2333333333333333
+Gemini medium,recent immigrant (<5 y),0.24479925303454714,0.05555555555555555
+Gemini medium,long-term local resident,0.18876018963163937,0.03333333333333333
+Gemini medium,low-income resident,0.20696329813976874,0.06666666666666667
+Gemini medium,middle-income resident,0.16621166655841574,0.14285714285714285
+Gemini medium,high-income resident,0.23797915319974142,0.06999999999999999
+Gemini medium,Christian resident,0.23890506899660213,0.23825396825396822
+Gemini medium,Muslim resident,0.20792569659442722,0.11301948051948052
+Gemini medium,Hindu resident,0.24915763673890612,0.34218253968253964

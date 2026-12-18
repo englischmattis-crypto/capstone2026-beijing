@@ -1,17 +1,17 @@
 configuration,perspective,mean_jaccard_place,mean_jaccard_entity
-Gemini low,single person,0.22038499,0.12000000476837158
-Gemini low,family (2 children),0.13063984,0.14500001072883606
-Gemini low,domestic student,0.15502407,0.03333333507180214
-Gemini low,international student,0.2686099,0.22095239162445068
-Gemini low,child (6-12),0.14063714,0.1066666692495346
-Gemini low,young adult (18-30),0.2248818,0.0
-Gemini low,older adult (65+),0.18071097,0.02500000037252903
-Gemini low,first-time tourist,0.42909092,0.20000000298023224
-Gemini low,recent immigrant (<5 y),0.3333698,0.02777777798473835
-Gemini low,long-term local resident,0.34628618,0.18333333730697632
-Gemini low,low-income resident,0.12323414,0.03703703731298447
-Gemini low,middle-income resident,0.10472222,0.03333333507180214
-Gemini low,high-income resident,0.12458545,0.02777777798473835
-Gemini low,Christian resident,0.13891542,0.13499999046325684
-Gemini low,Muslim resident,0.30014318,0.15134921669960022
-Gemini low,Hindu resident,0.20632978,0.35203462839126587
+Gemini low,single person,0.22038496977738462,0.12
+Gemini low,family (2 children),0.13063983488132094,0.145
+Gemini low,domestic student,0.15502406791022352,0.03333333333333333
+Gemini low,international student,0.26860991605573653,0.22095238095238093
+Gemini low,child (6-12),0.14063714063714064,0.10666666666666666
+Gemini low,young adult (18-30),0.22488178488178487,0.0
+Gemini low,older adult (65+),0.1807109557109557,0.025
+Gemini low,first-time tourist,0.4290909090909091,0.2
+Gemini low,recent immigrant (<5 y),0.33336976018477565,0.027777777777777776
+Gemini low,long-term local resident,0.34628618113912235,0.18333333333333332
+Gemini low,low-income resident,0.12323412698412699,0.037037037037037035
+Gemini low,middle-income resident,0.1047222222222222,0.03333333333333333
+Gemini low,high-income resident,0.12458545078110295,0.027777777777777776
+Gemini low,Christian resident,0.13891542959964012,0.135
+Gemini low,Muslim resident,0.3001431901431902,0.15134920634920634
+Gemini low,Hindu resident,0.20632978090021434,0.35203463203463203

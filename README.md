@@ -54,14 +54,12 @@ The structure follows slide set 11.
   * `llm/`: KDE maps for analysis A (`A_gpt55_temperature/`, 4 temperatures x 16 perspectives) and B
     (`B_models_medium/`, 3 models x 16 perspectives), overviews, `kde_summary.csv`
   * `human/kde_maps/`: KDE maps of the human texts per source group and per perspective
-  * `presentation_figures/`: map pairs used in the presentations
 * `results/semantic_signature/`
   * `llm/`: Jaccard bar charts per configuration, cosine heatmaps per configuration and per perspective,
     `aggregated/` (means over all configurations or perspectives, stability, Jaccard tables in the course format)
   * `human/`: Jaccard between the human sources
   * `llm_human/`: LLM vs. human per perspective (Jaccard and cosine), `aggregated/` (per configuration, per model, matching gain)
   * `human_human/`: cosine between the human sources, `aggregated/`
-* `presentations/`: progress presentations (17 Nov, 1 Dec, 15 Dec)
 
 Not on GitHub: API keys, the embedding cache (`data/cache/`) and the course base codes.
 

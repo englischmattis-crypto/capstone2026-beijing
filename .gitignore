@@ -188,3 +188,8 @@ _tmp_*.py
 data/cache/
 *baseCode*.ipynb
 *.env
+
+# kept locally, not part of the reproducible pipeline (no code creates them)
+presentations/
+results/spatial_signature/presentation_figures/
+results/spatial_signature/llm/perspective_metrics.csv

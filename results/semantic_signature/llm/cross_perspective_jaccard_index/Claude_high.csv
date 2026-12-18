@@ -1,17 +1,17 @@
 configuration,perspective,mean_jaccard_place,mean_jaccard_entity
-Claude high,single person,0.20082912,0.34166666865348816
-Claude high,family (2 children),0.2479523,0.4050000309944153
-Claude high,domestic student,0.31715637,0.2083333432674408
-Claude high,international student,0.27026302,0.38333335518836975
-Claude high,child (6-12),0.2744056,0.22805556654930115
-Claude high,young adult (18-30),0.19018109,0.15166667103767395
-Claude high,older adult (65+),0.28682584,0.15000000596046448
-Claude high,first-time tourist,0.32481107,0.2666666805744171
-Claude high,recent immigrant (<5 y),0.19852206,0.35773810744285583
-Claude high,long-term local resident,0.28184447,0.2561904788017273
-Claude high,low-income resident,0.29244173,0.5
-Claude high,middle-income resident,0.2502582,0.22833335399627686
-Claude high,high-income resident,0.29954666,0.05000000074505806
-Claude high,Christian resident,0.24966672,0.23111112415790558
-Claude high,Muslim resident,0.42394608,0.22317643463611603
-Claude high,Hindu resident,0.29776207,0.35787877440452576
+Claude high,single person,0.20082913670287478,0.3416666666666667
+Claude high,family (2 children),0.2479523034510247,0.40499999999999997
+Claude high,domestic student,0.3171563771476276,0.20833333333333331
+Claude high,international student,0.27026302969700466,0.3833333333333333
+Claude high,child (6-12),0.2744055944055944,0.22805555555555554
+Claude high,young adult (18-30),0.19018108770625933,0.15166666666666667
+Claude high,older adult (65+),0.2868258130758131,0.15
+Claude high,first-time tourist,0.3248110661268556,0.26666666666666666
+Claude high,recent immigrant (<5 y),0.19852206273258904,0.3577380952380952
+Claude high,long-term local resident,0.2818444764356058,0.2561904761904762
+Claude high,low-income resident,0.29244172735103546,0.5
+Claude high,middle-income resident,0.250258197354711,0.22833333333333333
+Claude high,high-income resident,0.299546657046657,0.05
+Claude high,Christian resident,0.2496667078647056,0.23111111111111113
+Claude high,Muslim resident,0.42394607843137255,0.2231764314117255
+Claude high,Hindu resident,0.2977620693719764,0.35787878787878785

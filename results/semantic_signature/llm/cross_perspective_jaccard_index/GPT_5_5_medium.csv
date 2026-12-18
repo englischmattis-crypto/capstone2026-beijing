@@ -1,17 +1,17 @@
 configuration,perspective,mean_jaccard_place,mean_jaccard_entity
-GPT-5.5 medium,single person,0.19284764,0.28333333134651184
-GPT-5.5 medium,family (2 children),0.25761247,0.1071428507566452
-GPT-5.5 medium,domestic student,0.38042182,0.499523788690567
-GPT-5.5 medium,international student,0.38320237,0.2177381068468094
-GPT-5.5 medium,child (6-12),0.3554052,0.3400793671607971
-GPT-5.5 medium,young adult (18-30),0.39351287,0.2988094985485077
-GPT-5.5 medium,older adult (65+),0.18641272,0.125
-GPT-5.5 medium,first-time tourist,0.43297404,0.6800000071525574
-GPT-5.5 medium,recent immigrant (<5 y),0.3531998,0.10000000149011612
-GPT-5.5 medium,long-term local resident,0.32745177,0.2985714375972748
-GPT-5.5 medium,low-income resident,0.18969712,0.1666666716337204
-GPT-5.5 medium,middle-income resident,0.16405308,0.2016666680574417
-GPT-5.5 medium,high-income resident,0.25666672,0.0
-GPT-5.5 medium,Christian resident,0.21779868,0.17396827042102814
-GPT-5.5 medium,Muslim resident,0.33030492,0.23395104706287384
-GPT-5.5 medium,Hindu resident,0.28032786,0.24336624145507812
+GPT-5.5 medium,single person,0.19284761833148928,0.2833333333333333
+GPT-5.5 medium,family (2 children),0.25761246639123875,0.10714285714285714
+GPT-5.5 medium,domestic student,0.38042181299620126,0.49952380952380954
+GPT-5.5 medium,international student,0.38320234723907887,0.21773809523809518
+GPT-5.5 medium,child (6-12),0.35540523269028373,0.3400793650793651
+GPT-5.5 medium,young adult (18-30),0.3935128593735379,0.2988095238095238
+GPT-5.5 medium,older adult (65+),0.1864127229839304,0.125
+GPT-5.5 medium,first-time tourist,0.4329740428653472,0.68
+GPT-5.5 medium,recent immigrant (<5 y),0.3531998261082929,0.1
+GPT-5.5 medium,long-term local resident,0.3274517326355562,0.2985714285714286
+GPT-5.5 medium,low-income resident,0.18969712246481757,0.16666666666666666
+GPT-5.5 medium,middle-income resident,0.16405307960968107,0.20166666666666666
+GPT-5.5 medium,high-income resident,0.2566667128307995,0.0
+GPT-5.5 medium,Christian resident,0.21779868499732674,0.17396825396825397
+GPT-5.5 medium,Muslim resident,0.3303049372442965,0.23395104895104896
+GPT-5.5 medium,Hindu resident,0.2803278321938303,0.24336623902413373

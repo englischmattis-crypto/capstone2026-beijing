@@ -1,17 +1,17 @@
 configuration,perspective,mean_jaccard_place,mean_jaccard_entity
-Claude xhigh,single person,0.23371632,0.32499998807907104
-Claude xhigh,family (2 children),0.25533152,0.3261905014514923
-Claude xhigh,domestic student,0.45458373,0.28833335638046265
-Claude xhigh,international student,0.33301488,0.17999999225139618
-Claude xhigh,child (6-12),0.23436841,0.15628787875175476
-Claude xhigh,young adult (18-30),0.31182212,0.38333332538604736
-Claude xhigh,older adult (65+),0.23663004,0.1758730262517929
-Claude xhigh,first-time tourist,0.39411703,0.32500001788139343
-Claude xhigh,recent immigrant (<5 y),0.19599652,0.3880952298641205
-Claude xhigh,long-term local resident,0.23931365,0.20591270923614502
-Claude xhigh,low-income resident,0.30093446,0.4833333492279053
-Claude xhigh,middle-income resident,0.2927234,0.14000001549720764
-Claude xhigh,high-income resident,0.30761567,0.0533333346247673
-Claude xhigh,Christian resident,0.23633936,0.19757936894893646
-Claude xhigh,Muslim resident,0.36238784,0.13949385285377502
-Claude xhigh,Hindu resident,0.21452585,0.4013192057609558
+Claude xhigh,single person,0.23371631991197206,0.325
+Claude xhigh,family (2 children),0.25533151059466846,0.3261904761904762
+Claude xhigh,domestic student,0.45458370066914283,0.28833333333333333
+Claude xhigh,international student,0.33301486253777135,0.18
+Claude xhigh,child (6-12),0.23436840936840939,0.1562878787878788
+Claude xhigh,young adult (18-30),0.311822135996049,0.38333333333333336
+Claude xhigh,older adult (65+),0.23663003663003662,0.17587301587301585
+Claude xhigh,first-time tourist,0.39411699411699413,0.32499999999999996
+Claude xhigh,recent immigrant (<5 y),0.19599652540442014,0.3880952380952381
+Claude xhigh,long-term local resident,0.23931366573345586,0.20591269841269838
+Claude xhigh,low-income resident,0.30093445769916355,0.4833333333333333
+Claude xhigh,middle-income resident,0.2927234027096727,0.13999999999999999
+Claude xhigh,high-income resident,0.3076156647394134,0.05333333333333333
+Claude xhigh,Christian resident,0.23633935816404258,0.19757936507936508
+Claude xhigh,Muslim resident,0.3623878323259128,0.13949383949383948
+Claude xhigh,Hindu resident,0.21452585214100894,0.40131921999569065
