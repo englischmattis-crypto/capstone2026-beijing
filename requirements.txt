@@ -1,19 +1,18 @@
-# Python 3.11+ . Install with: pip install -r requirements.txt
-pandas>=2.0
-requests>=2.31
-beautifulsoup4>=4.12
-trafilatura>=1.6
-openpyxl>=3.1
-jupyter
-deepl>=1.16          # translation of the Chinese human texts
+# Python 3.11+, install with: pip install -r requirements.txt
+pandas
+numpy
+requests
+beautifulsoup4
+trafilatura      # optional, better text extraction for blogs (02)
+openpyxl         # Moodle Excel export (01)
+deepl            # translation of the Chinese and Malay texts (03)
+gliner           # place and entity extraction (04), only needed if texts are extracted again
 geopy
 geopandas
 shapely
-scipy
-matplotlib
 pyproj
-contextily          # optional basemap for the KDE maps
-gliner              # offline NER fallback (pulls PyTorch)
-numpy
-tiktoken            # token counting for the embeddings
-openai              # text-embedding-3-large (class key)
+matplotlib
+contextily       # optional basemap for the KDE maps (04)
+tiktoken         # embeddings (05, 06)
+openai           # embeddings (05, 06)
+jupyter
