@@ -1,0 +1,17 @@
+configuration,perspective,mean_jaccard_place,mean_jaccard_entity
+Gemini medium,single person,0.1773778,0.08666666597127914
+Gemini medium,family (2 children),0.17838845,0.03611110895872116
+Gemini medium,domestic student,0.30022392,0.1666666716337204
+Gemini medium,international student,0.21373768,0.3226190507411957
+Gemini medium,child (6-12),0.18817793,0.07000000029802322
+Gemini medium,young adult (18-30),0.28325853,0.03703703731298447
+Gemini medium,older adult (65+),0.2229991,0.13333334028720856
+Gemini medium,first-time tourist,0.36609945,0.23333334922790527
+Gemini medium,recent immigrant (<5 y),0.24479926,0.0555555559694767
+Gemini medium,long-term local resident,0.18876019,0.03333333507180214
+Gemini medium,low-income resident,0.2069633,0.06666667014360428
+Gemini medium,middle-income resident,0.16621166,0.1428571492433548
+Gemini medium,high-income resident,0.23797914,0.07000000029802322
+Gemini medium,Christian resident,0.23890504,0.23825398087501526
+Gemini medium,Muslim resident,0.2079257,0.11301948875188828
+Gemini medium,Hindu resident,0.24915764,0.34218254685401917

@@ -1,0 +1,19 @@
+config,model,reasoning_effort,temperature,max_tokens,calls,prompt_tokens,completion_tokens,total_tokens,mean_completion
+GPT-5.5 t=0,gpt-5.5,none,0.0,500,80,23310,40000,63310,500
+GPT-5.5 t=0.5,gpt-5.5,none,0.5,500,80,23310,40000,63310,500
+GPT-5.5 t=1,gpt-5.5,none,1.0,500,80,23310,40000,63310,500
+GPT-5.5 t=1.5,gpt-5.5,none,1.5,500,80,23310,40000,63310,500
+GPT-5.5 low,gpt-5.5,low,,500,80,23310,40000,63310,500
+GPT-5.5 medium,gpt-5.5,medium,,1000,80,23310,80000,103310,1000
+GPT-5.5 high,gpt-5.5,high,,3000,80,23310,160520,183830,2006
+GPT-5.5 xhigh,gpt-5.5,xhigh,,3000,80,23310,172455,195765,2156
+Claude low,claude-opus-4-8,low,,500,80,38465,40000,78465,500
+Claude medium,claude-opus-4-8,medium,,1500,80,38465,102908,141373,1286
+Claude high,claude-opus-4-8,high,,2500,80,38465,108390,146855,1355
+Claude xhigh,claude-opus-4-8,xhigh,,2500,80,38465,126779,165244,1585
+Gemini minimal,gemini-3.5-flash,minimal,,1500,80,21915,57662,79577,721
+Gemini low,gemini-3.5-flash,low,,4000,80,21915,150141,172056,1877
+Gemini medium,gemini-3.5-flash,medium,,4000,80,21915,208453,230368,2606
+Gemini high,gemini-3.5-flash,high,,4000,80,21915,223447,245362,2793
+Mistral,Mistral-Large-3,,,500,80,23410,40000,63410,500
+Sonar,sonar-reasoning-pro,,,1700,80,21390,86569,107959,1082

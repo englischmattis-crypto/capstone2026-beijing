@@ -1,0 +1,17 @@
+configuration,perspective,mean_jaccard_place,mean_jaccard_entity
+Mistral,single person,0.12073181,0.0357142873108387
+Mistral,family (2 children),0.14722446,0.10000000149011612
+Mistral,domestic student,0.122203924,0.17000000178813934
+Mistral,international student,0.20150022,0.06666667014360428
+Mistral,child (6-12),0.13322705,0.13301588594913483
+Mistral,young adult (18-30),0.14295045,0.03333333507180214
+Mistral,older adult (65+),0.07568182,0.05000000074505806
+Mistral,first-time tourist,0.16738929,0.3333333432674408
+Mistral,recent immigrant (<5 y),0.17440782,0.23690477013587952
+Mistral,long-term local resident,0.0840293,0.1666666716337204
+Mistral,low-income resident,0.06329837,0.5
+Mistral,middle-income resident,0.15143675,0.03333333507180214
+Mistral,high-income resident,0.16571392,0.10000000149011612
+Mistral,Christian resident,0.1509485,0.09107142686843872
+Mistral,Muslim resident,0.1650072,0.0835714340209961
+Mistral,Hindu resident,0.11658956,0.4233333468437195

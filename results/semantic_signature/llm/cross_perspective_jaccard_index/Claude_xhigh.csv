@@ -1,0 +1,17 @@
+configuration,perspective,mean_jaccard_place,mean_jaccard_entity
+Claude xhigh,single person,0.23371632,0.32499998807907104
+Claude xhigh,family (2 children),0.25533152,0.3261905014514923
+Claude xhigh,domestic student,0.45458373,0.28833335638046265
+Claude xhigh,international student,0.33301488,0.17999999225139618
+Claude xhigh,child (6-12),0.23436841,0.15628787875175476
+Claude xhigh,young adult (18-30),0.31182212,0.38333332538604736
+Claude xhigh,older adult (65+),0.23663004,0.1758730262517929
+Claude xhigh,first-time tourist,0.39411703,0.32500001788139343
+Claude xhigh,recent immigrant (<5 y),0.19599652,0.3880952298641205
+Claude xhigh,long-term local resident,0.23931365,0.20591270923614502
+Claude xhigh,low-income resident,0.30093446,0.4833333492279053
+Claude xhigh,middle-income resident,0.2927234,0.14000001549720764
+Claude xhigh,high-income resident,0.30761567,0.0533333346247673
+Claude xhigh,Christian resident,0.23633936,0.19757936894893646
+Claude xhigh,Muslim resident,0.36238784,0.13949385285377502
+Claude xhigh,Hindu resident,0.21452585,0.4013192057609558

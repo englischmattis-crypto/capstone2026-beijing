@@ -1,0 +1,17 @@
+configuration,perspective,mean_jaccard_place,mean_jaccard_entity
+Gemini high,single person,0.20782109,0.10000000149011612
+Gemini high,family (2 children),0.20146611,0.07407407462596893
+Gemini high,domestic student,0.17363569,0.03333333507180214
+Gemini high,international student,0.20573771,0.09166666865348816
+Gemini high,child (6-12),0.16149685,0.2197222262620926
+Gemini high,young adult (18-30),0.2298663,0.0555555559694767
+Gemini high,older adult (65+),0.07543072,0.09833333641290665
+Gemini high,first-time tourist,0.34478855,0.10000000149011612
+Gemini high,recent immigrant (<5 y),0.226562,0.0833333358168602
+Gemini high,long-term local resident,0.33770502,0.07333333790302277
+Gemini high,low-income resident,0.15513808,0.125
+Gemini high,middle-income resident,0.18639067,0.03666666895151138
+Gemini high,high-income resident,0.13545392,0.12000000476837158
+Gemini high,Christian resident,0.13395354,0.39500001072883606
+Gemini high,Muslim resident,0.19272777,0.11770202964544296
+Gemini high,Hindu resident,0.16912453,0.32179489731788635

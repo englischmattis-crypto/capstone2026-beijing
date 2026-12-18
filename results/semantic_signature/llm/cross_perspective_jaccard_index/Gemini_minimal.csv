@@ -1,0 +1,17 @@
+configuration,perspective,mean_jaccard_place,mean_jaccard_entity
+Gemini minimal,single person,0.1931502,0.0
+Gemini minimal,family (2 children),0.1453981,0.10333333164453506
+Gemini minimal,domestic student,0.16919522,0.03333333507180214
+Gemini minimal,international student,0.22800454,0.07999999821186066
+Gemini minimal,child (6-12),0.13986985,0.21166667342185974
+Gemini minimal,young adult (18-30),0.23166421,0.0
+Gemini minimal,older adult (65+),0.14219594,0.06666667014360428
+Gemini minimal,first-time tourist,0.21023408,0.30000001192092896
+Gemini minimal,recent immigrant (<5 y),0.29279014,0.0
+Gemini minimal,long-term local resident,0.21787569,0.06666667014360428
+Gemini minimal,low-income resident,0.14270982,0.14814814925193787
+Gemini minimal,middle-income resident,0.100359105,0.12333333492279053
+Gemini minimal,high-income resident,0.13017796,0.125
+Gemini minimal,Christian resident,0.13324147,0.14000001549720764
+Gemini minimal,Muslim resident,0.22161958,0.10147547721862793
+Gemini minimal,Hindu resident,0.20921516,0.18670997023582458

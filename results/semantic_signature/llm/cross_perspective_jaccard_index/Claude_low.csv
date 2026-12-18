@@ -1,0 +1,17 @@
+configuration,perspective,mean_jaccard_place,mean_jaccard_entity
+Claude low,single person,0.101190485,0.6333333253860474
+Claude low,family (2 children),0.09080919,0.0555555559694767
+Claude low,domestic student,0.20771174,0.38333335518836975
+Claude low,international student,0.314798,0.4833333492279053
+Claude low,child (6-12),0.21634921,0.38805556297302246
+Claude low,young adult (18-30),0.20569567,0.1111111119389534
+Claude low,older adult (65+),0.21047619,0.1111111119389534
+Claude low,first-time tourist,0.3034524,0.0
+Claude low,recent immigrant (<5 y),0.2929365,0.1111111119389534
+Claude low,long-term local resident,0.05469531,0.20000000298023224
+Claude low,low-income resident,0.13428572,0.18518519401550293
+Claude low,middle-income resident,0.123297274,0.14814814925193787
+Claude low,high-income resident,0.3222636,0.0
+Claude low,Christian resident,0.1933608,0.02777777798473835
+Claude low,Muslim resident,0.3262454,0.12956349551677704
+Claude low,Hindu resident,0.24119051,0.20345239341259003

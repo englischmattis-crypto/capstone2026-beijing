@@ -1,0 +1,17 @@
+configuration,perspective,mean_jaccard_place,mean_jaccard_entity
+GPT-5.5 high,single person,0.3414865,0.46170273423194885
+GPT-5.5 high,family (2 children),0.31706834,0.3207525908946991
+GPT-5.5 high,domestic student,0.4070549,0.4029148519039154
+GPT-5.5 high,international student,0.4647824,0.5211111307144165
+GPT-5.5 high,child (6-12),0.23229186,0.42232322692871094
+GPT-5.5 high,young adult (18-30),0.4082354,0.3728255033493042
+GPT-5.5 high,older adult (65+),0.29938006,0.14444445073604584
+GPT-5.5 high,first-time tourist,0.4357831,0.6611111760139465
+GPT-5.5 high,recent immigrant (<5 y),0.37775117,0.30783191323280334
+GPT-5.5 high,long-term local resident,0.3077392,0.43309521675109863
+GPT-5.5 high,low-income resident,0.22183733,0.2259523868560791
+GPT-5.5 high,middle-income resident,0.23150885,0.3881196677684784
+GPT-5.5 high,high-income resident,0.33460337,0.03809523954987526
+GPT-5.5 high,Christian resident,0.35750982,0.4261363446712494
+GPT-5.5 high,Muslim resident,0.36304682,0.30047717690467834
+GPT-5.5 high,Hindu resident,0.3393233,0.42873987555503845
