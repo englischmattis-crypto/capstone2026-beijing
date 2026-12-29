@@ -40,7 +40,7 @@ The structure follows slide set 11.
 
 * `01_llm_data_collection.ipynb` to `07_result_series.ipynb`: notebooks in the order they are run
 * `data/llm/`
-  * `raw/`: API answers (one row per call), Moodle Excel file, token probe, error log, `archive/` (old runs with too small token limits, not used)
+  * `raw/`: API answers (one row per call), Moodle Excel file, token probe, error log
   * `descriptions/`: cleaned descriptions
   * `place_names/`, `named_entities/`: extracted names, geocoded places, review files
   * `embeddings/`: embeddings and metadata
