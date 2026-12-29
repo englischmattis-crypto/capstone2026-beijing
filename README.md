@@ -12,8 +12,6 @@ entities with GLiNER and geocoded the places with Nominatim. The texts are compa
 * a semantic signature (Jaccard index of places and entities, cosine similarity of text embeddings),
 * the AI-human alignment (the same measures between LLM and human texts).
 
-All decisions and problems are documented in `PROJECT_LOG.md`.
-
 ## Files for classmates
 
 If you only want to use the data or the results:
@@ -70,7 +68,7 @@ Not on GitHub: API keys, the embedding cache (`data/cache/`) and the course base
 Prompt and perspectives are the same as in the course notebook `perspectives_prompt.ipynb`, only with
 `city_name = "Beijing, China"`. All calls went through the u:ai API. 18 configurations x 16 perspectives x
 5 iterations = 1,440 descriptions. I raised the token limits for the reasoning settings after a token probe, because
-many answers were cut off or empty (see the log, 29 Oct and 4 Nov).
+many answers were cut off or empty.
 
 | Model | Configurations | Max. tokens | Calls | Completion tokens |
 |---|---|---|---|---|
